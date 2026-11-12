@@ -1,0 +1,10 @@
+shot_id,name,t_start,t_end
+990001,RampUp,0.0,0.5
+990001,FlatTop,0.5,3.5
+990001,RampDown,3.5,4.0
+990002,RampUp,0.0,0.5
+990002,FlatTop,0.5,2.9
+990002,Disruption,2.9,3.0
+990003,RampUp,0.0,0.5
+990003,FlatTop,0.5,1.8
+990003,Disruption,1.8,1.9

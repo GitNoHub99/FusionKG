@@ -1,0 +1,19 @@
+{"paper":"Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript.pdf",
+"entities":[
+{"term":"skin current","type":"Phenomenon","quote":"The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field","page":15},
+{"term":"internal inductance","type":"Quantity","quote":"the internal inductance of the plasma is found to rise throughout this process due to the presence of the skin currents","page":15},
+{"term":"current spike","type":"Phenomenon","quote":"This current spike is clearly associated with a brief drop in the internal inductance of the plasma","page":13},
+{"term":"vertical displacement event","type":"Phenomenon","quote":"previous simulations of vertical displacement events with M3D-C1 have found that a spike in the plasma current can arise","page":14},
+{"term":"parallel electric field","type":"Quantity","quote":"the strongest parallel electric fields prior to the thermal quench are observed on the surface of the plasma","page":15},
+{"term":"runaway electrons","type":"Phenomenon","quote":"significantly exceeds the critical electric field for the formation of runaway electrons","page":13},
+{"term":"plasma current","type":"Quantity","quote":"a spike in the plasma current can arise","page":14}
+],
+"relations":[
+{"subject":"current channel contraction","predicate":"CAUSES","object":"skin current","quote":"The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field","page":15},
+{"subject":"skin current","predicate":"INCREASES","object":"internal inductance","quote":"the internal inductance of the plasma is found to rise throughout this process due to the presence of the skin currents","page":15},
+{"subject":"impurity injection","predicate":"CAUSES","object":"thermal quench","quote":"The fact that the current channel contracts even for maximally mixed impurities demonstrates the essential difficulty of cooling the plasma while avoiding a fast thermal quench due to stochastization through impurity injection.","page":15},
+{"subject":"thermal quench","predicate":"PRECEDES","object":"current quench","quote":"current quench is already well underway, and past the point where a current spike would be expected","page":15},
+{"subject":"current spike","predicate":"OBSERVED_AFTER","object":"thermal quench","quote":"which generally find that the current spike can be delayed from the initial thermal quench, and tends rather to be correlated with the end of the thermal quench or even later","page":14},
+{"subject":"vertical displacement event","predicate":"CAUSES","object":"current spike","quote":"previous simulations of vertical displacement events with M3D-C1 have found that a spike in the plasma current can arise","page":14},
+{"subject":"parallel electric field","predicate":"EXCEEDS_THRESHOLD_FOR","object":"runaway electrons","quote":"significantly exceeds the critical electric field for the formation of runaway electrons","page":13}
+]}

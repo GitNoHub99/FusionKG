@@ -1,0 +1,19 @@
+{"paper":"P.B._Snyder_2004_Nucl._Fusion_44_320.pdf",
+"entities":[
+{"term":"Type I ELM","type":"Phenomenon","quote":"an intermediate-n peeling–ballooning mode is triggered when the stability boundary is reached at the upper right of the diagram, resulting in a Type I ELM","page":4},
+{"term":"small ELM","type":"Phenomenon","quote":"Smaller ELMs are expected when the current, due to a combination of high collisionality and/or increased stability limit due to strong shaping, does not reach the peeling–ballooning limiting value","page":4},
+{"term":"triangularity","type":"Quantity","quote":"Improving shaping, for example by increasing triangularity, decouples peeling and ballooning modes, opening up second stability access for high-n modes","page":4},
+{"term":"DIII-D","type":"Device","quote":"experimental DIII-D equilibria are reconstructed at times shortly before an observed ELM for low (shot 105999","page":5},
+{"term":"Thomson scattering","type":"Diagnostic","quote":"fits of high resolution Thomson data to a hyperbolic tangent function","page":7},
+{"term":"ITER","type":"Device","quote":"planned burning plasma experiments such as ITER and FIRE","page":8},
+{"term":"JT-60U","type":"Device","quote":"JT-60U discharges have also been studied","page":5},
+{"term":"pedestal density","type":"Quantity","quote":"both the pedestal pressure and the size of ELMs are reduced as density is increased","page":5}
+],
+"relations":[
+{"subject":"peeling-ballooning mode","predicate":"TRIGGERS","object":"Type I ELM","quote":"an intermediate-n peeling–ballooning mode is triggered when the stability boundary is reached at the upper right of the diagram, resulting in a Type I ELM","page":4},
+{"subject":"triangularity","predicate":"INCREASES","object":"pedestal","quote":"The observed strong increase in pedestal pressure with triangularity is consistent with the stability calculations.","page":7},
+{"subject":"pedestal density","predicate":"REDUCES","object":"edge localized mode","quote":"both the pedestal pressure and the size of ELMs are reduced as density is increased","page":5},
+{"subject":"peeling-ballooning mode","predicate":"TRIGGERS","object":"edge localized mode","quote":"ELMs emerge when peeling–ballooning modes go significantly unstable","page":5},
+{"subject":"peeling-ballooning mode","predicate":"IS_STABLE_DURING","object":"ELM-free regime","quote":"‘enhanced D-alpha’ and ELM-free shots are generally stable to peeling–ballooning modes","page":5},
+{"subject":"edge localized mode","predicate":"EROSION_RISK_FOR","object":"plasma facing components","quote":"operating with sufficiently small ELMs to mitigate erosion of plasma facing components","page":8}
+]}

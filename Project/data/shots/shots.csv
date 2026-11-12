@@ -1,0 +1,4 @@
+shot_id,device,duration,disrupted,synthetic
+990001,SYNTHETIC,4.0,False,True
+990002,SYNTHETIC,3.0,True,True
+990003,SYNTHETIC,1.9,True,True

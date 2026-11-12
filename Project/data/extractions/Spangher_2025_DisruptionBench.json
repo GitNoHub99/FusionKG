@@ -1,0 +1,200 @@
+{
+ "paper": "Spangher_2025_DisruptionBench.pdf",
+ "entities": [
+  {
+   "term": "disruption",
+   "type": "Phenomenon",
+   "quote": "Disruptions are sudden events that lead to a complete loss of plasma confinement, posing a serious threat to the integrity of the reactor due to forces and heat loads on the tokamak components.",
+   "page": 1
+  },
+  {
+   "term": "disruption prediction",
+   "type": "Method",
+   "quote": "Although machine learning (ML) methods have shown promise for predicting disruptions, their performance and generalizability suffer from a lack of common benchmarks",
+   "page": 1
+  },
+  {
+   "term": "DisruptionBench",
+   "type": "Software",
+   "quote": "we present DisruptionBench, a new benchmarking platform designed to standardize how ML-driven disruption prediction systems are trained and evaluated on multi-machine data.",
+   "page": 1
+  },
+  {
+   "term": "Alcator C-Mod",
+   "type": "Device",
+   "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST",
+   "page": 1
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST",
+   "page": 1
+  },
+  {
+   "term": "EAST",
+   "type": "Device",
+   "quote": "EAST is a superconducting machine, meaning that it is composed of superconducting magnets",
+   "page": 4
+  },
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "impurities like tungsten or molybdenum, which can be difficult to measure, might exist in the chamber",
+   "page": 2
+  },
+  {
+   "term": "disruption mitigation system",
+   "type": "System",
+   "quote": "with the potential to engage the Disruption Mitigation System (DMS)",
+   "page": 3
+  },
+  {
+   "term": "sawtooth",
+   "type": "Phenomenon",
+   "quote": "temperature profiles can vary on sawtooth period timescales",
+   "page": 3
+  },
+  {
+   "term": "impurity injection",
+   "type": "Phenomenon",
+   "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds",
+   "page": 5
+  },
+  {
+   "term": "internal inductance",
+   "type": "Quantity",
+   "quote": "Normalized plasma internal inductance",
+   "page": 8
+  },
+  {
+   "term": "safety factor",
+   "type": "Quantity",
+   "quote": "Safety factor at 95% of normalized flux surfaces",
+   "page": 8
+  },
+  {
+   "term": "locked mode",
+   "type": "Quantity",
+   "quote": "n = 1 component of the perturbed magnetic field",
+   "page": 8
+  },
+  {
+   "term": "Greenwald density limit",
+   "type": "Quantity",
+   "quote": "Electron density normalized by Greenwald density limit",
+   "page": 8
+  },
+  {
+   "term": "disruption mitigation system",
+   "type": "System",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  },
+  {
+   "term": "Alcator C-Mod",
+   "type": "Device",
+   "quote": "Alcator C-Mod is considered the hardest machine in our dataset to test on.",
+   "page": 5
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  }
+ ],
+ "relations": [
+  {
+   "subject": "DisruptionBench",
+   "predicate": "EVALUATED_ON",
+   "object": "Alcator C-Mod",
+   "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST",
+   "page": 1
+  },
+  {
+   "subject": "DisruptionBench",
+   "predicate": "EVALUATED_ON",
+   "object": "DIII-D",
+   "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST",
+   "page": 1
+  },
+  {
+   "subject": "DisruptionBench",
+   "predicate": "EVALUATED_ON",
+   "object": "EAST",
+   "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST",
+   "page": 1
+  },
+  {
+   "subject": "tungsten",
+   "predicate": "INCREASES_PROBABILITY_OF",
+   "object": "disruption",
+   "quote": "and may increase probability of disruption in future discharges",
+   "page": 2
+  },
+  {
+   "subject": "disruption",
+   "predicate": "THREATENS",
+   "object": "tokamak components",
+   "quote": "posing a serious threat to the integrity of the reactor due to forces and heat loads on the tokamak components",
+   "page": 1
+  },
+  {
+   "subject": "disruption prediction",
+   "predicate": "TRIGGERS",
+   "object": "disruption mitigation system",
+   "quote": "with the potential to engage the Disruption Mitigation System (DMS)",
+   "page": 3
+  },
+  {
+   "subject": "CCNN",
+   "predicate": "PREDICTS",
+   "object": "disruption",
+   "quote": "achieves the highest overall Area Under the ROC Curve (AUC) in intra-machine tests (up to 0.97 on C-Mod)",
+   "page": 1
+  },
+  {
+   "subject": "impurity injection",
+   "predicate": "CAUSES",
+   "object": "disruption",
+   "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds",
+   "page": 5
+  },
+  {
+   "subject": "disruption prediction",
+   "predicate": "MUST_PRECEDE",
+   "object": "disruption mitigation system",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  },
+  {
+   "subject": "DisruptionBench",
+   "predicate": "CLASSIFIES_AS_DISRUPTION",
+   "object": "disruption",
+   "quote": "then the shot is classified as a disruption and an \u201calarm\u201d is triggered",
+   "page": 6
+  },
+  {
+   "subject": "disruption prediction",
+   "predicate": "MUST_REACH",
+   "object": "ITER requirements",
+   "quote": "Next generation devices will require models to reach 95% TPR at a 5% FPR",
+   "page": 3
+  },
+  {
+   "subject": "CCNN",
+   "predicate": "OUTPERFORMS",
+   "object": "HDL",
+   "quote": "Overall, the CCNN is the most competitive model across a range of metrics and cases.",
+   "page": 15
+  },
+  {
+   "subject": "impurity injection",
+   "predicate": "CAUSES",
+   "object": "Alcator C-Mod disruptions",
+   "quote": "Alcator C-Mod experiences significantly quicker instabilities, namely rapid impurity injection, than EAST and DIII-D.",
+   "page": 15
+  }
+ ]
+}

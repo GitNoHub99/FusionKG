@@ -1,0 +1,83 @@
+{
+ "paper": "Trevisan_2026_DisruptionPy.pdf",
+ "entities": [
+  {
+   "term": "disruption",
+   "type": "Phenomenon",
+   "quote": "unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as \u2018disruptions\u2019",
+   "page": 1
+  },
+  {
+   "term": "DisruptionPy",
+   "type": "Software",
+   "quote": "open-source physics-based scientific framework for disruption analysis of fusion plasmas, designed with the explicit purpose of streamlining database preparation of experimental fusion data",
+   "page": 1
+  },
+  {
+   "term": "MDSplus",
+   "type": "Software",
+   "quote": "extracting data from MDSplus (Stillerman et al., 1997, 2025), the leading open-source storage back-end for most fusion experiments",
+   "page": 1
+  },
+  {
+   "term": "MAST",
+   "type": "Device",
+   "quote": "interoperable with the open MAST (Jackson et al., 2024, 2025) dataset",
+   "page": 1
+  },
+  {
+   "term": "loss of confinement",
+   "type": "Phenomenon",
+   "quote": "unexpected and rapid loss of confinement of the plasma discharge",
+   "page": 1
+  },
+  {
+   "term": "TokSearch",
+   "type": "Software",
+   "quote": "TokSearch appears to be established only for DIII-D workflows.",
+   "page": 2
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "was developed to efficiently query, process, and analyze experimental data from DIII-D for ML applications",
+   "page": 2
+  },
+  {
+   "term": "feature extraction",
+   "type": "Method",
+   "quote": "create a shared and validated set of feature-extraction routines",
+   "page": 1
+  }
+ ],
+ "relations": [
+  {
+   "subject": "DisruptionPy",
+   "predicate": "READS_DATA_FROM",
+   "object": "MDSplus",
+   "quote": "DisruptionPy natively supports efficiently extracting data from MDSplus",
+   "page": 1
+  },
+  {
+   "subject": "DisruptionPy",
+   "predicate": "READS_DATA_FROM",
+   "object": "MAST",
+   "quote": "enabling researchers to easily access and analyze historical MAST data without the need to participate in a collaboration agreement",
+   "page": 1
+  },
+  {
+   "subject": "disruption",
+   "predicate": "THREATENS",
+   "object": "experimental machines",
+   "quote": "Disruptions represent a significant danger to both modern experimental machines",
+   "page": 1
+  },
+  {
+   "subject": "disruption",
+   "predicate": "IS_A",
+   "object": "loss of confinement",
+   "quote": "unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as \u2018disruptions\u2019",
+   "page": 1
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{"paper":"Nelson_2024_ELM_free_negative_triangularity_DIII-D_arxiv.pdf",
+"entities":[
+{"term":"D-alpha emission","type":"Signal","quote":"an assessment of the ELMy nature of the discharge is made every 20 ms","page":3},
+{"term":"limit cycle oscillation","type":"Phenomenon","quote":"the plasma occasionally exhibits enhanced pedestal gradients reminiscent of the limit cycle oscillations (LCOs)","page":5},
+{"term":"L-H power threshold","type":"Quantity","quote":"H-mode operation thereafter sustained due to a known hysteresis of the L→H power threshold","page":4},
+{"term":"BALOO","type":"Software","quote":"calculated using a magneto-hydrodynamic (MHD) stability code such as BALOO","page":6},
+{"term":"DIII-D shot 193843","type":"Shot","quote":"only one of the three examples (#193843 - black) supports a pressure gradient that is marginal to","page":6},
+{"term":"QH-mode","type":"Regime","quote":"ELM-free NT plasmas are able to compete with the established QH-mode and RMP ELM-suppressed H-mode regimes","page":7},
+{"term":"pedestal","type":"Region","quote":"the plasma occasionally exhibits enhanced pedestal gradients","page":5}
+],
+"relations":[
+{"subject":"negative triangularity","predicate":"PREVENTS","object":"edge localized mode","quote":"all DIII-D plasmas with a sufficiently negative triangularity (δ < δcrit < 0) are inherently ELM-free, regardless of heating power or other plasma conditions","page":4},
+{"subject":"ballooning mode","predicate":"CLOSES_ACCESS_TO","object":"H-mode","quote":"the onset of the inherently ELM-free NT edge on DIII-D has been found to be consistent with the closure of the window to the second stability region of infinite-n ballooning modes at a critical triangularity","page":3},
+{"subject":"ballooning mode","predicate":"LIMITS","object":"pedestal","quote":"the infinite-n ballooning mode is the key physics phenomena responsible for ensuring access to an inherently ELM-free state in strong NT","page":6},
+{"subject":"limit cycle oscillation","predicate":"PRECEDES","object":"H-mode","quote":"the limit cycle oscillations (LCOs) typically observed before an H-mode transition in PT","page":5},
+{"subject":"negative triangularity","predicate":"ENABLES","object":"core performance","quote":"the inherently ELM-free NT edge is compatible with simultaneous access to H98y2 > 1 and βN > 2.5","page":7}
+]}

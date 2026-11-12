@@ -1,0 +1,97 @@
+{
+ "paper": "Spangher_2025_DisruptionBench.pdf",
+ "entities": [
+  {
+   "term": "impurity injection",
+   "type": "Phenomenon",
+   "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds",
+   "page": 5
+  },
+  {
+   "term": "internal inductance",
+   "type": "Quantity",
+   "quote": "Normalized plasma internal inductance",
+   "page": 8
+  },
+  {
+   "term": "safety factor",
+   "type": "Quantity",
+   "quote": "Safety factor at 95% of normalized flux surfaces",
+   "page": 8
+  },
+  {
+   "term": "locked mode",
+   "type": "Quantity",
+   "quote": "n = 1 component of the perturbed magnetic field",
+   "page": 8
+  },
+  {
+   "term": "Greenwald density limit",
+   "type": "Quantity",
+   "quote": "Electron density normalized by Greenwald density limit",
+   "page": 8
+  },
+  {
+   "term": "disruption mitigation system",
+   "type": "System",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  },
+  {
+   "term": "Alcator C-Mod",
+   "type": "Device",
+   "quote": "Alcator C-Mod is considered the hardest machine in our dataset to test on.",
+   "page": 5
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  }
+ ],
+ "relations": [
+  {
+   "subject": "impurity injection",
+   "predicate": "CAUSES",
+   "object": "disruption",
+   "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds",
+   "page": 5
+  },
+  {
+   "subject": "disruption prediction",
+   "predicate": "MUST_PRECEDE",
+   "object": "disruption mitigation system",
+   "quote": "40 ms is the minimum amount of time for a disruption mitigation system to activate as required by ITER",
+   "page": 8
+  },
+  {
+   "subject": "DisruptionBench",
+   "predicate": "CLASSIFIES_AS_DISRUPTION",
+   "object": "disruption",
+   "quote": "then the shot is classified as a disruption and an \u201calarm\u201d is triggered",
+   "page": 6
+  },
+  {
+   "subject": "disruption prediction",
+   "predicate": "MUST_REACH",
+   "object": "ITER requirements",
+   "quote": "Next generation devices will require models to reach 95% TPR at a 5% FPR",
+   "page": 3
+  },
+  {
+   "subject": "CCNN",
+   "predicate": "OUTPERFORMS",
+   "object": "HDL",
+   "quote": "Overall, the CCNN is the most competitive model across a range of metrics and cases.",
+   "page": 15
+  },
+  {
+   "subject": "impurity injection",
+   "predicate": "CAUSES",
+   "object": "Alcator C-Mod disruptions",
+   "quote": "Alcator C-Mod experiences significantly quicker instabilities, namely rapid impurity injection, than EAST and DIII-D.",
+   "page": 15
+  }
+ ]
+}

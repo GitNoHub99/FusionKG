@@ -1,0 +1,19 @@
+{"paper":"Dominguez-Palacios_2025_Energetic_ions_ELMs.pdf",
+"entities":[
+{"term":"fast-ion loss detector","type":"Diagnostic","quote":"scintillator-based fast-ion loss detectors (FILDs)","page":2},
+{"term":"divertor current","type":"Signal","quote":"the thermal particle losses measured by the thermo-currents flowing through the outer divertor during the ELMs","page":2},
+{"term":"fast-ion losses","type":"Phenomenon","quote":"ELM-induced fast-ion losses are routinely observed in several tokamaks","page":2},
+{"term":"ballooning mode","type":"Phenomenon","quote":"The radially extended ballooning structure causes a considerable fast-ion redistribution over a large plasma radius.","page":4},
+{"term":"alpha particles","type":"Particle","quote":"most fusion-born alpha particles are born on-axis, suggesting a weak interaction with edge perturbations","page":5},
+{"term":"ELM crash","type":"Event","quote":"the abrupt crash is dominated by a large energy exchange between the mode and fast ions","page":3},
+{"term":"ITER","type":"Device","quote":"This indicates that a considerable, and even stronger than in present machines, interaction between ELMs and energetic particles is expected in ITER.","page":5}
+],
+"relations":[
+{"subject":"energetic ions","predicate":"DELAYS","object":"ELM crash","quote":"the linear growth rate of the mode decreases when Ebirth is increased, which delays the ELM crash","page":3},
+{"subject":"pressure gradient","predicate":"TRIGGERS","object":"edge localized mode","quote":"Whereas the ELM is, as expected, triggered by the steep edge thermal plasma pressure gradient, the abrupt crash is dominated by a large energy exchange between the mode and fast ions.","page":3},
+{"subject":"energetic ions","predicate":"INCREASES_FREQUENCY_OF","object":"edge localized mode","quote":"in hybrid simulations, and during the nonlinear phase, the mode takes frequencies up to 200 kHz","page":4},
+{"subject":"edge localized mode","predicate":"EXTRACTS_ENERGY_FROM","object":"energetic ions","quote":"Since Ph < 0 at t = 0.16 ms, the ELM is extracting energy from the fast ions.","page":4},
+{"subject":"edge localized mode","predicate":"CAUSES","object":"fast-ion losses","quote":"ELM-induced fast-ion losses are routinely observed in several tokamaks","page":2},
+{"subject":"edge localized mode","predicate":"CAUSES","object":"divertor current","quote":"the synthetic signal of the thermal ion losses at the outer divertor shows a single well-defined peak extended over the entire ELM crash as in the experimental observation","page":5},
+{"subject":"energetic ions","predicate":"INTERACTS_WITH","object":"edge localized mode","quote":"This indicates that a considerable, and even stronger than in present machines, interaction between ELMs and energetic particles is expected in ITER.","page":5}
+]}

@@ -1,0 +1,21 @@
+{"paper":"Kleiner_Ferraro_2025_Disruption_mitigation_SPARC.pdf",
+"entities":[
+{"term":"neon","type":"Material","quote":"the projection was for SPARC to use a mixture of neutral Ne and ionized D in a ratio of 1:10","page":7},
+{"term":"safety factor","type":"Quantity","quote":"The SPARC PRD equilibrium exhibits an on-axis safety factor below unity with a rational q = 1 surface","page":7},
+{"term":"stochastic magnetic field","type":"Phenomenon","quote":"In the late TQ the plasma becomes stochastic","page":8},
+{"term":"eddy current","type":"Phenomenon","quote":"toroidal eddy currents are formed in the inner vacuum vessel in between the port regions","page":8},
+{"term":"radiated power","type":"Quantity","quote":"In both cases more than 95% of the energy are radiated, while only about 2.1 MJ are conducted through the wall.","page":9},
+{"term":"vertical displacement","type":"Phenomenon","quote":"With six injectors this code diagnostic indicates a maximum vertical displacement of about 10 cm","page":10},
+{"term":"current quench","type":"Phase","quote":"In both scenarios the CQ is very fast with a duration of only about 2.2 ms in the case of two injectors and 2 ms with six injectors","page":9},
+{"term":"plasma current","type":"Quantity","quote":"Towards the end of the TQ an increase in plasma current is observed between 3 ms and 4 ms just before the start of the CQ.","page":9},
+{"term":"electron temperature","type":"Quantity","quote":"Te drops rapidly with the onset of the CQ","page":9}
+],
+"relations":[
+{"subject":"massive gas injection","predicate":"CAUSES","object":"thermal quench","quote":"These difficulties were not seen in the two and six injector simulations, where a radiative TQ is observed.","page":9},
+{"subject":"thermal quench","predicate":"PRECEDES","object":"current quench","quote":"Towards the end of the TQ an increase in plasma current is observed between 3 ms and 4 ms just before the start of the CQ.","page":9},
+{"subject":"thermal quench","predicate":"CAUSES","object":"stochastic magnetic field","quote":"In the late TQ the plasma becomes stochastic","page":8},
+{"subject":"sawtooth","predicate":"IS_CAUSED_BY","object":"safety factor","quote":"This leads to the onset of a sawtooth instability early in the simulations.","page":7},
+{"subject":"thermal quench","predicate":"RADIATES","object":"thermal energy","quote":"In both cases more than 95% of the energy are radiated, while only about 2.1 MJ are conducted through the wall.","page":9},
+{"subject":"electron temperature","predicate":"AFFECTS","object":"current quench","quote":"The rapid drop of Te observed in the simulation together with the low value of Te towards the end of the CQ would lead to increased plasma resistivity according to the Spitzer resistivity model and could explain the fast CQ.","page":9},
+{"subject":"current quench","predicate":"IS_FASTER_THAN","object":"ITPA scaling","quote":"The observed CQ is faster than the prediction of the ITPA scaling","page":9}
+]}

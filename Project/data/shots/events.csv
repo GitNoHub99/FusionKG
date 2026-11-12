@@ -1,0 +1,13 @@
+shot_id,event_id,type,phase,t,note
+990001,990001-E0,ELM,FlatTop,1.2,synthetic
+990001,990001-E1,ELM,FlatTop,1.9,synthetic
+990001,990001-E2,ELM,FlatTop,2.6,synthetic
+990002,990002-E0,ELM,FlatTop,1.0,synthetic
+990002,990002-E1,ELM,FlatTop,1.7,synthetic
+990002,990002-E2,ELM,FlatTop,2.4,synthetic
+990002,990002-E3,Disruption,Disruption,2.9,synthetic
+990002,990002-E4,ThermalQuench,Disruption,2.9,synthetic
+990002,990002-E5,CurrentQuench,Disruption,2.903,synthetic
+990003,990003-E0,Disruption,Disruption,1.8,synthetic
+990003,990003-E1,ThermalQuench,Disruption,1.8,synthetic
+990003,990003-E2,CurrentQuench,Disruption,1.803,synthetic

@@ -1,0 +1,23 @@
+{"paper":"Murari_2024_Control_oriented_disruption_prediction.pdf",
+"entities":[
+{"term":"ITER","type":"Device","quote":"In ITER, the forces on the metallic structures surrounding the plasma could be higher than the weight of an Airbus A380 plane.","page":2},
+{"term":"electromagnetic load","type":"Phenomenon","quote":"Also this phase can be very dangerous though, due to the ensuing induced electromagnetic loads.","page":2},
+{"term":"tungsten","type":"Material","quote":"mostly a consequence of the accumulation of heavy impurities, mainly tungsten","page":4},
+{"term":"radiation positive feedback instability","type":"Phenomenon","quote":"All these emission events are cases of radiation positive feedback instabilities, because the impurities have a radiation function increasing with the inverse of the temperature.","page":4},
+{"term":"disruption avoidance","type":"Method","quote":"Avoidance consists of the remedial actions, allowing to recover a healthy plasma state to continue the experiments.","page":2},
+{"term":"disruption prevention","type":"Method","quote":"Prevention measures are meant to terminate the discharge quickly, before the actual occurrence of the disruption.","page":2},
+{"term":"safety factor","type":"Quantity","quote":"The indicator q95 is the value of the safety factor at 95% of the plasma radius, which has proved to be a very good indicator of the plasma stability.","page":9},
+{"term":"locked mode","type":"Phenomenon","quote":"the locked mode amplitude is the most important signal for mitigation on JET","page":9},
+{"term":"edge localized mode","type":"Phenomenon","quote":"Small ELMs regimes and negative triangularity configurations will require specific and detailed investigations as well.","page":8},
+{"term":"ASDEX Upgrade","type":"Device","quote":"the implementation of some of the proposed tools on ASDEX Upgrade","page":8},
+{"term":"edge cooling","type":"Phenomenon","quote":"Radiation anomalies in the edge are detected earlier than edge cooling in about 80% of occurrences.","page":6}
+],
+"relations":[
+{"subject":"radiation","predicate":"PRECEDES","object":"electron temperature hollowness","quote":"Excessive radiation alarms precede the temperature hollowness in about 90% of the cases.","page":6},
+{"subject":"tungsten","predicate":"CAUSES","object":"electron temperature hollowness","quote":"In metallic devices, such an unhealthy plasma condition is typically caused by an excessive emission of radiation in the core, mostly a consequence of the accumulation of heavy impurities, mainly tungsten.","page":4},
+{"subject":"locked mode","predicate":"TRIGGERS","object":"disruption mitigation","quote":"the approach could consist of triggering mitigation actions immediately after a locked mode alarm","page":6},
+{"subject":"locked mode","predicate":"IS_LATE_WARNING_FOR","object":"disruption","quote":"the anomaly in the locked mode amplitude typically manifests itself too late for prevention and avoidance and therefore this signal is useful only for mitigation","page":9},
+{"subject":"current quench","predicate":"CAUSES","object":"electromagnetic load","quote":"Also this phase can be very dangerous though, due to the ensuing induced electromagnetic loads.","page":2},
+{"subject":"disruption","predicate":"VULNERABILITY_INCREASED_BY","object":"metallic wall","quote":"operation with metallic walls is proving particularly vulnerable to disruptions also in present-day devices","page":2},
+{"subject":"disruption avoidance","predicate":"AVOIDS","object":"disruption","quote":"more than 50% of the disruptions could be avoided and a quarter prevented","page":7}
+]}

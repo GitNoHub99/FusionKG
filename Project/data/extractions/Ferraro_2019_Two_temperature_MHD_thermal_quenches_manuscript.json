@@ -1,0 +1,212 @@
+{
+ "paper": "Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript.pdf",
+ "entities": [
+  {
+   "term": "thermal quench",
+   "type": "Phase",
+   "quote": "stochastization of the magnetic field, a fast thermal quench, and localized parallel electric fields",
+   "page": 1
+  },
+  {
+   "term": "current quench",
+   "type": "Phase",
+   "quote": "as well as a fast current quench that produces dangerous runaway electrons",
+   "page": 2
+  },
+  {
+   "term": "runaway electrons",
+   "type": "Phenomenon",
+   "quote": "as well as a fast current quench that produces dangerous runaway electrons",
+   "page": 2
+  },
+  {
+   "term": "disruption mitigation",
+   "type": "Method",
+   "quote": "Disruption mitigation, the intentional cooling of the plasma to dissipate plasma current and thermal energy during a disruption",
+   "page": 2
+  },
+  {
+   "term": "M3D-C1",
+   "type": "Software",
+   "quote": "An integrated model for the ionization, radiation, and advection of impurities in the extended-magnetohydrodynamic code M3D-C1 is described.",
+   "page": 1
+  },
+  {
+   "term": "KPRAD",
+   "type": "Software",
+   "quote": "This implementation makes use of the KPRAD model",
+   "page": 1
+  },
+  {
+   "term": "NSTX",
+   "type": "Device",
+   "quote": "simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities",
+   "page": 1
+  },
+  {
+   "term": "argon",
+   "type": "Material",
+   "quote": "simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities",
+   "page": 1
+  },
+  {
+   "term": "current channel contraction",
+   "type": "Phenomenon",
+   "quote": "contraction of the current channel is found to lead to magnetohydrodynamic instabilities",
+   "page": 1
+  },
+  {
+   "term": "locked mode",
+   "type": "Phenomenon",
+   "quote": "as is expected to be the case when mitigating disruptions due to locked modes",
+   "page": 2
+  },
+  {
+   "term": "electron temperature",
+   "type": "Quantity",
+   "quote": "allows the independent evolution of electron and ion temperatures",
+   "page": 1
+  },
+  {
+   "term": "disruption",
+   "type": "Phenomenon",
+   "quote": "simulate the disruption of a model NSTX discharge",
+   "page": 1
+  },
+  {
+   "term": "skin current",
+   "type": "Phenomenon",
+   "quote": "The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field",
+   "page": 15
+  },
+  {
+   "term": "internal inductance",
+   "type": "Quantity",
+   "quote": "the internal inductance of the plasma is found to rise throughout this process due to the presence of the skin currents",
+   "page": 15
+  },
+  {
+   "term": "current spike",
+   "type": "Phenomenon",
+   "quote": "This current spike is clearly associated with a brief drop in the internal inductance of the plasma",
+   "page": 13
+  },
+  {
+   "term": "vertical displacement event",
+   "type": "Phenomenon",
+   "quote": "previous simulations of vertical displacement events with M3D-C1 have found that a spike in the plasma current can arise",
+   "page": 14
+  },
+  {
+   "term": "parallel electric field",
+   "type": "Quantity",
+   "quote": "the strongest parallel electric fields prior to the thermal quench are observed on the surface of the plasma",
+   "page": 15
+  },
+  {
+   "term": "runaway electrons",
+   "type": "Phenomenon",
+   "quote": "significantly exceeds the critical electric field for the formation of runaway electrons",
+   "page": 13
+  },
+  {
+   "term": "plasma current",
+   "type": "Quantity",
+   "quote": "a spike in the plasma current can arise",
+   "page": 14
+  }
+ ],
+ "relations": [
+  {
+   "subject": "current channel contraction",
+   "predicate": "CAN_LEAD_TO",
+   "object": "thermal quench",
+   "quote": "contraction of the current channel is found to lead to magnetohydrodynamic instabilities that result in stochastization of the magnetic field, a fast thermal quench",
+   "page": 1
+  },
+  {
+   "subject": "argon",
+   "predicate": "TRIGGERS",
+   "object": "disruption",
+   "quote": "simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities",
+   "page": 1
+  },
+  {
+   "subject": "current quench",
+   "predicate": "PRODUCES",
+   "object": "runaway electrons",
+   "quote": "as well as a fast current quench that produces dangerous runaway electrons",
+   "page": 2
+  },
+  {
+   "subject": "disruption mitigation",
+   "predicate": "MITIGATES",
+   "object": "disruption",
+   "quote": "Disruption mitigation, the intentional cooling of the plasma to dissipate plasma current and thermal energy during a disruption",
+   "page": 2
+  },
+  {
+   "subject": "locked mode",
+   "predicate": "CAUSES",
+   "object": "disruption",
+   "quote": "as is expected to be the case when mitigating disruptions due to locked modes",
+   "page": 2
+  },
+  {
+   "subject": "M3D-C1",
+   "predicate": "SIMULATES",
+   "object": "thermal quench",
+   "quote": "An integrated model for the ionization, radiation, and advection of impurities in the extended-magnetohydrodynamic code M3D-C1 is described.",
+   "page": 1
+  },
+  {
+   "subject": "current channel contraction",
+   "predicate": "CAUSES",
+   "object": "skin current",
+   "quote": "The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field",
+   "page": 15
+  },
+  {
+   "subject": "skin current",
+   "predicate": "INCREASES",
+   "object": "internal inductance",
+   "quote": "the internal inductance of the plasma is found to rise throughout this process due to the presence of the skin currents",
+   "page": 15
+  },
+  {
+   "subject": "impurity injection",
+   "predicate": "CAUSES",
+   "object": "thermal quench",
+   "quote": "The fact that the current channel contracts even for maximally mixed impurities demonstrates the essential difficulty of cooling the plasma while avoiding a fast thermal quench due to stochastization through impurity injection.",
+   "page": 15
+  },
+  {
+   "subject": "thermal quench",
+   "predicate": "PRECEDES",
+   "object": "current quench",
+   "quote": "current quench is already well underway, and past the point where a current spike would be expected",
+   "page": 15
+  },
+  {
+   "subject": "current spike",
+   "predicate": "OBSERVED_AFTER",
+   "object": "thermal quench",
+   "quote": "which generally find that the current spike can be delayed from the initial thermal quench, and tends rather to be correlated with the end of the thermal quench or even later",
+   "page": 14
+  },
+  {
+   "subject": "vertical displacement event",
+   "predicate": "CAUSES",
+   "object": "current spike",
+   "quote": "previous simulations of vertical displacement events with M3D-C1 have found that a spike in the plasma current can arise",
+   "page": 14
+  },
+  {
+   "subject": "parallel electric field",
+   "predicate": "EXCEEDS_THRESHOLD_FOR",
+   "object": "runaway electrons",
+   "quote": "significantly exceeds the critical electric field for the formation of runaway electrons",
+   "page": 13
+  }
+ ]
+}

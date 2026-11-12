@@ -1,0 +1,20 @@
+{"paper":"Dominguez-Palacios_2025_Energetic_ions_ELMs.pdf",
+"entities":[
+{"term":"edge localized mode","type":"Phenomenon","quote":"These edge-localized modes pose a threat to the integrity of the fusion device.","page":1},
+{"term":"H-mode","type":"Regime","quote":"The most efficient and promising operational regime for the International Thermonuclear Experimental Reactor tokamak is the high-confinement mode.","page":1},
+{"term":"peeling-ballooning mode","type":"Phenomenon","quote":"Linear magnetohydrodynamic (MHD) stability analyses indicate that ELMs are coupled peeling–ballooning modes driven by the plasma edge current and pressure gradients","page":1},
+{"term":"energetic ions","type":"Particle","quote":"A resonant interaction between the fast ions at the plasma edge and the electromagnetic perturbations from the edge-localized mode leads to an energy and momentum exchange.","page":1},
+{"term":"MEGA","type":"Software","quote":"The three-dimensional nonlinear hybrid kinetic–MHD code MEGA has been used to self-consistently model an ELM crash","page":2},
+{"term":"plasma current","type":"Quantity","quote":"toroidal magnetic field Bt = 2.5 T, plasma current Ip = 0.8 MA","page":2},
+{"term":"magnetic field","type":"Quantity","quote":"toroidal magnetic field Bt = 2.5 T, plasma current Ip = 0.8 MA","page":2},
+{"term":"neutral beam injection","type":"Heating","quote":"5 MW of neutral beam injection (NBI) as the main heating and fast-particle source","page":2},
+{"term":"first wall","type":"Component","quote":"that, if allowed to grow unabated, can severely damage the first wall of ITER and future fusion power plants","page":1},
+{"term":"ASDEX Upgrade","type":"Device","quote":"Axially Symmetric Divertor Experiment) Upgrade (AUG) tokamak","page":2}
+],
+"relations":[
+{"subject":"edge localized mode","predicate":"THREATENS","object":"first wall","quote":"that, if allowed to grow unabated, can severely damage the first wall of ITER and future fusion power plants","page":1},
+{"subject":"peeling-ballooning mode","predicate":"DRIVES","object":"edge localized mode","quote":"Linear magnetohydrodynamic (MHD) stability analyses indicate that ELMs are coupled peeling–ballooning modes driven by the plasma edge current and pressure gradients","page":1},
+{"subject":"energetic ions","predicate":"INTERACTS_WITH","object":"edge localized mode","quote":"A resonant interaction between the fast ions at the plasma edge and the electromagnetic perturbations from the edge-localized mode leads to an energy and momentum exchange.","page":1},
+{"subject":"H-mode","predicate":"HAS","object":"edge localized mode","quote":"H-modes are, however, characterized by steep edge pressure gradients that are accompanied by periodic edge plasma relaxations in the form of edge-localized modes (ELMs)","page":1},
+{"subject":"neutral beam injection","predicate":"PRODUCES","object":"energetic ions","quote":"5 MW of neutral beam injection (NBI) as the main heating and fast-particle source","page":2}
+]}
