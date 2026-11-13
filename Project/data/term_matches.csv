@@ -1,34 +1,44 @@
-term,class_name,class_uri,matched_via,n_candidates,tie_for_top
-edge localized mode,EdgeLocalizedMode,https://w3id.org/feder/ontology/v4/processes#EdgeLocalizedMode,name,3,False
-H-mode,HMode,https://w3id.org/feder/ontology/v4/core#HMode,label,1,False
-plasma current,PlasmaCurrent,https://w3id.org/feder/ontology/v4/core#PlasmaCurrent,name,3,False
-magnetic field,MagneticField,https://w3id.org/feder/ontology/v4/core#MagneticField,name,3,False
-neutral beam injection,NeutralBeamInjection,https://w3id.org/feder/ontology/v4/processes#NeutralBeamInjection,name,1,False
-first wall,FirstWall,https://w3id.org/feder/ontology/v4/fusion-device-structure#FirstWall,name,2,False
-ASDEX Upgrade,ASDEXUpgrade_Facility,https://w3id.org/feder/ontology/v4/scientific-terms#ASDEXUpgrade_Facility,prefLabel,2,False
-fast-ion loss detector,FastIonLossDetector,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FastIonLossDetector,name,2,False
-alpha particles,CHEBI_30216,http://purl.obolibrary.org/obo/CHEBI_30216,label,2,False
-ITER,ITER,http://fusion-materials-science.org/ontology#ITER,name,1,False
-thermal quench,ThermalQuench,https://w3id.org/feder/ontology/v4/processes#ThermalQuench,name,3,False
-current quench,CurrentQuench,https://w3id.org/feder/ontology/v4/processes#CurrentQuench,name,3,False
-runaway electrons,RunawayElectrons,https://w3id.org/feder/ontology/v4/core#RunawayElectrons,name,2,False
-locked mode,LockedMode,https://w3id.org/feder/ontology/v4/core#LockedMode,name,2,False
-electron temperature,ElectronTemperature,https://w3id.org/feder/ontology/v4/core#ElectronTemperature,name,4,False
-disruption,Disruption,https://w3id.org/feder/ontology/v4/core#Disruption,name,2,False
-internal inductance,InternalInductance,https://w3id.org/feder/ontology/v4/core#InternalInductance,name,2,False
-vertical displacement event,VerticalDisplacementEvent,https://w3id.org/feder/ontology/v4/processes#VerticalDisplacementEvent,name,1,False
-disruption mitigation system,DisruptionMitigationSystem,https://purl.example.org/tok/DisruptionMitigationSystem,name,1,False
-safety factor,SafetyFactor,https://w3id.org/feder/ontology/v4/core#SafetyFactor,name,3,False
-tungsten,Tungsten,https://w3id.org/feder/ontology/v4/common-materials#Tungsten,name,2,False
-radiated power,RadiatedPower,https://w3id.org/feder/ontology/v4/core#RadiatedPower,name,4,False
-thermal energy,ThermalEnergy,https://w3id.org/feder/ontology/v4/core#ThermalEnergy,name,2,False
-tearing mode,TearingMode,https://w3id.org/feder/ontology/v4/processes#TearingMode,name,1,False
-JET,JET,http://fusion-materials-science.org/ontology#JET,name,1,False
-Thomson scattering,ThomsonScattering,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThomsonScattering,name,1,False
-bootstrap current,BootstrapCurrent,https://w3id.org/feder/ontology/v4/core#BootstrapCurrent,name,2,False
-divertor,Divertor,https://w3id.org/feder/ontology/v4/fusion-device-structure#Divertor,name,2,False
-Type I ELM,TypeIELM,http://fusion-materials-science.org/ontology#TypeIELM,label,1,False
-triangularity,Triangularity,https://w3id.org/feder/ontology/v4/core#Triangularity,name,3,False
-plasma facing components,PlasmaFacingComponent,https://w3id.org/feder/ontology/v4/fusion-device-structure#PlasmaFacingComponent,name,1,False
-Greenwald density limit,GreenwaldDensityLimit,https://w3id.org/feder/ontology/v4/core#GreenwaldDensityLimit,name,3,False
-TokSearch,TokSearch,https://w3id.org/feder/ontology/v4/scientific-terms#TokSearch,name,1,False
+term,class_name,class_uri,n_candidates,tie_for_top,merged_duplicates
+edge localized mode,EdgeLocalizedMode,https://w3id.org/feder/ontology/v4/processes#EdgeLocalizedMode,1,False,3
+ELM frequency,ELMFrequency,https://purl.example.org/tok/ELMFrequency,1,False,0
+beam emission spectroscopy,BeamEmissionSpectroscopy,https://w3id.org/feder/ontology/v4/measurement-diagnostics#BeamEmissionSpectroscopy,1,False,0
+density,density,https://w3id.org/feder/ontology/v4/reviewed-definitions#density,1,False,0
+triangularity,Triangularity,https://w3id.org/feder/ontology/v4/core#Triangularity,1,False,2
+H-mode,HMode,https://w3id.org/feder/ontology/v4/core#HMode,1,False,1
+plasma current,PlasmaCurrent,https://w3id.org/feder/ontology/v4/core#PlasmaCurrent,1,False,2
+magnetic field,MagneticField,https://w3id.org/feder/ontology/v4/core#MagneticField,1,False,2
+neutral beam injection,NeutralBeamInjection,https://w3id.org/feder/ontology/v4/processes#NeutralBeamInjection,1,False,0
+first wall,FirstWall,https://w3id.org/feder/ontology/v4/fusion-device-structure#FirstWall,1,False,1
+ASDEX Upgrade,ASDEXUpgrade_Facility,https://w3id.org/feder/ontology/v4/scientific-terms#ASDEXUpgrade_Facility,2,False,0
+fast-ion loss detector,FastIonLossDetector,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FastIonLossDetector,1,False,1
+alpha particles,CHEBI_30216,http://purl.obolibrary.org/obo/CHEBI_30216,1,False,1
+ITER,ITER,http://fusion-materials-science.org/ontology#ITER,1,False,0
+thermal quench,ThermalQuench,https://w3id.org/feder/ontology/v4/processes#ThermalQuench,1,False,2
+current quench,CurrentQuench,https://w3id.org/feder/ontology/v4/processes#CurrentQuench,1,False,2
+runaway electrons,RunawayElectrons,https://w3id.org/feder/ontology/v4/core#RunawayElectrons,1,False,2
+locked mode,LockedMode,https://w3id.org/feder/ontology/v4/core#LockedMode,1,False,1
+electron temperature,ElectronTemperature,https://w3id.org/feder/ontology/v4/core#ElectronTemperature,1,False,3
+disruption,Disruption,https://w3id.org/feder/ontology/v4/core#Disruption,1,False,1
+internal inductance,InternalInductance,https://w3id.org/feder/ontology/v4/core#InternalInductance,1,False,1
+vertical displacement event,VerticalDisplacementEvent,https://w3id.org/feder/ontology/v4/processes#VerticalDisplacementEvent,1,False,0
+Type I ELM,TypeIELM,http://fusion-materials-science.org/ontology#TypeIELM,1,False,0
+tungsten,Tungsten,https://w3id.org/feder/ontology/v4/common-materials#Tungsten,2,False,0
+sputtering,Sputtering,http://fusion-materials-science.org/ontology#Sputtering,1,False,0
+JET,JET,http://fusion-materials-science.org/ontology#JET,1,False,0
+beryllium,BerylliumMaterial,https://w3id.org/feder/ontology/v4/materials#BerylliumMaterial,1,False,0
+Langmuir probe,LangmuirProbe,https://w3id.org/feder/fusion-physics/0.1.0#LangmuirProbe,1,False,1
+infrared thermography,InfraredThermography,https://w3id.org/feder/ontology/v4/materials#InfraredThermography,1,False,1
+ion impact energy,IonImpactEnergy,http://fusion-materials-science.org/ontology#IonImpactEnergy,1,False,0
+ion flux,IonFlux,http://fusion-materials-science.org/ontology#IonFlux,1,False,0
+Thomson scattering,ThomsonScattering,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThomsonScattering,1,False,0
+plasma facing components,PlasmaFacingComponent,https://w3id.org/feder/ontology/v4/fusion-device-structure#PlasmaFacingComponent,1,False,0
+disruption mitigation system,DisruptionMitigationSystem,https://purl.example.org/tok/DisruptionMitigationSystem,1,False,0
+safety factor,SafetyFactor,https://w3id.org/feder/ontology/v4/core#SafetyFactor,1,False,2
+radiated power,RadiatedPower,https://w3id.org/feder/ontology/v4/core#RadiatedPower,1,False,3
+thermal energy,ThermalEnergy,https://w3id.org/feder/ontology/v4/core#ThermalEnergy,1,False,1
+tearing mode,TearingMode,https://w3id.org/feder/ontology/v4/processes#TearingMode,1,False,0
+bootstrap current,BootstrapCurrent,https://w3id.org/feder/ontology/v4/core#BootstrapCurrent,1,False,1
+divertor,Divertor,https://w3id.org/feder/ontology/v4/fusion-device-structure#Divertor,1,False,1
+Greenwald density limit,GreenwaldDensityLimit,https://w3id.org/feder/ontology/v4/core#GreenwaldDensityLimit,1,False,2
+Lorentz force,LorentzForce,https://w3id.org/feder/ontology/v4/scientific-terms#LorentzForce,1,False,0
+TokSearch,TokSearch,https://w3id.org/feder/ontology/v4/scientific-terms#TokSearch,1,False,0

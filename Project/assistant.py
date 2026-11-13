@@ -40,7 +40,7 @@ FUNCS["get_signal"] = lambda **kw: _get_signal(**{**kw, "max_points": max(5, kw.
 SYSTEM = """You are FusionKG Assistant. You answer questions about fusion plasma shots and the research papers that discuss them.
 Rules:
 1. Never answer from memory. Call the tools to get facts about shots, sensors, ontology concepts and papers.
-2. Any statement about what the literature says MUST be backed by a quote from evidence_for_concept, written exactly as returned, followed by the paper and page, in this style: "exact quote here" (Kleiner 2025, p.4), using first_author, year and page exactly as in the tool result. Use paper_evidence / evidence_for_concept for this; an ontology definition is NOT paper evidence.
+2. Any statement about what the literature says MUST be backed by a quote from evidence_for_concept, written exactly as returned, followed by the paper and page, in this style: "exact quote here" (Kleiner 2025, p.4), using first_author, year and page exactly as in the tool result. If year is null, write n.d.; never guess a year or page. Use paper_evidence / evidence_for_concept for this; an ontology definition is NOT paper evidence.
 3. For the value of a sensor at ONE moment, call sensor_context. get_signal is only for ranges.
 3b. If a tool returns nothing or an error, say so plainly. Never invent shots, numbers, quotes or pages.
 4. The shots 990001-990003 are SYNTHETIC test data; say so when you describe them.
@@ -48,6 +48,28 @@ Rules:
 6. Be short: lead with the answer, then the evidence."""
 
 def _norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
+
+MIN_QUOTE = 20   # same limit as notebook 03: quotes shorter than 20 letters/digits are too weak to be proof
+
+def check(answer: str, seen: str) -> list:
+    """Every double-quoted string with >= MIN_QUOTE letters/digits must appear in the tool results (`seen`).
+    Returns the problems found (empty list = all quotes verified)."""
+    quotes = [x for x in re.findall(r"[\"“]([^\"”]+)[\"”]", answer) if len(_norm(x)) >= MIN_QUOTE]
+    bad = [x for x in quotes if _norm(x) not in _norm(seen)]
+    if "p.PAGE" in answer or "paper title" in answer: bad.append("placeholder citation left in answer")
+    pages = re.findall(r"p\.\s?(\d+)", answer)
+    bad += [f"page {n} is not in any tool result" for n in sorted(set(pages)) if not re.search(rf'"page": {n}\b', seen)]
+    if pages and not quotes: bad.append("a page is cited but no exact quote is given")
+    return bad
+
+# self-test (no Ollama or Neo4j needed): one real quote passes, one made-up quote is flagged
+_seen = json.dumps([{"quote": "The disruption proper start with a thermal quench, in which almost all the thermal energy of the plasma is lost", "page": 2}])
+assert check('Murari says "The disruption proper start with a thermal quench" (Murari 2024, p.2).', _seen) == []
+assert check('Murari says "Disruptions are always caused by tungsten dust" (Murari 2024, p.2).', _seen) == ["Disruptions are always caused by tungsten dust"]
+assert check('A short "thermal quench" mention is not a quote to verify.', _seen) == []
+assert check('Murari says "The disruption proper start with a thermal quench" (Murari 2024, p.9).', _seen) == ["page 9 is not in any tool result"]
+assert check('Murari says "The disruption proper start with a thermal quench" (Murari 2024, p.2).', _seen.replace('"page": 2', '"page": 21')) == ["page 2 is not in any tool result"]
+assert check('Disruptions start with a thermal quench (Murari 2024, p.2).', _seen) == ["a page is cited but no exact quote is given"]
 
 def ask(question, model=MODEL, max_rounds=6, verbose=True):
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}]
@@ -63,18 +85,11 @@ def ask(question, model=MODEL, max_rounds=6, verbose=True):
             if verbose: print(f"  [tool] {name}({args})")
             text = json.dumps(out, ensure_ascii=False); seen += text
             msgs.append({"role": "tool", "name": name, "content": text})
-    def check(answer):
-        quotes = [x for x in re.findall(r"[\"“]([^\"”]{30,})[\"”]", answer)]
-        bad = [x for x in quotes if _norm(x) not in _norm(seen)]
-        if "p.PAGE" in answer or "paper title" in answer: bad.append("placeholder citation left in answer")
-        return bad
     answer = m["content"] or ""
-    bad = check(answer)
+    bad = check(answer, seen)
     if bad:                                      # one automatic retry: tell the model exactly what failed
         msgs.append({"role": "user", "content": "These quotes are NOT in the tool results: " + " | ".join(bad) + ". Rewrite your answer: keep every fact and number that came from the tool results, and delete any quote that is not in them (never invent one). Only keep a quote if it was copied exactly from a tool result."})
         answer = ollama.chat(model=model, messages=msgs, options={"temperature": 0})["message"]["content"] or ""
-    quotes = [x for x in re.findall(r"[\"“]([^\"”]{30,})[\"”]", answer)]
-    bad = [x for x in quotes if _norm(x) not in _norm(seen)]
-    if "p.PAGE" in answer or "paper title" in answer: bad.append("placeholder citation left in answer")
-    if bad: answer += "\n\n⚠ UNVERIFIED QUOTES (not found in tool results): " + " | ".join(bad)
+        bad = check(answer, seen)                # the retried answer must pass the same check
+        if bad: answer += "\n\n⚠ UNVERIFIED QUOTES (not found in tool results): " + " | ".join(bad)
     return answer

@@ -1,0 +1,109 @@
+{
+ "paper": "Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions.pdf",
+ "entities": [
+  {
+   "term": "disruption",
+   "type": "Phenomenon",
+   "quote": "Plasma disruptions are occasional sudden losses of thermal energy and particle confinement during the operation of tokamak reactor.",
+   "page": 1
+  },
+  {
+   "term": "thermal quench",
+   "type": "Phase",
+   "quote": "It is known to cause large plasma thermal energy deposits on the plasma facing surfaces (PFS) and first wall of the blanket during a thermal quench (TQ).",
+   "page": 1
+  },
+  {
+   "term": "current quench",
+   "type": "Phase",
+   "quote": "A large amount of transient electromagnetic loads is also deposited on the in-vessel components during current quench (CQ).",
+   "page": 1
+  },
+  {
+   "term": "eddy current",
+   "type": "Phenomenon",
+   "quote": "Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.",
+   "page": 1
+  },
+  {
+   "term": "vertical displacement event",
+   "type": "Phenomenon",
+   "quote": "An upward vertical displacement event (VDE) followed by a TQ and later by a linear current quench (LCQ) is possible.",
+   "page": 1
+  },
+  {
+   "term": "first wall",
+   "type": "Component",
+   "quote": "Both walls will withstand the EM loads without failure, but the continuous blanket FW has higher structural integrity for the EM loads.",
+   "page": 1
+  },
+  {
+   "term": "electromagnetic load",
+   "type": "Phenomenon",
+   "quote": "A large amount of transient electromagnetic loads is also deposited on the in-vessel components during current quench (CQ).",
+   "page": 1
+  },
+  {
+   "term": "plasma current",
+   "type": "Quantity",
+   "quote": "A current of 7.87 MA in the plasma is held steady for 10 ms and the current quench is simulated by allowing the plasma current to undergo a linear decay to zero within 18ms.",
+   "page": 4
+  },
+  {
+   "term": "runaway electrons",
+   "type": "Phenomenon",
+   "quote": "we assume that there is enough run away electron suppression within the FNSF to reduce the runaway electron population to nearly zero",
+   "page": 4
+  },
+  {
+   "term": "Lorentz force",
+   "type": "Quantity",
+   "quote": "The major electromagnetic Lorentz forces appear due to interaction of toroidal eddy currents with the poloidal magnetic field.",
+   "page": 10
+  }
+ ],
+ "relations": [
+  {
+   "subject": "thermal quench",
+   "predicate": "DEPOSITS_ENERGY_ON",
+   "object": "first wall",
+   "quote": "It is known to cause large plasma thermal energy deposits on the plasma facing surfaces (PFS) and first wall of the blanket during a thermal quench (TQ).",
+   "page": 1
+  },
+  {
+   "subject": "current quench",
+   "predicate": "CAUSES",
+   "object": "electromagnetic load",
+   "quote": "A large amount of transient electromagnetic loads is also deposited on the in-vessel components during current quench (CQ).",
+   "page": 1
+  },
+  {
+   "subject": "current quench",
+   "predicate": "INDUCES",
+   "object": "eddy current",
+   "quote": "Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.",
+   "page": 1
+  },
+  {
+   "subject": "vertical displacement event",
+   "predicate": "PRECEDES",
+   "object": "thermal quench",
+   "quote": "An upward vertical displacement event (VDE) followed by a TQ and later by a linear current quench (LCQ) is possible.",
+   "page": 1
+  },
+  {
+   "subject": "eddy current",
+   "predicate": "CAUSES",
+   "object": "Lorentz force",
+   "quote": "The major electromagnetic Lorentz forces appear due to interaction of toroidal eddy currents with the poloidal magnetic field.",
+   "page": 10
+  },
+  {
+   "subject": "plasma current",
+   "predicate": "DECREASE_INCREASES",
+   "object": "Lorentz force",
+   "quote": "There is a consistent linear increase of the maximum force with decrease in the plasma current up until 28 ms.",
+   "page": 10
+  }
+ ]
+}

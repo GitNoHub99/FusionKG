@@ -1,67 +1,81 @@
-term,times_used,closest_ontology_names
-peeling-ballooning mode,9,peeling ballooning boundary; peeling ballooning stability model; elming h mode
-energetic ions,7,energetic particles; profile of energetic ions; energetic particle
-pedestal,6,pedestal width; pedestal region; pedestal pressure
-ballooning mode,5,tearing mode; elming hmode; elming h mode
-negative triangularity,5,triangularity; upper triangularity; lower triangularity
-DisruptionBench,5,disruption time; disruption; disruption cause
-DIII-D,5,
-sawtooth,4,sawtooth crash; sawtooth period; sawtooth amplitude
-impurity injection,4,impurity ion; impurity radiation; wimpurity contamination
-disruption mitigation,4,disruption mitigation system; disruption mitigation process; disruption time
-M3D-C1,4,m3 d c1 model; m3 dc1 model
-disruption prediction,4,disruption time; disruption process; distribution function
-massive gas injection,4,massive gas injection system; materials section
-Alcator C-Mod,3,ablation cloud; activation model
-radiation,3,irradiation; icf radiation; all radiation
-DisruptionPy,3,disruption; disruption time; disruption process
-skin current,3,driven current; plasma current; runaway current
-current channel contraction,3,co current injection; beam current fraction; halo current formation
-current spike,3,current profile; current drive; current sensing
-parallel electric field,2,radial electric field; critical electric field; electric field
-MDSplus,2,
-ELM crash,2,elm crash event; elmcrash event; ecrh
-loss of confinement,2,energy confinement; plasma confinement volume; plasma confinement process
-electron temperature hollowness,2,electron temperature profile; electron temperature; electron temperature profile datum
-MAST,2,mass; mass unit
-disruption avoidance,2,disruption time; disruption process; disruption cause
-EAST,2,
-electromagnetic load,2,toroidal magnetic field; magnetic field; electric field
-argon,2,carbon; argon ion
-CCNN,2,
-limit cycle oscillation,2,title section
-stochastic magnetic field,2,toroidal magnetic field; magnetic field; poloidal magnetic field
-pedestal density,2,pedestal electron density; neutral density; pedestal width
-heat load,2,heat flux; heatmap; shear layer
-fast-ion losses,2,fast ion loss detector; fast ions; fast ion
-divertor current,2,driven current; divertor region; divertor detachment
-ELM-free regime,1,elm energy; confinement regime
-JT-60U,1,
-Alcator C-Mod disruptions,1,fast ion distribution; time to disruption; plasma disruption process
-tokamak components,1,tokamak process; detector component; plasma facing component
-ITER requirements,1,requirements section; equipment
-HDL,1,
-ELITE,1,site; limiter; iter
-feature extraction,1,heat extraction system; figures section; beam current fraction
-small ELM,1,metallic element
-edge cooling,1,edge collisionality
-core performance,1,lorentz force
-QH-mode,1,q h mode; qhmode; h mode
-MEGA,1,metal
-pressure gradient,1,pressure gradient drive; pressure profile; pressure spike
-KPRAD,1,
-NSTX,1,
-SPARC,1,sipa
-neon,1,neutron; neon ion
-eddy current,1,wall eddy currents; driven current; runaway current
-vertical displacement,1,vertical displacement event; atomic displacements; vertical displacement event process
-ITPA scaling,1,scaling law; empirical scaling law
-MARFE,1,image
-radiation positive feedback instability,1,radiative thermal cooling instability; resistive mhd instability; fast ion driven instability
-disruption prevention,1,disruption onset event; disruption time; disruption process
-metallic wall,1,metallic material; metallic element; metallic system
-D-alpha emission,1,h alpha emission; halpha emission; h alpha emission datum
-L-H power threshold,1,
-BALOO,1,alloy
-DIII-D shot 193843,1,
-experimental machines,1,experimental run; experimental pulse; experimental pulse type
+term,times_used
+peeling-ballooning mode,14
+pedestal,8
+DIII-D,7
+energetic ions,7
+ballooning mode,6
+negative triangularity,5
+DisruptionBench,5
+massive gas injection,4
+sawtooth,4
+impurity injection,4
+disruption prediction,4
+eddy current,4
+M3D-C1,4
+disruption mitigation,4
+electromagnetic load,4
+electron drift wave,3
+Alcator C-Mod,3
+QH-mode,3
+DisruptionPy,3
+current channel contraction,3
+skin current,3
+current spike,3
+radiation,3
+electron temperature hollowness,2
+resonant magnetic perturbation,2
+stochastic magnetic field,2
+heat load,2
+pedestal density,2
+disruption avoidance,2
+electron cyclotron heating,2
+EAST,2
+MAST-U shot 45270,2
+ELM crash,2
+pedestal turbulence,2
+D-alpha emission,2
+loss of confinement,2
+MAST,2
+MDSplus,2
+fast-ion losses,2
+divertor current,2
+argon,2
+parallel electric field,2
+CCNN,2
+limit cycle oscillation,2
+Alcator C-Mod disruptions,1
+ELM-free regime,1
+HDL,1
+BALOO,1
+ITER requirements,1
+JT-60U,1
+small ELM,1
+ELITE,1
+core performance,1
+feature extraction,1
+DIII-D shot 193843,1
+tokamak components,1
+ITPA scaling,1
+L-H power threshold,1
+ELM suppression,1
+EPED model,1
+ELM energy loss,1
+pedestal recovery,1
+TEM-like mode,1
+MEGA,1
+pressure gradient,1
+KPRAD,1
+NSTX,1
+JET shot 84782,1
+MAST-U,1
+metallic wall,1
+peeling mode,1
+SPARC,1
+neon,1
+vertical displacement,1
+density profile steepening,1
+MARFE,1
+radiation positive feedback instability,1
+disruption prevention,1
+edge cooling,1
+experimental machines,1

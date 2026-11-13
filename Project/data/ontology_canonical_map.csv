@@ -1,0 +1,372 @@
+label,namespace,iri,canonical_label,canonical_namespace,canonical_iri
+interferometry measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#InterferometryMeasurementProcess,interferometry measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#InterferometryMeasurementProcess
+first-wall area,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FirstWallArea,first-wall area,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FirstWallArea
+three-dimensional SIMS,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ThreeDimensionalSIMS,three-dimensional SIMS,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThreeDimensionalSIMS
+polarimeter measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PolarimeterMeasurementProcess,polarimeter measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PolarimeterMeasurementProcess
+mode number decomposition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ModeNumberDecomposition,mode number decomposition,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ModeNumberDecomposition
+timing receiver,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#TimingReceiver,timing receiver,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#TimingReceiver
+Fokker-Planck equation,processes,https://w3id.org/feder/ontology/v4/processes#FokkerPlanckEquation,Fokker-Planck equation,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FokkerPlanckEquation
+scrape-off layer,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#ScrapeOffLayer,scrape-off layer,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ScrapeOffLayer
+material,common-materials,https://w3id.org/feder/ontology/v4/common-materials#Material,materials section,obo,http://purl.obolibrary.org/obo/IAO_0000633
+runaway electron,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#runaway_electron,runaway electrons,core,https://w3id.org/feder/ontology/v4/core#RunawayElectrons
+magnetic diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MagneticDiagnosticInstrument,magnetic diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MagneticDiagnosticInstrument
+Output,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Output,output,core,https://w3id.org/feder/ontology/v4/core#Output
+ElectricCurrent,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ElectricCurrent,electric current,core,https://w3id.org/feder/ontology/v4/core#ElectricCurrent
+extreme ultraviolet spectroscopy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EUVSpectroscopy,extreme ultraviolet spectroscopy,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#EUVSpectroscopy
+plasma edge,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#PlasmaEdge,plasma edge,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PlasmaEdge
+scientific model,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#ScientificModel,Scientific Model,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#ScientificModelTerm
+fast ion loss detector,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FastIonLossDetector,fast ion loss detector,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FastIonLossDetector
+calibration transfer,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CalibrationTransfer,calibration transfer,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#CalibrationTransfer
+ShotEvent,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ShotEvent,shot event,core,https://w3id.org/feder/ontology/v4/core#ShotEvent
+PhysicalQuantity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PhysicalQuantity,physical quantity,core,https://w3id.org/feder/ontology/v4/core#PhysicalQuantity
+ICF diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ICFDiagnostic,ICF diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ICFDiagnostic
+velocity distribution,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#VelocityDistribution,velocity distribution,core,https://w3id.org/feder/ontology/v4/core#VelocityDistribution
+point defects,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#point_defects,point defect,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#point_defect
+grazing incidence X-ray diffraction,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#GrazingIncidenceXRayDiffraction,grazing incidence X-ray diffraction,materials,https://w3id.org/feder/ontology/v4/materials#GrazingIncidenceXRayDiffraction
+target plate,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#TargetPlate,target plate,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#TargetPlate
+reduced-activation ferritic-martensitic steel,tok,https://purl.example.org/tok/ReducedActivationFerriticMartensiticSteel,reduced activation ferritic-martensitic steel,materials,https://w3id.org/feder/ontology/v4/materials#ReducedActivationFerriticMartensiticSteel
+stored energy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#StoredEnergy,stored energy,core,https://w3id.org/feder/ontology/v4/core#StoredEnergy
+kinetic energy,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#KineticEnergy,kinetic energy,core,https://w3id.org/feder/ontology/v4/core#KineticEnergy
+neutron diagnostics,fuel,http://w3id.org/fuel/neutron_diagnostics,neutron diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronDiagnostic
+neutron time-of-flight spectrometer measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutronTimeOfFlightSpectrometerMeasurementProcess,neutron time-of-flight spectrometer measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronTimeOfFlightSpectrometerMeasurementProcess
+Thomson scattering diagnostic measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ThomsonScatteringDiagnosticMeasurementProcess,ThomsonScatteringDiagnosticMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThomsonScatteringDiagnosticMeasurementProcess
+mirnov coil measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MirnovCoilMeasurementProcess,MirnovCoilMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MirnovCoilMeasurementProcess
+fast ion d-alpha spectroscopy measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FastIonDAlphaSpectroscopyMeasurementProcess,fast ion d-alpha spectroscopy measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FastIonDAlphaSpectroscopyMeasurementProcess
+tables section,obo,http://purl.obolibrary.org/obo/IAO_0000645,table,obo,http://purl.obolibrary.org/obo/IAO_0000306
+NormalizedBeta,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NormalizedBeta,normalized beta,core,https://w3id.org/feder/ontology/v4/core#NormalizedBeta
+PressureProfile,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PressureProfile,pressure profile,core,https://w3id.org/feder/ontology/v4/core#PressureProfile
+microchannel plate,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MicrochannelPlate,microchannel plate,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MicrochannelPlate
+structured light scanning,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#StructuredLightScanning,structured light scanning,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#StructuredLightScanning
+rietveld refinement,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RietveldRefinement,rietveld refinement,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RietveldRefinement
+interferometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Interferometry,Interferometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Interferometry
+ConfinementRegime,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ConfinementRegime,confinementRegime,core,https://w3id.org/feder/ontology/v4/core#ConfinementRegime
+safety factor,tok,https://purl.example.org/tok/SafetyFactor,safety factor,core,https://w3id.org/feder/ontology/v4/core#SafetyFactor
+profile reflectometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ProfileReflectometry,profile reflectometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ProfileReflectometry
+current ramp-up process,processes,https://w3id.org/feder/ontology/v4/processes#CurrentRampUpProcess,current ramp-up process,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#CurrentRampUpProcess
+activation foil counting,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ActivationFoilCounting,activation foil counting,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ActivationFoilCounting
+quadrupole mass spectrometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#QuadrupoleMassSpectrometry,quadrupole mass spectrometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#QuadrupoleMassSpectrometry
+physical sputtering,processes,https://w3id.org/feder/ontology/v4/processes#PhysicalSputtering,physical sputtering,materials,https://w3id.org/feder/ontology/v4/materials#PhysicalSputtering
+strike point position,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#StrikePointPosition,strike point position,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#StrikePointPosition
+material entity,obo,http://purl.obolibrary.org/obo/BFO_0000040,material entity,materials,https://w3id.org/feder/ontology/v4/materials#MaterialEntity
+energetic particle,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#EnergeticParticle,energetic particle,core,https://w3id.org/feder/ontology/v4/core#EnergeticParticle
+electron,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#Electron,electron,core,https://w3id.org/feder/ontology/v4/core#Electron
+loop voltage,tok,https://purl.example.org/tok/LoopVoltage,loop voltage,core,https://w3id.org/feder/ontology/v4/core#LoopVoltage
+DerivedQuantity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DerivedQuantity,derived quantity,core,https://w3id.org/feder/ontology/v4/core#DerivedQuantity
+neutron diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutronDiagnostic,neutron diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronDiagnostic
+FlatTopPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FlatTopPhase,flat-top phase,core,https://w3id.org/feder/ontology/v4/core#FlatTopPhase
+charged particles,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ChargedParticles,charged particles,core,https://w3id.org/feder/ontology/v4/core#ChargedParticles
+free electron,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FreeElectron,free electron,core,https://w3id.org/feder/ontology/v4/core#FreeElectron
+optical diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#OpticalDiagnostic,optical diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#OpticalDiagnostic
+ImpurityConcentration,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ImpurityConcentration,impurity concentration,core,https://w3id.org/feder/ontology/v4/core#ImpurityConcentration
+interferometer measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#InterferometerMeasurementProcess,interferometer measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#InterferometerMeasurementProcess
+spectroradiometric calibration,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SpectroradiometricCalibration,spectroradiometric calibration,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SpectroradiometricCalibration
+rayleigh calibration,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RayleighCalibration,rayleigh calibration,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RayleighCalibration
+Proton,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Proton,proton,core,https://w3id.org/feder/ontology/v4/core#Proton
+squareness,tok,https://purl.example.org/tok/Squareness,squareness,core,https://w3id.org/feder/ontology/v4/core#Squareness
+optical diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#OpticalDiagnosticInstrument,optical diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#OpticalDiagnosticInstrument
+MagneticField,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MagneticField,magnetic field,core,https://w3id.org/feder/ontology/v4/core#MagneticField
+optical profilometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#OpticalProfilometry,optical profilometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#OpticalProfilometry
+infrared thermography measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#InfraredThermographyMeasurementProcess,InfraredThermographyMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#InfraredThermographyMeasurementProcess
+plasma boundary,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#PlasmaBoundary,plasma boundary,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PlasmaBoundary
+tensile testing,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#TensileTesting,tensile testing,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#TensileTesting
+FluxSurface,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FluxSurface,flux surface,core,https://w3id.org/feder/ontology/v4/core#FluxSurface
+spatial fourier decomposition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SpatialFourierDecomposition,spatial fourier decomposition,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SpatialFourierDecomposition
+gamma-ray spectroscopy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#GammaRaySpectroscopy,gamma-ray spectroscopy,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#GammaRaySpectroscopy
+vacancies and self-interstitial atoms,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#VacanciesAndSelfInterstitialAtoms,vacancies and self-interstitial atoms,core,https://w3id.org/feder/ontology/v4/core#VacanciesAndSelfInterstitialAtoms
+neutron irradiation,processes,https://w3id.org/feder/ontology/v4/processes#NeutronIrradiation,neutron irradiation,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#NeutronIrradiation
+bootstrap current,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#BootstrapCurrent,bootstrap current,core,https://w3id.org/feder/ontology/v4/core#BootstrapCurrent
+particle diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ParticleDiagnostic,particle diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ParticleDiagnostic
+ElectronTemperature,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ElectronTemperature,electron temperature,core,https://w3id.org/feder/ontology/v4/core#ElectronTemperature
+data acquisition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DataAcquisition,data acquisition,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#DataAcquisition
+separatrix,metrics,https://w3id.org/feder/ontology/v4/metrics#Separatrix,last closed flux surface,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#last_closed_flux_surface
+resistive wall,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#ResistiveWall,resistive wall,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ResistiveWall
+microwave diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MicrowaveDiagnostic,microwave diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MicrowaveDiagnostic
+Thomson scattering measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ThomsonScatteringMeasurementProcess,Thomson Scattering Measurement Process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThomsonScatteringMeasurementProcess
+soft X-ray diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SoftXRayDiagnostic,soft X-ray diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SoftXRayDiagnostic
+Isotope,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Isotope,isotope,core,https://w3id.org/feder/ontology/v4/core#Isotope
+diagnostic port,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#DiagnosticPort,diagnostic port,fuel,http://w3id.org/fuel/diagnostic_port
+magnetised plasma,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#MagnetisedPlasma,magnetised plasma,core,https://w3id.org/feder/ontology/v4/core#MagnetisedPlasma
+plasma state,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#Plasma_State,plasma state,core,https://w3id.org/feder/ontology/v4/core#PlasmaState
+saddle loop measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SaddleLoopMeasurementProcess,SaddleLoopMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SaddleLoopMeasurementProcess
+hard X-ray detector measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HardXRayDetectorMeasurementProcess,hard X-ray detector measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#HardXRayDetectorMeasurementProcess
+internal inductance,tok,https://purl.example.org/tok/InternalInductance,internal inductance,core,https://w3id.org/feder/ontology/v4/core#InternalInductance
+FusionDevice,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FusionDevice,fusion device,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#FusionDevice
+TwoDimensionalMap,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#TwoDimensionalMap,two-dimensional map,core,https://w3id.org/feder/ontology/v4/core#TwoDimensionalMap
+diagnostic instrument manipulator,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DiagnosticInstrumentManipulator,diagnostic instrument manipulator,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#DiagnosticInstrumentManipulator
+suprathermal electrons,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#suprathermal_electrons,suprathermal electron,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#suprathermal_electron
+ChemicalElement,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ChemicalElement,chemical element,obo,http://purl.obolibrary.org/obo/CHEBI_33250
+energetic particles,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#energetic_particles,energetic particle,core,https://w3id.org/feder/ontology/v4/core#EnergeticParticle
+radial electric field,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#RadialElectricField,radial electric field,core,https://w3id.org/feder/ontology/v4/core#RadialElectricField
+Langmuir probe measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LangmuirProbeMeasurementProcess,Langmuir Probe Measurement Process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#LangmuirProbeMeasurementProcess
+Grad-Shafranov equation,processes,https://w3id.org/feder/ontology/v4/processes#GradShafranovEquation,Grad-Shafranov equation,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#GradShafranovEquation
+figures section,obo,http://purl.obolibrary.org/obo/IAO_0000622,figure,obo,http://purl.obolibrary.org/obo/IAO_0000308
+current drive,processes,https://w3id.org/feder/ontology/v4/processes#CurrentDrive,current drive,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#CurrentDrive
+fast ion,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#fast_ion,fast ions,core,https://w3id.org/feder/ontology/v4/core#FastIons
+berkovich nanoindentation,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BerkovichNanoindentation,berkovich nanoindentation,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#BerkovichNanoindentation
+diagnostic system,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#DiagnosticSystem,Diagnostic System,core,https://w3id.org/feder/ontology/v4/core#DiagnosticSystem
+MagneticField,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MagneticField,magnetic field,core,https://w3id.org/feder/ontology/v4/core#MagneticField
+ElectronDensity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ElectronDensity,electron density,core,https://w3id.org/feder/ontology/v4/core#ElectronDensity
+ElectronTemperature,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ElectronTemperature,electron temperature,core,https://w3id.org/feder/ontology/v4/core#ElectronTemperature
+plasma radiation process,processes,https://w3id.org/feder/ontology/v4/processes#PlasmaRadiationProcess,plasma radiation process,tok,https://purl.example.org/tok/PlasmaRadiationProcess
+MajorRadius,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MajorRadius,major radius,core,https://w3id.org/feder/ontology/v4/core#MajorRadius
+diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#DiagnosticInstrument,diagnostic instrument,core,https://w3id.org/feder/ontology/v4/core#DiagnosticInstrument
+internal transport,processes,https://w3id.org/feder/ontology/v4/processes#InternalTransport,internal transport,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#InternalTransport
+ToroidalMagneticField,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ToroidalMagneticField,toroidal magnetic field,core,https://w3id.org/feder/ontology/v4/core#ToroidalMagneticField
+Neutron,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Neutron,neutron,core,https://w3id.org/feder/ontology/v4/core#Neutron
+plasma heating process,processes,https://w3id.org/feder/ontology/v4/processes#PlasmaHeatingProcess,plasma heating process,tok,https://purl.example.org/tok/PlasmaHeatingProcess
+thermal energy,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ThermalEnergy,thermal energy,core,https://w3id.org/feder/ontology/v4/core#ThermalEnergy
+RadiatedPower,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RadiatedPower,radiated power,core,https://w3id.org/feder/ontology/v4/core#RadiatedPower
+AuxiliaryHeatingPower,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#AuxiliaryHeatingPower,auxiliary heating power,core,https://w3id.org/feder/ontology/v4/core#AuxiliaryHeatingPower
+SafetyFactor,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SafetyFactor,safety factor,core,https://w3id.org/feder/ontology/v4/core#SafetyFactor
+Boltzmann equation,processes,https://w3id.org/feder/ontology/v4/processes#BoltzmannEquation,Boltzmann equation,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#BoltzmannEquation
+edge-localized mode,processes,https://w3id.org/feder/ontology/v4/processes#EdgeLocalizedMode,edge localized mode,core,https://w3id.org/feder/ontology/v4/core#EdgeLocalizedMode
+MHD model,processes,https://w3id.org/feder/ontology/v4/processes#MHDModel,MHD model,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#MHDModel
+MinorRadius,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MinorRadius,minor radius,core,https://w3id.org/feder/ontology/v4/core#MinorRadius
+IonTemperature,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#IonTemperature,ion temperature,core,https://w3id.org/feder/ontology/v4/core#IonTemperature
+PoloidalMagneticField,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PoloidalMagneticField,poloidal magnetic field,core,https://w3id.org/feder/ontology/v4/core#PoloidalMagneticField
+pellet ablation,processes,https://w3id.org/feder/ontology/v4/processes#PelletAblation,pellet ablation,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PelletAblation
+plasma-material interaction process,materials,https://w3id.org/feder/ontology/v4/materials#PlasmaMaterialInteractionProcess,plasma-material interaction process,processes,https://w3id.org/feder/ontology/v4/processes#PlasmaMaterialInteractionProcess
+Elongation,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Elongation,elongation,core,https://w3id.org/feder/ontology/v4/core#Elongation
+ElectronDensity,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ElectronDensity,electron density,core,https://w3id.org/feder/ontology/v4/core#ElectronDensity
+FusionPower,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FusionPower,fusion power,core,https://w3id.org/feder/ontology/v4/core#FusionPower
+EnergyConfinementTime,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EnergyConfinementTime,energy confinement time,core,https://w3id.org/feder/ontology/v4/core#EnergyConfinementTime
+PlasmaCurrent,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaCurrent,plasma current,core,https://w3id.org/feder/ontology/v4/core#PlasmaCurrent
+ElectricCurrent,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ElectricCurrent,electric current,core,https://w3id.org/feder/ontology/v4/core#ElectricCurrent
+diagnostic modality,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#DiagnosticModality,Diagnostic Modality,core,https://w3id.org/feder/ontology/v4/core#DiagnosticModality
+radiated power,tok,https://purl.example.org/tok/RadiatedPower,radiated power,core,https://w3id.org/feder/ontology/v4/core#RadiatedPower
+laser energy,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#LaserEnergy,laser energy,core,https://w3id.org/feder/ontology/v4/core#LaserEnergy
+Tokamak,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Tokamak,tokamak,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Tokamak
+grazing incidence X-ray diffraction,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#GrazingIncidenceXRayDiffraction,grazing incidence X-ray diffraction,materials,https://w3id.org/feder/ontology/v4/materials#GrazingIncidenceXRayDiffraction
+infrared thermography,materials,https://w3id.org/feder/ontology/v4/materials#InfraredThermography,InfraredThermography,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#InfraredThermography
+Pressure,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Pressure,pressure,core,https://w3id.org/feder/ontology/v4/core#Pressure
+PlasmaVolume,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaVolume,plasma volume,core,https://w3id.org/feder/ontology/v4/core#PlasmaVolume
+resistive diffusion,processes,https://w3id.org/feder/ontology/v4/processes#ResistiveDiffusion,resistive diffusion,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ResistiveDiffusion
+tokamak discharge,tok,https://purl.example.org/tok/TokamakDischarge,plasma shot,core,https://w3id.org/feder/ontology/v4/core#PlasmaShot
+cyclotron frequency,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#CyclotronFrequency,cyclotron frequency,core,https://w3id.org/feder/ontology/v4/core#CyclotronFrequency
+tokamak device,tok,https://purl.example.org/tok/TokamakDevice,tokamak,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Tokamak
+Debye Length,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DebyeLength,Debye Length,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#DebyeLength
+Triangularity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Triangularity,triangularity,core,https://w3id.org/feder/ontology/v4/core#Triangularity
+radiation transport,processes,https://w3id.org/feder/ontology/v4/processes#RadiationTransport,radiation transport,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#RadiationTransport
+sputtering process,processes,https://w3id.org/feder/ontology/v4/processes#SputteringProcess,sputtering process,materials,https://w3id.org/feder/ontology/v4/materials#SputteringProcess
+Deuterium,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Deuterium,deuterium,obo,http://purl.obolibrary.org/obo/CHEBI_29303
+fast ions,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FastIons,fast ions,core,https://w3id.org/feder/ontology/v4/core#FastIons
+thermal quench,processes,https://w3id.org/feder/ontology/v4/processes#ThermalQuench,thermal quench,core,https://w3id.org/feder/ontology/v4/core#ThermalQuench
+radiation damage,processes,https://w3id.org/feder/ontology/v4/processes#RadiationDamage,radiation damage,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#RadiationDamage
+Phenomenon,ontology,http://fusion-materials-science.org/ontology#Phenomenon,Phenomenon,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#Phenomenon
+RadiatedPower,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RadiatedPower,radiated power,core,https://w3id.org/feder/ontology/v4/core#RadiatedPower
+plasma-facing material,tok,https://purl.example.org/tok/PlasmafacingMaterial,plasma-facing material,materials,https://w3id.org/feder/ontology/v4/materials#PlasmaFacingMaterial
+measurement datum,obo,http://purl.obolibrary.org/obo/IAO_0000109,measurement datum,core,https://w3id.org/feder/ontology/v4/core#MeasurementDatum
+magnetic diagnostic instrument,tok,https://purl.example.org/tok/MagneticDiagnostic,magnetic diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MagneticDiagnosticInstrument
+Ohm s law,processes,https://w3id.org/feder/ontology/v4/processes#OhmsLaw,Ohm s law,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#OhmSLaw
+neutron irradiation damage process,processes,https://w3id.org/feder/ontology/v4/processes#NeutronIrradiationDamageProcess,neutron irradiation damage process,materials,https://w3id.org/feder/ontology/v4/materials#NeutronIrradiationDamageProcess
+radiated power datum,tok,https://purl.example.org/tok/RadiatedPowerDatum,RadiatedPowerDatum,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RadiatedPowerDatum
+limiter,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Limiter,limiter,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Limiter
+surface profilometry,materials,https://w3id.org/feder/ontology/v4/materials#SurfaceProfilometry,SurfaceProfilometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SurfaceProfilometry
+primary knock-on atom,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PrimaryKnockOnAtom,primary knock-on atom,core,https://w3id.org/feder/ontology/v4/core#PrimaryKnockOnAtom
+normalised beta,tok,https://purl.example.org/tok/NormalisedBeta,beta N,core,https://w3id.org/feder/ontology/v4/core#BetaN
+profile reflectometry measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ProfileReflectometryMeasurementProcess,ProfileReflectometryMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ProfileReflectometryMeasurementProcess
+tensile testing,materials,https://w3id.org/feder/ontology/v4/materials#TensileTesting,tensile testing,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#TensileTesting
+tomography,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Tomography,tomography,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Tomography
+long-range material transport,materials,https://w3id.org/feder/ontology/v4/materials#LongRangeMaterialTransport,long-range material transport,processes,https://w3id.org/feder/ontology/v4/processes#LongRangeMaterialTransport
+facing material,materials,https://w3id.org/feder/ontology/v4/materials#FacingMaterial,facing material,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FacingMaterial
+surface profilometry measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SurfaceProfilometryMeasurementProcess,SurfaceProfilometryMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SurfaceProfilometryMeasurementProcess
+integrated data analysis,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#IntegratedDataAnalysis,integrated data analysis,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#IntegratedDataAnalysis
+vacuum ultraviolet spectroscopy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#VUVSpectroscopy,vacuum ultraviolet spectroscopy,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#VUVSpectroscopy
+divertor,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Divertor,divertor,tok,https://purl.example.org/tok/Divertor
+AlphaParticle,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#AlphaParticle,alpha particle,obo,http://purl.obolibrary.org/obo/CHEBI_30216
+outgassing mass spectrometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#OutgassingMassSpectrometry,outgassing mass spectrometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#OutgassingMassSpectrometry
+Electric Field,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#ElectricField,Electric Field,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#electric_field
+plasma volume,tok,https://purl.example.org/tok/PlasmaVolume,plasma volume,core,https://w3id.org/feder/ontology/v4/core#PlasmaVolume
+transmutation process,processes,https://w3id.org/feder/ontology/v4/processes#TransmutationProcess,transmutation process,materials,https://w3id.org/feder/ontology/v4/materials#TransmutationProcess
+soft X-ray diagnostic,tok,https://purl.example.org/tok/SoftXRayDiagnostic,soft X-ray diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SoftXRayDiagnostic
+diagnostic instrument,tok,https://purl.example.org/tok/DiagnosticInstrument,diagnostic instrument,core,https://w3id.org/feder/ontology/v4/core#DiagnosticInstrument
+collective thomson scattering measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CollectiveThomsonScatteringMeasurementProcess,collective thomson scattering measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#CollectiveThomsonScatteringMeasurementProcess
+LineIntegratedElectronDensity,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#LineIntegratedElectronDensity,line-integrated electron density,core,https://w3id.org/feder/ontology/v4/core#LineIntegratedElectronDensity
+contact profilometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ContactProfilometry,contact profilometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ContactProfilometry
+flux loop,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FluxLoop,FluxLoop,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FluxLoop
+fast electrons,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FastElectrons,fast electrons,core,https://w3id.org/feder/ontology/v4/core#FastElectrons
+neutral beam,processes,https://w3id.org/feder/ontology/v4/processes#NeutralBeam,neutral beam,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#NeutralBeam
+confocal microscopy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ConfocalMicroscopy,confocal microscopy,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ConfocalMicroscopy
+SphericalTokamak,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SphericalTokamak,spherical tokamak,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#SphericalTokamak
+fusion plasma,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#FusionPlasma,fusion plasma,core,https://w3id.org/feder/ontology/v4/core#FusionPlasma
+UnintentionalFallingObjectEvent,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#UnintentionalFallingObjectEvent,unintentional falling object event,core,https://w3id.org/feder/ontology/v4/core#UnintentionalFallingObjectEvent
+instrument response function,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#InstrumentResponseFunction,instrument response function,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#InstrumentResponseFunction
+list-mode acquisition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ListModeAcquisition,list-mode acquisition,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ListModeAcquisition
+imploding shell,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#ImplodingShell,imploding shell,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ImplodingShell
+co-deposition process,processes,https://w3id.org/feder/ontology/v4/processes#CoDepositionProcess,co-deposition process,materials,https://w3id.org/feder/ontology/v4/materials#CoDepositionProcess
+confining magnetic field,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ConfiningMagneticField,confining magnetic field,core,https://w3id.org/feder/ontology/v4/core#ConfiningMagneticField
+LMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LMode,L-mode,core,https://w3id.org/feder/ontology/v4/core#LMode
+ShotPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ShotPhase,shot phase,core,https://w3id.org/feder/ontology/v4/core#ShotPhase
+poloidal magnetic flux,tok,https://purl.example.org/tok/PoloidalMagneticFlux,PoloidalMagneticFlux,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PoloidalMagneticFlux
+nIST-traceable calibration,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NISTTraceableCalibration,nIST-traceable calibration,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NISTTraceableCalibration
+heavy ion beam probe measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HeavyIonBeamProbeMeasurementProcess,heavy ion beam probe measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#HeavyIonBeamProbeMeasurementProcess
+sawtooth crash,processes,https://w3id.org/feder/ontology/v4/processes#SawtoothCrash,sawtooth crash,core,https://w3id.org/feder/ontology/v4/core#SawtoothCrash
+runaway electron diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RunawayElectronDiagnostic,runaway electron diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RunawayElectronDiagnostic
+soft X-ray diagnostic measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SoftXRayDiagnosticMeasurementProcess,soft X-ray diagnostic measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SoftXRayDiagnosticMeasurementProcess
+quality control,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#QualityControl,quality control,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#QualityControl
+trapped electron,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#TrappedElectron,trapped electron,core,https://w3id.org/feder/ontology/v4/core#TrappedElectron
+fracture toughness testing,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FractureToughnessTesting,fracture toughness testing,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FractureToughnessTesting
+spatial distribution,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#SpatialDistribution,spatial distribution,core,https://w3id.org/feder/ontology/v4/core#SpatialDistribution
+Radiation Hydrodynamic Model / Radiation Hydrodynamics Model,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#RadiationHydrodynamicsModel,Radiation Hydrodynamic Model / Radiation Hydrodynamics Model,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#RadiationHydrodynamicModel
+Debye length,tok,https://purl.example.org/tok/DebyeLength,Debye Length,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#DebyeLength
+magnetic diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MagneticDiagnostic,magnetic diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MagneticDiagnostic
+limiter,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Limiter,limiter,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Limiter
+Stellarator,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Stellarator,stellarator,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Stellarator
+forward-model deconvolution,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ForwardModelDeconvolution,forward-model deconvolution,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ForwardModelDeconvolution
+self-interstitial atom,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#SelfInterstitialAtom,self-interstitial atom,core,https://w3id.org/feder/ontology/v4/core#SelfInterstitialAtom
+ELMingHMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ELMingHMode,ELMing H-mode,core,https://w3id.org/feder/ontology/v4/core#ELMingHMode
+plasma frequency,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PlasmaFrequency,plasma frequency,core,https://w3id.org/feder/ontology/v4/core#PlasmaFrequency
+fast electron,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#fast_electron,fast electrons,core,https://w3id.org/feder/ontology/v4/core#FastElectrons
+IonTemperature,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#IonTemperature,ion temperature,core,https://w3id.org/feder/ontology/v4/core#IonTemperature
+BetaN,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BetaN,beta N,core,https://w3id.org/feder/ontology/v4/core#BetaN
+runaway electrons,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#RunawayElectrons,runaway electrons,core,https://w3id.org/feder/ontology/v4/core#RunawayElectrons
+SafetyFactorProfile,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SafetyFactorProfile,safety factor profile,core,https://w3id.org/feder/ontology/v4/core#SafetyFactorProfile
+reflectometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Reflectometry,Reflectometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Reflectometry
+current quench,processes,https://w3id.org/feder/ontology/v4/processes#CurrentQuench,current quench,core,https://w3id.org/feder/ontology/v4/core#CurrentQuench
+pulsed power,processes,https://w3id.org/feder/ontology/v4/processes#PulsedPower,pulsed power,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PulsedPower
+ion temperature,tok,https://purl.example.org/tok/IonTemperature,ion temperature,core,https://w3id.org/feder/ontology/v4/core#IonTemperature
+1 MeV neutrons,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#1MeVNeutrons,1 MeV neutrons,core,https://w3id.org/feder/ontology/v4/core#OneMeVNeutrons
+InferredQuantity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#InferredQuantity,inferred quantity,core,https://w3id.org/feder/ontology/v4/core#InferredQuantity
+streak camera,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#StreakCamera,streak camera,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#StreakCamera
+pitch angle,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#PitchAngle,pitch angle,core,https://w3id.org/feder/ontology/v4/core#PitchAngle
+electron-cyclotron heating power,tok,https://purl.example.org/tok/ElectronCyclotronHeatingPower,electron cyclotron heating power,core,https://w3id.org/feder/ontology/v4/core#ElectronCyclotronHeatingPower
+bolometer measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BolometerMeasurementProcess,BolometerMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#BolometerMeasurementProcess
+spectroscopy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Spectroscopy,spectroscopy,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Spectroscopy
+LHTransition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LHTransition,L-H transition,core,https://w3id.org/feder/ontology/v4/core#LHTransition
+flux loop measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FluxLoopMeasurementProcess,flux loop measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FluxLoopMeasurementProcess
+CurrentDensity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CurrentDensity,current density,core,https://w3id.org/feder/ontology/v4/core#CurrentDensity
+scrape-off layer,tok,https://purl.example.org/tok/ScrapeOffLayer,scrape-off layer,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#ScrapeOffLayer
+diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DiagnosticInstrument,diagnostic instrument,core,https://w3id.org/feder/ontology/v4/core#DiagnosticInstrument
+HMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HMode,H-mode,core,https://w3id.org/feder/ontology/v4/core#HMode
+nanoindentation,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Nanoindentation,nanoindentation,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Nanoindentation
+CurrentRampUpPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CurrentRampUpPhase,current ramp-up phase,core,https://w3id.org/feder/ontology/v4/core#CurrentRampUpPhase
+MagneticConfinementDevice,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MagneticConfinementDevice,magnetic confinement device,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#MagneticConfinementDevice
+central solenoid,tok,https://purl.example.org/tok/CentralSolenoid,central solenoid,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#CentralSolenoid
+breeding blanket,tok,https://purl.example.org/tok/BreedingBlanket,breeding blanket,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#BreedingBlanket
+Squareness,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Squareness,squareness,core,https://w3id.org/feder/ontology/v4/core#Squareness
+flat-top phase,tok,https://purl.example.org/tok/FlatTopPhase,flat-top phase,core,https://w3id.org/feder/ontology/v4/core#FlatTopPhase
+Langmuir probe,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LangmuirProbe,LangmuirProbe,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#LangmuirProbe
+particle diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ParticleDiagnosticInstrument,particle diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ParticleDiagnosticInstrument
+Nuclide,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Nuclide,nuclide,core,https://w3id.org/feder/ontology/v4/core#Nuclide
+motional stark effect diagnostic measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MotionalStarkEffectDiagnosticMeasurementProcess,motional stark effect diagnostic measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MotionalStarkEffectDiagnosticMeasurementProcess
+silicon drift detector,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SiliconDriftDetector,Silicon Drift Detector,mo,https://w3id.org/pmd/mo/SiliconDriftDetector
+RampDownPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RampDownPhase,ramp-down phase,core,https://w3id.org/feder/ontology/v4/core#RampDownPhase
+fast visible camera measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FastVisibleCameraMeasurementProcess,fast visible camera measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FastVisibleCameraMeasurementProcess
+diagnostic modality,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DiagnosticModality,Diagnostic Modality,core,https://w3id.org/feder/ontology/v4/core#DiagnosticModality
+focused ion beam tomography,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FocusedIonBeamTomography,focused ion beam tomography,materials,https://w3id.org/feder/ontology/v4/materials#FocusedIonBeamTomography
+RogowskiCoil,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RogowskiCoil,Rogowski coil,tok,https://purl.example.org/tok/RogowskiCoil
+Thomson scattering diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ThomsonScatteringDiagnostic,Thomson scattering diagnostic,tok,https://purl.example.org/tok/ThomsonScatteringDiagnostic
+CurrentQuench,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CurrentQuench,current quench,core,https://w3id.org/feder/ontology/v4/core#CurrentQuench
+reflectometry diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ReflectometryDiagnostic,reflectometry diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ReflectometryDiagnostic
+hydrogen isotope implantation,processes,https://w3id.org/feder/ontology/v4/processes#HydrogenIsotopeImplantation,hydrogen isotope implantation,materials,https://w3id.org/feder/ontology/v4/materials#HydrogenIsotopeImplantation
+LModePhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LModePhase,L-mode phase,core,https://w3id.org/feder/ontology/v4/core#LModePhase
+microwave diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MicrowaveDiagnosticInstrument,microwave diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MicrowaveDiagnosticInstrument
+SpatialCoordinate,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SpatialCoordinate,spatial coordinate,core,https://w3id.org/feder/ontology/v4/core#SpatialCoordinate
+bayesian integrated data analysis,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BayesianIntegratedDataAnalysis,bayesian integrated data analysis,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#BayesianIntegratedDataAnalysis
+Plasma,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Plasma,plasma,core,https://w3id.org/feder/ontology/v4/core#Plasma
+sputtering yield,tok,https://purl.example.org/tok/SputteringYield,sputtering yield,materials,https://w3id.org/feder/ontology/v4/materials#SputteringYield
+HModePhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HModePhase,H-mode phase,core,https://w3id.org/feder/ontology/v4/core#HModePhase
+focused ion beam tomography,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#FocusedIonBeamTomography,focused ion beam tomography,materials,https://w3id.org/feder/ontology/v4/materials#FocusedIonBeamTomography
+Thomson scattering diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ThomsonScatteringDiagnostic,Thomson scattering diagnostic,tok,https://purl.example.org/tok/ThomsonScatteringDiagnostic
+reflectometry diagnostic measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ReflectometryDiagnosticMeasurementProcess,reflectometry diagnostic measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ReflectometryDiagnosticMeasurementProcess
+elemental composition,materials,https://w3id.org/feder/ontology/v4/materials#ElementalComposition,elemental composition,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ElementalComposition
+beam emission spectroscopy measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BeamEmissionSpectroscopyMeasurementProcess,beam emission spectroscopy measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#BeamEmissionSpectroscopyMeasurementProcess
+QuantityProfile,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#QuantityProfile,quantity profile,core,https://w3id.org/feder/ontology/v4/core#QuantityProfile
+DensityLimitPrecursor,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DensityLimitPrecursor,density-limit precursor,core,https://w3id.org/feder/ontology/v4/core#DensityLimitPrecursor
+RadialCoordinate,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RadialCoordinate,radial coordinate,core,https://w3id.org/feder/ontology/v4/core#RadialCoordinate
+spectroscopic diagnostic,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SpectroscopicDiagnostic,spectroscopic diagnostic,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SpectroscopicDiagnostic
+limiter,tok,https://purl.example.org/tok/Limiter,limiter,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Limiter
+SawtoothCrash,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SawtoothCrash,sawtooth crash,core,https://w3id.org/feder/ontology/v4/core#SawtoothCrash
+electron temperature,tok,https://purl.example.org/tok/ElectronTemperature,electron temperature,core,https://w3id.org/feder/ontology/v4/core#ElectronTemperature
+Disruption,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Disruption,disruption,core,https://w3id.org/feder/ontology/v4/core#Disruption
+minority heating,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#MinorityHeating,minority heating,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#MinorityHeating
+gamma spectrometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#GammaSpectrometry,gamma spectrometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#GammaSpectrometry
+EdgeLocalizedMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EdgeLocalizedMode,edge localized mode,core,https://w3id.org/feder/ontology/v4/core#EdgeLocalizedMode
+disruption mitigation process,processes,https://w3id.org/feder/ontology/v4/processes#DisruptionMitigationProcess,disruption mitigation process,tok,https://purl.example.org/tok/DisruptionMitigationProcess
+private flux region,tok,https://purl.example.org/tok/PrivateFluxRegion,private flux region,scientific-terms,https://w3id.org/feder/ontology/v4/scientific-terms#PrivateFluxRegion
+neutron camera,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutronCamera,neutron camera,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronCamera
+QuasiSteadyShotPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#QuasiSteadyShotPhase,quasi-steady shot phase,core,https://w3id.org/feder/ontology/v4/core#QuasiSteadyShotPhase
+error propagation,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ErrorPropagation,error propagation,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ErrorPropagation
+Map,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Map,map,core,https://w3id.org/feder/ontology/v4/core#Map
+defects,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#defects,defect,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#defect
+heating and current drive,processes,https://w3id.org/feder/ontology/v4/processes#HeatingAndCurrentDrive,heating and current drive,definition-closure,https://w3id.org/feder/ontology/v4/definition-closure#HeatingAndCurrentDrive
+pellet ablation,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PelletAblation,pellet ablation,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PelletAblation
+fusion power,tok,https://purl.example.org/tok/FusionPower,fusion power,core,https://w3id.org/feder/ontology/v4/core#FusionPower
+CurrentProfile,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#CurrentProfile,current profile,core,https://w3id.org/feder/ontology/v4/core#CurrentProfile
+spectral deconvolution,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#SpectralDeconvolution,spectral deconvolution,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#SpectralDeconvolution
+oxide dispersion strengthened steel,tok,https://purl.example.org/tok/OxideDispersionStrengthenedSteel,oxide dispersion strengthened steel,materials,https://w3id.org/feder/ontology/v4/materials#OxideDispersionStrengthenedSteel
+pellet injector,tok,https://purl.example.org/tok/PelletInjector,pellet injector,core,https://w3id.org/feder/ontology/v4/core#PelletInjector
+PlasmaBreakdown,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaBreakdown,plasma breakdown,core,https://w3id.org/feder/ontology/v4/core#PlasmaBreakdown
+rogowski coil measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RogowskiCoilMeasurementProcess,RogowskiCoilMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#RogowskiCoilMeasurementProcess
+PlasmaPressure,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaPressure,plasma pressure,core,https://w3id.org/feder/ontology/v4/core#PlasmaPressure
+GreenwaldDensityLimit,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#GreenwaldDensityLimit,Greenwald density limit,core,https://w3id.org/feder/ontology/v4/core#GreenwaldDensityLimit
+GeometricQuantity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#GeometricQuantity,geometric quantity,core,https://w3id.org/feder/ontology/v4/core#GeometricQuantity
+RunawayElectronEvent,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#RunawayElectronEvent,runaway electron event,core,https://w3id.org/feder/ontology/v4/core#RunawayElectronEvent
+Event,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Event,event,obo,http://purl.obolibrary.org/obo/BFO_0000015
+white-light interferometry,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#WhiteLightInterferometry,white-light interferometry,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#WhiteLightInterferometry
+Neutron,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#Neutron,neutron,core,https://w3id.org/feder/ontology/v4/core#Neutron
+ohmic heating process,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#OhmicHeatingProcess,ohmic heating process,tok,https://purl.example.org/tok/OhmicHeatingProcess
+HeliumIsotope,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HeliumIsotope,helium isotope,core,https://w3id.org/feder/ontology/v4/core#HeliumIsotope
+suprathermal ions,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#suprathermal_ions,suprathermal ion,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#suprathermal_ion
+first wall,tok,https://purl.example.org/tok/FirstWall,first wall,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#FirstWall
+charge exchange spectroscopy measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ChargeExchangeRecombinationSpectroscopyMeasurementProcess,ChargeExchangeSpectroscopyMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#ChargeExchangeSpectroscopyMeasurementProcess
+toroidal magnetic field,tok,https://purl.example.org/tok/ToroidalMagneticField,toroidal magnetic field,core,https://w3id.org/feder/ontology/v4/core#ToroidalMagneticField
+disruption process,tok,https://purl.example.org/tok/DisruptionProcess,disruption process,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#DisruptionProcess
+Tritium,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Tritium,tritium,obo,http://purl.obolibrary.org/obo/CHEBI_29304
+ELM Event,ontology,http://fusion-materials-science.org/ontology#ELMEvent,edge localized mode,core,https://w3id.org/feder/ontology/v4/core#EdgeLocalizedMode
+effective ion charge,tok,https://purl.example.org/tok/EffectiveIonCharge,EffectiveIonCharge,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#EffectiveIonCharge
+flux loop,tok,https://purl.example.org/tok/FluxLoop,FluxLoop,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FluxLoop
+tritium retention process,processes,https://w3id.org/feder/ontology/v4/processes#TritiumRetentionProcess,tritium retention process,materials,https://w3id.org/feder/ontology/v4/materials#TritiumRetentionProcess
+neutron pulse-height analysis,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutronPulseHeightAnalysis,neutron pulse-height analysis,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronPulseHeightAnalysis
+passive diagnostic instrument,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PassiveDiagnosticInstrument,passive diagnostic instrument,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PassiveDiagnosticInstrument
+Coulomb logarithm,equations,https://w3id.org/feder/ontology/v4/equations#CoulombLogarithm,Coulomb logarithm,tok,https://purl.example.org/tok/CoulombLogarithm
+poloidal magnetic field,tok,https://purl.example.org/tok/PoloidalMagneticField,poloidal magnetic field,core,https://w3id.org/feder/ontology/v4/core#PoloidalMagneticField
+prompt redeposition,processes,https://w3id.org/feder/ontology/v4/processes#PromptRedeposition,prompt redeposition,materials,https://w3id.org/feder/ontology/v4/materials#PromptRedeposition
+PlasmaCurrent,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#PlasmaCurrent,plasma current,core,https://w3id.org/feder/ontology/v4/core#PlasmaCurrent
+chemical sputtering,processes,https://w3id.org/feder/ontology/v4/processes#ChemicalSputtering,chemical sputtering,materials,https://w3id.org/feder/ontology/v4/materials#ChemicalSputtering
+Coordinate,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Coordinate,coordinate,core,https://w3id.org/feder/ontology/v4/core#Coordinate
+LithiumIsotope,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LithiumIsotope,lithium isotope,core,https://w3id.org/feder/ontology/v4/core#LithiumIsotope
+major radius,tok,https://purl.example.org/tok/MajorRadius,major radius,core,https://w3id.org/feder/ontology/v4/core#MajorRadius
+Radius,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Radius,radius,core,https://w3id.org/feder/ontology/v4/core#Radius
+NuclearSpecies,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NuclearSpecies,nuclear species,core,https://w3id.org/feder/ontology/v4/core#NuclearSpecies
+charged particle,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#charged_particle,charged particles,core,https://w3id.org/feder/ontology/v4/core#ChargedParticles
+DerivedOutput,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DerivedOutput,derived output,core,https://w3id.org/feder/ontology/v4/core#DerivedOutput
+DensityLimit,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DensityLimit,density limit,core,https://w3id.org/feder/ontology/v4/core#DensityLimit
+vickers hardness testing,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#VickersHardnessTesting,vickers hardness testing,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#VickersHardnessTesting
+neutron diagnostic measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutronDiagnosticMeasurementProcess,neutron diagnostic measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronDiagnosticMeasurementProcess
+BreakdownPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#BreakdownPhase,breakdown phase,core,https://w3id.org/feder/ontology/v4/core#BreakdownPhase
+EquilibriumReconstructionOutput,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EquilibriumReconstructionOutput,equilibrium reconstruction output,core,https://w3id.org/feder/ontology/v4/core#EquilibriumReconstructionOutput
+divertor region,tok,https://purl.example.org/tok/DivertorRegion,divertor region,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#DivertorRegion
+fracture toughness testing,materials,https://w3id.org/feder/ontology/v4/materials#FractureToughnessTesting,fracture toughness testing,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#FractureToughnessTesting
+OperatingRegime,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#OperatingRegime,operating regime,core,https://w3id.org/feder/ontology/v4/core#OperatingRegime
+PlasmaShot,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaShot,plasma shot,core,https://w3id.org/feder/ontology/v4/core#PlasmaShot
+PhysicalField,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PhysicalField,physical field,core,https://w3id.org/feder/ontology/v4/core#PhysicalField
+neutral particle analyzer measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#NeutralParticleAnalyzerMeasurementProcess,NeutralParticleAnalyzerMeasurementProcess,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutralParticleAnalyzerMeasurementProcess
+current ramp-up phase,tok,https://purl.example.org/tok/CurrentRampUpPhase,current ramp-up phase,core,https://w3id.org/feder/ontology/v4/core#CurrentRampUpPhase
+LineIntegratedElectronDensity,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LineIntegratedElectronDensity,line-integrated electron density,core,https://w3id.org/feder/ontology/v4/core#LineIntegratedElectronDensity
+minor radius,tok,https://purl.example.org/tok/MinorRadius,minor radius,core,https://w3id.org/feder/ontology/v4/core#MinorRadius
+electron population,tok,https://purl.example.org/tok/ElectronPopulation,electron population,processes,https://w3id.org/feder/ontology/v4/processes#ElectronPopulation
+last closed flux surface,tok,https://purl.example.org/tok/LastClosedFluxSurface,last closed flux surface,reviewed-definitions,https://w3id.org/feder/ontology/v4/reviewed-definitions#last_closed_flux_surface
+ThermalQuench,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ThermalQuench,thermal quench,core,https://w3id.org/feder/ontology/v4/core#ThermalQuench
+PlasmaEquilibrium,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaEquilibrium,plasma equilibrium,core,https://w3id.org/feder/ontology/v4/core#PlasmaEquilibrium
+DisruptionPrecursorPhase,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#DisruptionPrecursorPhase,disruption precursor phase,core,https://w3id.org/feder/ontology/v4/core#DisruptionPrecursorPhase
+EquilibriumReconstruction,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EquilibriumReconstruction,equilibrium reconstruction,core,https://w3id.org/feder/ontology/v4/core#EquilibriumReconstruction
+X-ray crystal spectroscopy measurement process,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#XRayCrystalSpectroscopyMeasurementProcess,X-ray crystal spectroscopy measurement process,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#XRayCrystalSpectroscopyMeasurementProcess
+HydrogenIsotope,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HydrogenIsotope,hydrogen isotope,core,https://w3id.org/feder/ontology/v4/core#HydrogenIsotope
+Energy,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Energy,energy,core,https://w3id.org/feder/ontology/v4/core#Energy
+PlasmaStateOrRegime,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#PlasmaStateOrRegime,plasma state or regime,core,https://w3id.org/feder/ontology/v4/core#PlasmaStateOrRegime
+EdgeCollisionality,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#EdgeCollisionality,edge collisionality,core,https://w3id.org/feder/ontology/v4/core#EdgeCollisionality
+neutron emission rate,tok,https://purl.example.org/tok/NeutronEmissionRate,NeutronEmissionRate,measurement-diagnostics,https://w3id.org/feder/ontology/v4/measurement-diagnostics#NeutronEmissionRate
+Profile,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Profile,profile,core,https://w3id.org/feder/ontology/v4/core#Profile
+ChemicalSpecies,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ChemicalSpecies,chemical species,obo,http://purl.obolibrary.org/obo/CHEBI_24431
+ELMSuppressedHMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ELMSuppressedHMode,ELM-suppressed H-mode,core,https://w3id.org/feder/ontology/v4/core#ELMSuppressedHMode
+Altered Recycling,ontology,http://fusion-materials-science.org/ontology#AlteredRecyclingProcess,Altered Recycling,ontology,http://fusion-materials-science.org/ontology#AlteredRecycling
+LockedMode,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#LockedMode,locked mode,core,https://w3id.org/feder/ontology/v4/core#LockedMode
+triangularity,tok,https://purl.example.org/tok/Triangularity,triangularity,core,https://w3id.org/feder/ontology/v4/core#Triangularity
+HModeBackTransition,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#HModeBackTransition,H-mode back transition,core,https://w3id.org/feder/ontology/v4/core#HModeBackTransition
+ComputationalGrid,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#ComputationalGrid,computational grid,core,https://w3id.org/feder/ontology/v4/core#ComputationalGrid
+cryostat,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#Cryostat,cryostat,tok,https://purl.example.org/tok/Cryostat
+Protium,0.1.0,https://w3id.org/feder/fusion-physics/0.1.0#Protium,protium,obo,http://purl.obolibrary.org/obo/CHEBI_29305
+Greenwald density limit,tok,https://purl.example.org/tok/GreenwaldDensityLimit,Greenwald density limit,core,https://w3id.org/feder/ontology/v4/core#GreenwaldDensityLimit
+vacuum vessel,fusion-device-structure,https://w3id.org/feder/ontology/v4/fusion-device-structure#VacuumVessel,vacuum vessel,tok,https://purl.example.org/tok/VacuumVessel
+energy confinement time,tok,https://purl.example.org/tok/EnergyConfinementTime,energy confinement time,core,https://w3id.org/feder/ontology/v4/core#EnergyConfinementTime

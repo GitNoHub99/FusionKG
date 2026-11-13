@@ -1,0 +1,89 @@
+{
+ "paper": "Guillemaut_2015_Ion_target_impact_energy_JET_manuscript.pdf",
+ "entities": [
+  {
+   "term": "Type I ELM",
+   "type": "Phenomenon",
+   "quote": "The ITER baseline scenario, with 500 MW of DT fusion power and Q = 10, will rely on a Type I ELMy H-mode",
+   "page": 4
+  },
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "W impurity concentration in the plasma core above 10-5 can degrade fusion performance and may lead to potentially damaging disruptions",
+   "page": 4
+  },
+  {
+   "term": "sputtering",
+   "type": "Phenomenon",
+   "quote": "W atoms sputtered from divertor targets during ELMs are expected to be the dominant source",
+   "page": 4
+  },
+  {
+   "term": "JET",
+   "type": "Device",
+   "quote": "The JET-ITER-Like-Wall (ILW) [3] comprises a W divertor and beryllium (Be) main chamber wall",
+   "page": 4
+  },
+  {
+   "term": "beryllium",
+   "type": "Material",
+   "quote": "the dominant Be ion species, Be2+, contributes to W sputtering in the divertor between ELMs",
+   "page": 4
+  },
+  {
+   "term": "Langmuir probe",
+   "type": "Diagnostic",
+   "quote": "high time resolution Infrared thermography (IR), Langmuir Probes (LP) and Electron Cyclotron Emission (ECE) measurements",
+   "page": 4
+  },
+  {
+   "term": "infrared thermography",
+   "type": "Diagnostic",
+   "quote": "high time resolution Infrared thermography (IR), Langmuir Probes (LP) and Electron Cyclotron Emission (ECE) measurements",
+   "page": 4
+  },
+  {
+   "term": "JET shot 84782",
+   "type": "Shot",
+   "quote": "have been coherently averaged over the discharge #84782 to obtain the typical ELMy Ei signature",
+   "page": 8
+  },
+  {
+   "term": "ion impact energy",
+   "type": "Quantity",
+   "quote": "It can be deduced from Fig. 8 that Ei,max for D+ ranges from ~ 2 keV to ~ 6 keV during ELMs",
+   "page": 8
+  }
+ ],
+ "relations": [
+  {
+   "subject": "tungsten",
+   "predicate": "CAN_LEAD_TO",
+   "object": "disruption",
+   "quote": "W impurity concentration in the plasma core above 10-5 can degrade fusion performance and may lead to potentially damaging disruptions",
+   "page": 4
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "CAUSES",
+   "object": "sputtering",
+   "quote": "W atoms sputtered from divertor targets during ELMs are expected to be the dominant source",
+   "page": 4
+  },
+  {
+   "subject": "beryllium",
+   "predicate": "CAUSES",
+   "object": "sputtering",
+   "quote": "confirms that W sputtered by Be2+ is the dominant sputtering process during this phase",
+   "page": 8
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "INCREASES",
+   "object": "ion flux",
+   "quote": "the average OT perpendicular ion flux increases by a factor ~ 4 between the inter-ELM phase and the ELM phase",
+   "page": 8
+  }
+ ]
+}

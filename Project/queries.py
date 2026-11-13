@@ -15,23 +15,81 @@ def run(cypher: str, **params) -> List[dict]:
         return s.run(cypher, **params).data()
 
 
-# Shared piece: find ONE ontology class from a plain-English term (name/label/altLabel, case-insensitive).
-# Best = not deprecated > has definition > has label > official FEDER v4 namespace (same ranking as steps 4 and 5).
-_RESOLVE = """
-MATCH (c:Class)
-WHERE toLower(c.name) = $nm
-   OR any(l IN coalesce(c.label,[]) + coalesce(c.prefLabel,[]) + coalesce(c.altLabel,[]) WHERE toLower(toString(l)) IN $keys)
-WITH c, (CASE WHEN any(x IN coalesce(c.comment,[]) WHERE x CONTAINS 'Deprecated') THEN 0 ELSE 4 END
-       + CASE WHEN c.definition IS NOT NULL THEN 2 ELSE 0 END
-       + CASE WHEN c.label IS NOT NULL OR c.prefLabel IS NOT NULL THEN 1 ELSE 0 END
-       + CASE WHEN c.uri CONTAINS '/feder/ontology/v4/' THEN 0.5 ELSE 0 END) AS score
-ORDER BY score DESC LIMIT 1
-"""
+# ---- Shared ontology resolver: the ONE place that turns a term into a Class node -------------------
+# Used by notebook 04 (papers), notebook 05 (shots) and queries 6 + 8, so all three land on the same nodes.
+# 1. Group duplicate classes with the team's canonical map (data/ontology_canonical_map.csv, copied read-only
+#    from ~/Documents/Project/outputs). The map only GROUPS; it does not pick the winner.
+# 2. Pick each group's representative with our ranking: not deprecated (+4) > has definition (+2) > has label (+1)
+#    > official FEDER v4 namespace (+0.5); ties broken by URI so the choice is stable.
+# 3. Aliases = name/label/prefLabel/altLabel of every group member + the map's labels + approved rows of
+#    data/match_review.csv. Matching is exact after normalising (case, hyphens, CamelCase), plus a plural 's'.
+_DATA = Path(__file__).parent / "data"
+_BAD_MAP_ROW = re.compile(r"obolibrary\.org/obo/IAO_")   # document-structure terms ("materials section"), not physics
+_resolver = None
 
 
-def _keys(term: str) -> dict:
-    t = term.strip().lower()
-    return {"nm": re.sub(r"[\s\-_]+", "", t), "keys": list({t, re.sub(r"[-_]+", " ", t)})}
+def norm(s) -> str:
+    s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", str(s))   # CamelCase -> words
+    s = re.sub(r"[-_/]+", " ", s.lower())
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", "", s)).strip()
+
+
+def resolver(refresh: bool = False) -> dict:
+    """Build (once per process) the class groups, their representatives and the alias index."""
+    global _resolver
+    if _resolver is not None and not refresh:
+        return _resolver
+    import csv
+    from collections import defaultdict
+    cls = {c["uri"]: c for c in run("""MATCH (c:Class) RETURN c.uri AS uri, c.name AS name, c.label AS label, c.prefLabel AS pref,
+        c.altLabel AS alt, c.definition IS NOT NULL AS has_def, any(x IN coalesce(c.comment,[]) WHERE x CONTAINS 'Deprecated') AS deprecated""")}
+    score = lambda u: ((0 if cls[u]["deprecated"] else 4) + (2 if cls[u]["has_def"] else 0)
+                       + (1 if (cls[u]["label"] or cls[u]["pref"]) else 0) + (0.5 if "/feder/ontology/v4/" in u else 0))
+    parent = {u: u for u in cls}
+    def find(u):
+        while parent[u] != u:
+            parent[u] = parent[parent[u]]; u = parent[u]
+        return u
+    used, excluded = [], []
+    path = _DATA / "ontology_canonical_map.csv"
+    for r in (csv.DictReader(open(path)) if path.exists() else []):
+        if r["iri"] in cls and r["canonical_iri"] in cls and not _BAD_MAP_ROW.search(r["iri"] + r["canonical_iri"]):
+            parent[find(r["iri"])] = find(r["canonical_iri"]); used.append(r)
+        else:
+            excluded.append(r)
+    groups = defaultdict(list)
+    for u in cls: groups[find(u)].append(u)
+    rep = {}
+    for members in groups.values():
+        best = min(members, key=lambda u: (-score(u), u))
+        for u in members: rep[u] = best
+    as_list = lambda v: [] if v is None else (v if isinstance(v, list) else [v])
+    index = defaultdict(set)   # normalised alias -> representative URIs
+    for u, c in cls.items():
+        for v in [c["name"]] + as_list(c["label"]) + as_list(c["pref"]) + as_list(c["alt"]):
+            index[norm(v)].add(rep[u])
+    for r in used:
+        for v in (r["label"], r["canonical_label"]): index[norm(v)].add(rep[r["iri"]])
+    review = _DATA / "match_review.csv"          # rows YOU approved (approve = yes) become aliases
+    for r in (csv.DictReader(open(review)) if review.exists() else []):
+        if r.get("approve", "").strip().lower() in ("yes", "y") and r["suggested_uri"] in rep:
+            index[norm(r["term"])].add(rep[r["suggested_uri"]])
+    members = defaultdict(list)
+    for u, rp in rep.items(): members[rp].append(u)
+    _resolver = dict(cls=cls, score=score, rep=rep, members=members, index=index, map_used=used, map_excluded=excluded)
+    return _resolver
+
+
+def resolve_term(term: str) -> Optional[dict]:
+    """Best ontology Class for a plain-English term, or None. Same answer for papers, shots and queries."""
+    R = resolver()
+    for key in (norm(term), norm(term).removesuffix("s")):   # one plural 's' only ("loss" must not become "lo")
+        cands = sorted(R["index"].get(key, ()), key=lambda u: (-R["score"](u), u))
+        if cands:
+            return {"uri": cands[0], "name": R["cls"][cands[0]]["name"], "n_candidates": len(cands),
+                    "tie_for_top": len(cands) > 1 and R["score"](cands[0]) == R["score"](cands[1]),
+                    "merged_duplicates": len(R["members"][cands[0]]) - 1}
+    return None
 
 
 # ---- 1. shot summary -------------------------------------------------------------------------
@@ -114,7 +172,8 @@ def get_signal(shot_id: int, signal: str, t_start: Optional[float] = None, t_end
 
 
 # ---- 6. concept explanation ------------------------------------------------------------------
-Q6 = "CALL () { " + _RESOLVE + " RETURN c } " + """
+Q6 = """
+MATCH (c:Class {uri:$uri})
 RETURN c.name AS concept, c.uri AS uri, coalesce(c.label,[]) AS labels, coalesce(c.altLabel,[]) AS aliases,
   coalesce(c.definition,[]) AS definition, [x IN coalesce(c.comment,[]) WHERE NOT x CONTAINS 'Deprecated'] AS comments,
   [(c)-[:SCO]->(p:Class) | p.name] AS parents, [(k:Class)-[:SCO]->(c) | k.name][..8] AS children,
@@ -122,8 +181,9 @@ RETURN c.name AS concept, c.uri AS uri, coalesce(c.label,[]) AS labels, coalesce
 """
 def explain_concept(term: str) -> dict:
     """Ontology explanation of a plasma-physics term: definition, aliases, parent/child classes, and how much paper/shot evidence exists."""
-    r = run(Q6, **_keys(term))
-    return r[0] if r else {"error": f"no ontology class for {term!r}"}
+    m = resolve_term(term)
+    r = run(Q6, uri=m["uri"]) if m else []
+    return {**r[0], "merged_duplicates": m["merged_duplicates"]} if r else {"error": f"no ontology class for {term!r}"}
 
 
 # ---- 7. literature for a shot ----------------------------------------------------------------
@@ -141,8 +201,8 @@ def literature_for_shot(shot_id: int, limit: int = 5) -> List[dict]:
 
 
 # ---- 8. evidence quote + page ----------------------------------------------------------------
-Q8 = "CALL () { " + _RESOLVE + " RETURN c } " + """
-MATCH (c)<-[:ABOUT]-(f:Finding)<-[:HAS_FINDING]-(p:Paper)
+Q8 = """
+MATCH (c:Class {uri:$uri})<-[:ABOUT]-(f:Finding)<-[:HAS_FINDING]-(p:Paper)
 WHERE $paper IS NULL OR toLower(p.title) CONTAINS toLower($paper) OR toLower(p.file) CONTAINS toLower($paper)
 RETURN c.name AS concept, p.title AS paper, split(p.authors,';')[0] AS first_author, p.year AS year, f.page AS page, f.quote AS quote,
        CASE f.kind WHEN 'entity' THEN f.term ELSE f.subject + ' ' + f.predicate + ' ' + f.object END AS claim
@@ -150,7 +210,8 @@ ORDER BY f.kind DESC, p.year DESC, page LIMIT $limit
 """
 def evidence_for_concept(term: str, limit: int = 5, paper: Optional[str] = None) -> List[dict]:
     """Exact quotes (with paper and PDF page) that support what the literature says about a concept; optionally only one paper."""
-    return run(Q8, limit=limit, paper=paper, **_keys(term))
+    m = resolve_term(term)
+    return run(Q8, limit=limit, paper=paper, uri=m["uri"]) if m else []
 
 
 ALL_QUERIES = {"shot_summary": Q1, "event_timeline": Q2, "shots_disrupted_after_elm": Q3, "sensor_context": Q4,

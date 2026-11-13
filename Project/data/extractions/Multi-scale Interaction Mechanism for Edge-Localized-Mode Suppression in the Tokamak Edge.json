@@ -1,0 +1,97 @@
+{
+ "paper": "Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge.pdf",
+ "entities": [
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "These instabilities arise in the steep pressure pedestal at the plasma edge when magnetohydrodynamic thresholds are crossed, inflicting damaging heat loads on reactor components.",
+   "page": 1
+  },
+  {
+   "term": "electron drift wave",
+   "type": "Phenomenon",
+   "quote": "small-scale electron drift wave turbulence actively scatters the large-scale peeling-ballooning modes",
+   "page": 1
+  },
+  {
+   "term": "peeling-ballooning mode",
+   "type": "Phenomenon",
+   "quote": "a large-scale peeling-ballooning mode (PBM) and a small-scale electron drift wave (EDW)",
+   "page": 2
+  },
+  {
+   "term": "resonant magnetic perturbation",
+   "type": "Method",
+   "quote": "The former involves the use of externally applied magnetic fields to reduce the edge plasma pressure, leading to the suppression of ELMs.",
+   "page": 2
+  },
+  {
+   "term": "QH-mode",
+   "type": "Regime",
+   "quote": "The latter, on the other hand, aims to achieve ELM-free operation by maintaining a mildly turbulent plasma edge.",
+   "page": 2
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "the discovery of the \u201cwide-pedestal\u201d QH-mode on the DIII-D tokamak, which achieved ELM-free high-confinement operation with net-zero input torque",
+   "page": 2
+  },
+  {
+   "term": "beam emission spectroscopy",
+   "type": "Diagnostic",
+   "quote": "Advanced diagnostics on the DIII-D tokamak, including Beam Emission Spectroscopy (BES) velocimetry",
+   "page": 2
+  },
+  {
+   "term": "pedestal",
+   "type": "Region",
+   "quote": "Our findings highlight the critical role of a turbulent pedestal in extending the stable domain of peeling-ballooning modes.",
+   "page": 8
+  }
+ ],
+ "relations": [
+  {
+   "subject": "electron drift wave",
+   "predicate": "SUPPRESSES",
+   "object": "peeling-ballooning mode",
+   "quote": "small-scale electron drift wave turbulence actively scatters the large-scale peeling-ballooning modes",
+   "page": 1
+  },
+  {
+   "subject": "electron drift wave",
+   "predicate": "SUPPRESSES",
+   "object": "edge localized mode",
+   "quote": "the high-frequency, small-scale electron drift wave scatters the cross-phase between \u03b4n/\u03b4P and \u03b4vr of the low-frequency, large-scale peeling-ballooning mode, thus causing decoherence of the cross-phase, and so mitigating the ELMs",
+   "page": 8
+  },
+  {
+   "subject": "resonant magnetic perturbation",
+   "predicate": "SUPPRESSES",
+   "object": "edge localized mode",
+   "quote": "The former involves the use of externally applied magnetic fields to reduce the edge plasma pressure, leading to the suppression of ELMs.",
+   "page": 2
+  },
+  {
+   "subject": "QH-mode",
+   "predicate": "PREVENTS",
+   "object": "edge localized mode",
+   "quote": "The latter, on the other hand, aims to achieve ELM-free operation by maintaining a mildly turbulent plasma edge.",
+   "page": 2
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "DAMAGES",
+   "object": "plasma facing components",
+   "quote": "can expel significant amounts of energy and particles, potentially causing severe damage to the plasma-facing components of the reactor",
+   "page": 1
+  },
+  {
+   "subject": "density profile steepening",
+   "predicate": "TRIGGERS",
+   "object": "edge localized mode",
+   "quote": "the density profile steepening, as depicted in Fig. 2d, may also overcome the ELM onset criterion with excessive electron drift wave strength, thus triggering ELMs",
+   "page": 8
+  }
+ ]
+}

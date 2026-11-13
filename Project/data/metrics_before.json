@@ -1,0 +1,13 @@
+{
+ "papers": 8,
+ "findings": 227,
+ "about_edges": 167,
+ "matched_terms": 33,
+ "unmatched_terms": 66,
+ "papers_per_shot": {
+  "990001": 6,
+  "990002": 8,
+  "990003": 8
+ },
+ "shot_class": "https://w3id.org/feder/ontology/v4/core#ExperimentalPulse"
+}

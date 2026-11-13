@@ -1,0 +1,21 @@
+{"paper":"Banerjee_2024_Nucl._Fusion_64_086010.pdf",
+"entities":[
+{"term":"edge localized mode","type":"Phenomenon","quote":"the ELMs are intermittent instabilities causing periodic and transient loss of energy and particles across the edge region of the confined plasma","page":3},
+{"term":"ELM frequency","type":"Quantity","quote":"The edge localized mode (ELM) frequency (f ELM) decreased by 63% when electron cyclotron heating (ECH) deposition location is shifted from ρ = 0.4 to ρ = 0.8 in DIII-D discharges","page":2},
+{"term":"electron cyclotron heating","type":"Heating","quote":"The edge localized mode (ELM) frequency (f ELM) decreased by 63% when electron cyclotron heating (ECH) deposition location is shifted from ρ = 0.4 to ρ = 0.8 in DIII-D discharges","page":2},
+{"term":"peeling-ballooning mode","type":"Phenomenon","quote":"in the pure NBI discharge a strong decoupling of the peeling–ballooning (PB) thresholds is observed","page":2},
+{"term":"pedestal turbulence","type":"Phenomenon","quote":"Increased pedestal turbulence is observed in beam emission spectroscopy (BES), Doppler backscattering and magnetic diagnostics","page":2},
+{"term":"beam emission spectroscopy","type":"Diagnostic","quote":"Increased pedestal turbulence is observed in beam emission spectroscopy (BES), Doppler backscattering and magnetic diagnostics","page":2},
+{"term":"EPED model","type":"Model","quote":"developed to predict the pedestal height and width in H-mode plasmas","page":3},
+{"term":"D-alpha emission","type":"Signal","quote":"The ELM synchronization procedure involves the detection of ELMs in the Dα amplitude beyond a user-defined threshold.","page":8},
+{"term":"ELM energy loss","type":"Quantity","quote":"The energy loss per ELM (∆WMHD) is 0.012 MJ and 0.031 MJ for the core and edge ECH cases respectively.","page":8},
+{"term":"DIII-D","type":"Device","quote":"a reduction in ELM frequency with an increase in density is observed in high-power DND discharges in DIII-D due to the decoupling of the peeling and ballooning branch limits","page":3}
+],
+"relations":[
+{"subject":"electron cyclotron heating","predicate":"REDUCES","object":"ELM frequency","quote":"The edge localized mode (ELM) frequency (f ELM) decreased by 63% when electron cyclotron heating (ECH) deposition location is shifted from ρ = 0.4 to ρ = 0.8 in DIII-D discharges","page":2},
+{"subject":"pedestal turbulence","predicate":"DELAYS","object":"pedestal recovery","quote":"the increased pedestal turbulence seems to be the plausible reason behind the delayed pedestal recovery following an ELM event","page":2},
+{"subject":"peeling-ballooning mode","predicate":"TRIGGERS","object":"edge localized mode","quote":"Instabilities, manifested as ELMs, can be triggered by either increasing α (i.e., the ballooning branch) or JPED (i.e. the kink-peeling branch).","page":3},
+{"subject":"density","predicate":"INCREASES","object":"ELM frequency","quote":"Under the standard H-mode scenario, the ELM frequency increases with density","page":3},
+{"subject":"triangularity","predicate":"REDUCES","object":"ELM frequency","quote":"increased triangularity leads to lower f ELM and larger energy loss per ELM","page":8},
+{"subject":"TEM-like mode","predicate":"CORRELATES_WITH","object":"ELM frequency","quote":"Strong growth of a TEM-like mode is observed in BES and the mode growth is correlated with the decrease in f ELM.","page":2}
+]}

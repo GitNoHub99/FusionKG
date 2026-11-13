@@ -1,0 +1,109 @@
+{
+ "paper": "Imada_2024_Nucl._Fusion_64_086002.pdf",
+ "entities": [
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "a steep pedestal pressure gradient or the associated bootstrap current can trigger peeling-ballooning instabilities resulting in edge localized modes (ELMs)",
+   "page": 3
+  },
+  {
+   "term": "Type I ELM",
+   "type": "Phenomenon",
+   "quote": "Type I ELMs are typically the largest and, if left uncontrolled, can result in large amounts of particles and heat being deposited on vessel walls.",
+   "page": 3
+  },
+  {
+   "term": "H-mode",
+   "type": "Regime",
+   "quote": "in which a steep radial plasma pressure gradient is established near the edge, creating a pedestal",
+   "page": 3
+  },
+  {
+   "term": "ELM suppression",
+   "type": "Method",
+   "quote": "tokamak fusion plants are expected to operate with active ELM suppression system, or in ELM-free/small-ELM regimes",
+   "page": 3
+  },
+  {
+   "term": "triangularity",
+   "type": "Quantity",
+   "quote": "high triangularity more strongly improves peeling stability",
+   "page": 3
+  },
+  {
+   "term": "plasma current",
+   "type": "Quantity",
+   "quote": "All discharges are of double-null divertor configuration, with 750 kA plasma current",
+   "page": 4
+  },
+  {
+   "term": "Thomson scattering",
+   "type": "Diagnostic",
+   "quote": "Thomson scattering (TS) (electron density and temperature profiles)",
+   "page": 4
+  },
+  {
+   "term": "MAST-U",
+   "type": "Device",
+   "quote": "MAST-U H-mode pedestals are limited fundamentally by ideal ballooning modes as per MAST",
+   "page": 4
+  },
+  {
+   "term": "MAST-U shot 45270",
+   "type": "Shot",
+   "quote": "#45270 and #45272 were dominated by large ELMs with energy loss of 12% and 10% of the pedestal energy respectively",
+   "page": 4
+  },
+  {
+   "term": "locked mode",
+   "type": "Phenomenon",
+   "quote": "#45261 suffered from a core MHD instability mode which was rapidly slowing down to almost locking",
+   "page": 4
+  }
+ ],
+ "relations": [
+  {
+   "subject": "peeling-ballooning mode",
+   "predicate": "TRIGGERS",
+   "object": "edge localized mode",
+   "quote": "a steep pedestal pressure gradient or the associated bootstrap current can trigger peeling-ballooning instabilities resulting in edge localized modes (ELMs)",
+   "page": 3
+  },
+  {
+   "subject": "Type I ELM",
+   "predicate": "DAMAGES",
+   "object": "plasma facing components",
+   "quote": "large ELMs must be prevented to avoid damages to plasma facing components",
+   "page": 3
+  },
+  {
+   "subject": "triangularity",
+   "predicate": "STABILIZES",
+   "object": "peeling mode",
+   "quote": "high triangularity more strongly improves peeling stability",
+   "page": 3
+  },
+  {
+   "subject": "ballooning mode",
+   "predicate": "LIMITS",
+   "object": "pedestal",
+   "quote": "MAST-U H-mode pedestals are limited fundamentally by ideal ballooning modes as per MAST",
+   "page": 4
+  },
+  {
+   "subject": "Thomson scattering",
+   "predicate": "MEASURES",
+   "object": "electron temperature",
+   "quote": "Thomson scattering (TS) (electron density and temperature profiles)",
+   "page": 4
+  },
+  {
+   "subject": "MAST-U shot 45270",
+   "predicate": "EXHIBITS",
+   "object": "Type I ELM",
+   "quote": "#45270 and #45272 were dominated by large ELMs with energy loss of 12% and 10% of the pedestal energy respectively",
+   "page": 4
+  }
+ ]
+}
