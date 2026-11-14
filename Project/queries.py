@@ -113,13 +113,15 @@ def shot_summary(shot_id: int) -> dict:
 # ---- 2. event timeline -----------------------------------------------------------------------
 Q2 = """
 MATCH (s:Shot {shot_id:$id})-[:HAS_PHASE]->(p:Phase)-[:HAS_EVENT]->(e:Event)
+WHERE $event IS NULL OR e.type = $event
 OPTIONAL MATCH (e)-[:INSTANCE_OF]->(c:Class)
-RETURN e.t AS t, e.type AS event, p.name AS phase, c.name AS ontology_concept
+RETURN e.t AS t, e.type AS event, p.name AS phase, c.name AS ontology_concept, e.note AS how_detected
 ORDER BY t, event
 """
-def event_timeline(shot_id: int) -> List[dict]:
-    """All events of a shot in time order, with the phase they happened in and the ontology concept they map to."""
-    return run(Q2, id=shot_id)
+def event_timeline(shot_id: int, event: Optional[str] = None) -> List[dict]:
+    """Events of a shot in time order, with the phase they happened in and the ontology concept they map to.
+    Optional `event` keeps one type only: 'ELM', 'ThermalQuench', 'CurrentQuench' or 'Disruption'."""
+    return run(Q2, id=shot_id, event=event)
 
 
 # ---- 3. shots that disrupted after an ELM ----------------------------------------------------

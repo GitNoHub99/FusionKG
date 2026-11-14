@@ -1,13 +1,263 @@
 shot_id,event_id,type,phase,t,note
-990001,990001-E0,ELM,FlatTop,1.2,synthetic
-990001,990001-E1,ELM,FlatTop,1.9,synthetic
-990001,990001-E2,ELM,FlatTop,2.6,synthetic
-990002,990002-E0,ELM,FlatTop,1.0,synthetic
-990002,990002-E1,ELM,FlatTop,1.7,synthetic
-990002,990002-E2,ELM,FlatTop,2.4,synthetic
-990002,990002-E3,Disruption,Disruption,2.9,synthetic
-990002,990002-E4,ThermalQuench,Disruption,2.9,synthetic
-990002,990002-E5,CurrentQuench,Disruption,2.903,synthetic
-990003,990003-E0,Disruption,Disruption,1.8,synthetic
-990003,990003-E1,ThermalQuench,Disruption,1.8,synthetic
-990003,990003-E2,CurrentQuench,Disruption,1.803,synthetic
+28765,28765-E0,ELM,FlatTop,0.17567,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28765,28765-E1,ELM,FlatTop,0.21537,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28765,28765-E2,ELM,FlatTop,0.35397,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28765,28765-E3,CurrentQuench,Disruption,0.359,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28765,28765-E4,ThermalQuench,Disruption,0.359,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28765,28765-E5,Disruption,Disruption,0.359,disruption = start of the thermal-quench / current-quench sequence
+28768,28768-E0,ELM,FlatTop,0.17867,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28768,28768-E1,ELM,FlatTop,0.18587,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28768,28768-E2,ELM,FlatTop,0.19767,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28768,28768-E3,CurrentQuench,Disruption,0.283,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28768,28768-E4,ThermalQuench,Disruption,0.283,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28768,28768-E5,Disruption,Disruption,0.283,disruption = start of the thermal-quench / current-quench sequence
+28773,28773-E0,ELM,FlatTop,0.12477,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28773,28773-E1,ELM,FlatTop,0.13637,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28773,28773-E2,ELM,FlatTop,0.19567,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28773,28773-E3,CurrentQuench,Disruption,0.307,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28773,28773-E4,ThermalQuench,Disruption,0.307,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28773,28773-E5,Disruption,Disruption,0.307,disruption = start of the thermal-quench / current-quench sequence
+28798,28798-E0,ELM,FlatTop,0.10897,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28798,28798-E1,ELM,FlatTop,0.15597,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28798,28798-E2,ELM,FlatTop,0.16167,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28798,28798-E3,CurrentQuench,Disruption,0.18,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28798,28798-E4,ThermalQuench,Disruption,0.18,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28798,28798-E5,Disruption,Disruption,0.18,disruption = start of the thermal-quench / current-quench sequence
+28801,28801-E0,ELM,FlatTop,0.21227,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28801,28801-E1,CurrentQuench,Disruption,0.257,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28801,28801-E2,ThermalQuench,Disruption,0.257,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28801,28801-E3,Disruption,Disruption,0.257,disruption = start of the thermal-quench / current-quench sequence
+28809,28809-E0,ELM,FlatTop,0.11717,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E1,ELM,FlatTop,0.11877,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E2,ELM,FlatTop,0.13257,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E3,ELM,FlatTop,0.13507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E4,ELM,FlatTop,0.15467,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E5,ELM,FlatTop,0.16067,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E6,ELM,FlatTop,0.16667,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E7,ELM,FlatTop,0.17657,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E8,ELM,FlatTop,0.17887,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E9,ELM,FlatTop,0.18977,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E10,ELM,FlatTop,0.19137,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E11,ELM,FlatTop,0.19277,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E12,ELM,FlatTop,0.19557,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E13,ELM,FlatTop,0.19697,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E14,ELM,FlatTop,0.19907,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E15,ELM,FlatTop,0.20177,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E16,ELM,FlatTop,0.21017,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E17,ELM,FlatTop,0.21267,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28809,28809-E18,CurrentQuench,Disruption,0.224,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28809,28809-E19,ThermalQuench,Disruption,0.224,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28809,28809-E20,Disruption,Disruption,0.224,disruption = start of the thermal-quench / current-quench sequence
+28849,28849-E0,ELM,FlatTop,0.10157,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E1,ELM,FlatTop,0.20457,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E2,ELM,FlatTop,0.23967,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E3,ELM,FlatTop,0.24667,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E4,ELM,FlatTop,0.26197,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E5,ELM,FlatTop,0.26687,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E6,ELM,FlatTop,0.27047,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28849,28849-E7,CurrentQuench,Disruption,0.305,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28849,28849-E8,ThermalQuench,Disruption,0.305,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28849,28849-E9,Disruption,Disruption,0.305,disruption = start of the thermal-quench / current-quench sequence
+28993,28993-E0,ELM,FlatTop,0.11327,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28993,28993-E1,ELM,FlatTop,0.21267,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28993,28993-E2,ELM,FlatTop,0.29257,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28993,28993-E3,ELM,FlatTop,0.29357,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28993,28993-E4,ELM,FlatTop,0.29757,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28993,28993-E5,CurrentQuench,Disruption,0.362,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28993,28993-E6,ThermalQuench,Disruption,0.362,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28993,28993-E7,Disruption,Disruption,0.362,disruption = start of the thermal-quench / current-quench sequence
+28995,28995-E0,CurrentQuench,Disruption,0.393,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28995,28995-E1,ThermalQuench,Disruption,0.393,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28995,28995-E2,Disruption,Disruption,0.393,disruption = start of the thermal-quench / current-quench sequence
+29113,29113-E0,CurrentQuench,Disruption,0.374,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29113,29113-E1,ThermalQuench,Disruption,0.374,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29113,29113-E2,Disruption,Disruption,0.374,disruption = start of the thermal-quench / current-quench sequence
+29210,29210-E0,CurrentQuench,Disruption,0.327,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29210,29210-E1,ThermalQuench,Disruption,0.327,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29210,29210-E2,Disruption,Disruption,0.327,disruption = start of the thermal-quench / current-quench sequence
+29251,29251-E0,CurrentQuench,Disruption,0.366,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29251,29251-E1,ThermalQuench,Disruption,0.366,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29251,29251-E2,Disruption,Disruption,0.366,disruption = start of the thermal-quench / current-quench sequence
+29406,29406-E0,ELM,FlatTop,0.10367,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29406,29406-E1,ELM,FlatTop,0.29507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29406,29406-E2,CurrentQuench,Disruption,0.469,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29406,29406-E3,ThermalQuench,Disruption,0.469,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29406,29406-E4,Disruption,Disruption,0.469,disruption = start of the thermal-quench / current-quench sequence
+29417,29417-E0,ELM,FlatTop,0.14987,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29417,29417-E1,CurrentQuench,Disruption,0.292,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29417,29417-E2,ThermalQuench,Disruption,0.292,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29417,29417-E3,Disruption,Disruption,0.292,disruption = start of the thermal-quench / current-quench sequence
+29418,29418-E0,ELM,FlatTop,0.11827,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29418,29418-E1,ELM,FlatTop,0.28187,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29418,29418-E2,ELM,FlatTop,0.28457,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29418,29418-E3,CurrentQuench,Disruption,0.424,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29418,29418-E4,ThermalQuench,Disruption,0.424,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29418,29418-E5,Disruption,Disruption,0.424,disruption = start of the thermal-quench / current-quench sequence
+29419,29419-E0,ELM,FlatTop,0.17377,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E1,ELM,FlatTop,0.18757,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E2,ELM,FlatTop,0.21237,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E3,ELM,FlatTop,0.21717,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E4,ELM,FlatTop,0.23437,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E5,ELM,FlatTop,0.23837,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E6,ELM,FlatTop,0.26887,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29419,29419-E7,CurrentQuench,Disruption,0.386,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29419,29419-E8,ThermalQuench,Disruption,0.386,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29419,29419-E9,Disruption,Disruption,0.386,disruption = start of the thermal-quench / current-quench sequence
+29420,29420-E0,ELM,FlatTop,0.13187,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29420,29420-E1,ELM,FlatTop,0.14507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29420,29420-E2,ELM,FlatTop,0.15147,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29420,29420-E3,ELM,FlatTop,0.27107,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29420,29420-E4,ELM,FlatTop,0.27687,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29420,29420-E5,CurrentQuench,Disruption,0.286,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29420,29420-E6,ThermalQuench,Disruption,0.286,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29420,29420-E7,Disruption,Disruption,0.286,disruption = start of the thermal-quench / current-quench sequence
+29427,29427-E0,CurrentQuench,Disruption,0.341,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29427,29427-E1,ThermalQuench,Disruption,0.341,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29427,29427-E2,Disruption,Disruption,0.341,disruption = start of the thermal-quench / current-quench sequence
+29473,29473-E0,ELM,FlatTop,0.13167,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E1,ELM,FlatTop,0.17047,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E2,ELM,FlatTop,0.24077,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E3,ELM,FlatTop,0.28677,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E4,ELM,FlatTop,0.29757,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E5,ELM,FlatTop,0.33917,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E6,ELM,FlatTop,0.41387,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E7,ELM,FlatTop,0.42057,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29473,29473-E8,CurrentQuench,Disruption,0.489,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29473,29473-E9,ThermalQuench,Disruption,0.489,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29473,29473-E10,Disruption,Disruption,0.489,disruption = start of the thermal-quench / current-quench sequence
+29538,29538-E0,ELM,FlatTop,0.14527,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29538,29538-E1,ELM,FlatTop,0.16497,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29538,29538-E2,ELM,FlatTop,0.25317,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29538,29538-E3,ELM,FlatTop,0.26937,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29538,29538-E4,ELM,FlatTop,0.27137,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+29538,29538-E5,CurrentQuench,Disruption,0.322,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+29538,29538-E6,ThermalQuench,Disruption,0.322,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+29538,29538-E7,Disruption,Disruption,0.322,disruption = start of the thermal-quench / current-quench sequence
+28744,28744-E0,ELM,FlatTop,0.07227,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E1,ELM,FlatTop,0.09177,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E2,ELM,FlatTop,0.11897,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E3,ELM,FlatTop,0.12147,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E4,ELM,FlatTop,0.16187,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E5,ELM,FlatTop,0.16327,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E6,ELM,FlatTop,0.16787,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E7,ELM,FlatTop,0.17307,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E8,ELM,FlatTop,0.17507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E9,ELM,FlatTop,0.19367,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E10,ELM,FlatTop,0.25337,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E11,ELM,FlatTop,0.29337,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E12,ELM,FlatTop,0.31977,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E13,ELM,FlatTop,0.32697,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E14,ELM,FlatTop,0.33447,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E15,ELM,FlatTop,0.35137,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E16,ELM,FlatTop,0.35367,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E17,ELM,FlatTop,0.38957,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E18,ELM,FlatTop,0.39827,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E19,ELM,FlatTop,0.40667,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E20,ELM,FlatTop,0.41067,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E21,ELM,FlatTop,0.41197,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28744,28744-E22,ELM,FlatTop,0.41387,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28751,28751-E0,CurrentQuench,Disruption,0.463,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28751,28751-E1,ThermalQuench,Disruption,0.463,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28751,28751-E2,Disruption,Disruption,0.463,disruption = start of the thermal-quench / current-quench sequence
+28764,28764-E0,ELM,FlatTop,0.17037,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E1,ELM,FlatTop,0.17867,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E2,ELM,FlatTop,0.17997,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E3,ELM,FlatTop,0.28737,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E4,ELM,FlatTop,0.29617,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E5,ELM,FlatTop,0.42417,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28764,28764-E6,CurrentQuench,Disruption,0.542,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28764,28764-E7,ThermalQuench,Disruption,0.542,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28764,28764-E8,Disruption,Disruption,0.542,disruption = start of the thermal-quench / current-quench sequence
+28766,28766-E0,ELM,FlatTop,0.15607,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E1,ELM,FlatTop,0.20847,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E2,ELM,FlatTop,0.23407,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E3,ELM,FlatTop,0.23767,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E4,ELM,FlatTop,0.24737,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E5,ELM,FlatTop,0.32507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E6,ELM,FlatTop,0.33647,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E7,ELM,FlatTop,0.34157,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E8,ELM,FlatTop,0.34377,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E9,ELM,FlatTop,0.38857,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28766,28766-E10,ELM,FlatTop,0.44507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28769,28769-E0,ELM,FlatTop,0.15167,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28769,28769-E1,ELM,FlatTop,0.22447,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28769,28769-E2,ELM,FlatTop,0.34357,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28769,28769-E3,ELM,FlatTop,0.43507,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28769,28769-E4,ELM,FlatTop,0.44657,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E0,ELM,FlatTop,0.29547,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E1,ELM,FlatTop,0.32657,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E2,ELM,FlatTop,0.35857,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E3,ELM,FlatTop,0.38127,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E4,ELM,FlatTop,0.38797,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E5,ELM,FlatTop,0.39087,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28771,28771-E6,ELM,FlatTop,0.44317,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28774,28774-E0,ELM,FlatTop,0.14037,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28774,28774-E1,ELM,FlatTop,0.29717,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28774,28774-E2,CurrentQuench,Disruption,0.56,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28774,28774-E3,ThermalQuench,Disruption,0.56,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28774,28774-E4,Disruption,Disruption,0.56,disruption = start of the thermal-quench / current-quench sequence
+28775,28775-E0,ELM,FlatTop,0.12867,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E1,ELM,FlatTop,0.13247,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E2,ELM,FlatTop,0.23877,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E3,ELM,FlatTop,0.29537,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E4,ELM,FlatTop,0.45327,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E5,ELM,FlatTop,0.47837,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28775,28775-E6,CurrentQuench,Disruption,0.54,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28775,28775-E7,ThermalQuench,Disruption,0.54,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28775,28775-E8,Disruption,Disruption,0.54,disruption = start of the thermal-quench / current-quench sequence
+28776,28776-E0,ELM,FlatTop,0.13087,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28776,28776-E1,ELM,FlatTop,0.14647,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28776,28776-E2,ELM,FlatTop,0.16757,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28776,28776-E3,CurrentQuench,Disruption,0.526,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28776,28776-E4,ThermalQuench,Disruption,0.526,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28776,28776-E5,Disruption,Disruption,0.526,disruption = start of the thermal-quench / current-quench sequence
+28778,28778-E0,ELM,FlatTop,0.16607,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28778,28778-E1,CurrentQuench,Disruption,0.451,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28778,28778-E2,ThermalQuench,Disruption,0.451,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28778,28778-E3,Disruption,Disruption,0.451,disruption = start of the thermal-quench / current-quench sequence
+28781,28781-E0,ELM,FlatTop,0.21997,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28781,28781-E1,ELM,FlatTop,0.24427,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28781,28781-E2,ELM,FlatTop,0.25477,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28781,28781-E3,ELM,FlatTop,0.26977,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28781,28781-E4,ELM,FlatTop,0.29927,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28781,28781-E5,CurrentQuench,Disruption,0.394,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28781,28781-E6,ThermalQuench,Disruption,0.394,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28781,28781-E7,Disruption,Disruption,0.394,disruption = start of the thermal-quench / current-quench sequence
+28782,28782-E0,ELM,FlatTop,0.27647,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E1,ELM,FlatTop,0.27937,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E2,ELM,FlatTop,0.28987,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E3,ELM,FlatTop,0.31077,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E4,ELM,FlatTop,0.34287,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E5,ELM,FlatTop,0.34847,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28782,28782-E6,CurrentQuench,Disruption,0.522,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28782,28782-E7,ThermalQuench,Disruption,0.522,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28782,28782-E8,Disruption,Disruption,0.522,disruption = start of the thermal-quench / current-quench sequence
+28784,28784-E0,ELM,FlatTop,0.11767,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28784,28784-E1,ELM,FlatTop,0.21837,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28784,28784-E2,ELM,FlatTop,0.23967,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28784,28784-E3,ELM,FlatTop,0.25977,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28785,28785-E0,ELM,FlatTop,0.19647,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28785,28785-E1,CurrentQuench,Disruption,0.46,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28785,28785-E2,ThermalQuench,Disruption,0.46,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28785,28785-E3,Disruption,Disruption,0.46,disruption = start of the thermal-quench / current-quench sequence
+28791,28791-E0,ELM,FlatTop,0.09557,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E1,ELM,FlatTop,0.21387,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E2,ELM,FlatTop,0.21557,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E3,ELM,FlatTop,0.25327,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E4,ELM,FlatTop,0.27627,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E5,ELM,FlatTop,0.28287,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E6,ELM,FlatTop,0.29337,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E7,ELM,FlatTop,0.31117,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E8,ELM,FlatTop,0.31457,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E9,ELM,FlatTop,0.34197,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28791,28791-E10,ELM,FlatTop,0.36457,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28802,28802-E0,ELM,FlatTop,0.32007,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28802,28802-E1,CurrentQuench,Disruption,0.422,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28802,28802-E2,ThermalQuench,Disruption,0.422,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28802,28802-E3,Disruption,Disruption,0.422,disruption = start of the thermal-quench / current-quench sequence
+28804,28804-E0,ELM,FlatTop,0.22997,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28804,28804-E1,ELM,FlatTop,0.28347,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28804,28804-E2,ELM,FlatTop,0.29527,"D-alpha spike > 5 ms rolling median + 6 robust SD and > 1.3x median, inside the flat-top and >= 5 ms before any disruption (ELM candidate)"
+28808,28808-E0,CurrentQuench,Disruption,0.389,plasma current fell by >= 30% of its peak within 5 ms (current-quench rule)
+28808,28808-E1,ThermalQuench,Disruption,0.389,INFERRED from the current quench (no soft X-ray drop found or no soft X-ray data)
+28808,28808-E2,Disruption,Disruption,0.389,disruption = start of the thermal-quench / current-quench sequence
