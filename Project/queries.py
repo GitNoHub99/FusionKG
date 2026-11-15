@@ -146,7 +146,7 @@ Q4 = """
 MATCH (s:Shot {shot_id:$id})
 RETURN [(s)-[:HAS_PHASE]->(p:Phase) WHERE p.t_start <= $t <= p.t_end | p.name] AS phase,
   [(s)-[:HAS_PHASE]->()-[:HAS_EVENT]->(e:Event) WHERE abs(e.t - $t) <= $w | {event:e.type, t:e.t}] AS nearby_events,
-  [(s)-[:HAS_SIGNAL]->(g:Signal) | {signal:g.name, unit:g.unit, value:g.values[toInteger(round(($t - g.t0)/g.dt))],
+  [(s)-[:HAS_SIGNAL]->(g:Signal) | {signal:g.name, unit:g.unit, value:head([i IN [toInteger(round(($t - g.t0)/g.dt))] WHERE i >= 0 | g.values[i]]),   // a negative index would read from the END of the list
         measures:head([(g)-[:MEASURES]->(c) | c.name])}] AS readings
 """
 def sensor_context(shot_id: int, t: float, window_s: float = 0.05) -> dict:
@@ -214,7 +214,3 @@ def evidence_for_concept(term: str, limit: int = 5, paper: Optional[str] = None)
     """Exact quotes (with paper and PDF page) that support what the literature says about a concept; optionally only one paper."""
     m = resolve_term(term)
     return run(Q8, limit=limit, paper=paper, uri=m["uri"]) if m else []
-
-
-ALL_QUERIES = {"shot_summary": Q1, "event_timeline": Q2, "shots_disrupted_after_elm": Q3, "sensor_context": Q4,
-               "get_signal": Q5, "explain_concept": Q6, "literature_for_shot": Q7, "evidence_for_concept": Q8}

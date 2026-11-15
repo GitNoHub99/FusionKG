@@ -104,6 +104,9 @@ def ask(question, model=MODEL, max_rounds=6, verbose=True):
             if verbose: print(f"  [tool] {name}({args})")
             text = json.dumps(out, ensure_ascii=False); seen += text
             msgs.append({"role": "tool", "name": name, "content": text})
+    if m.get("tool_calls"):                     # still calling tools after max_rounds: ask once more, with no tools, for the answer
+        msgs.append({"role": "user", "content": "Answer the question now, using only the tool results above, with numbers and units exactly as given."})
+        m = ollama.chat(model=model, messages=msgs, options=OPTS)["message"]
     answer = m["content"] or ""
     bad = check(answer, seen)
     if bad:                                      # one automatic retry: tell the model exactly what failed
