@@ -8,7 +8,7 @@ You ask a question in plain English and get an answer drawn from real MAST shot 
 - **It uses real shot data.** 40 MAST shots from UKAEA FAIR-MAST (campaign M9), with phases and events (ELM, thermal quench, current quench, disruption) worked out from the signals.
 - **Every literature claim is checked.** 302 findings from 13 papers, each with a quote that must appear on its page. The assistant re-checks quotes and pages before it answers.
 - **It reuses our team work.** Phong's duplicate-merge table (`data/ontology_canonical_map.csv`) decides which ontology class a term means.
-- **It has been tested.** Notebook 08 asks 11 test questions: 10 pass. In the saved run the 1 failure is a current-quench quote the model reworded; the quote check caught it and marked it UNVERIFIED. Which question fails changes from run to run (the local model is small), so expect about 9–10 of 11.
+- **It has been tested.** Notebook 08 asks 11 test questions with known answers: all 11 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11. Failures seen in earlier runs: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
 
 ## How it fits together
 
