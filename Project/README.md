@@ -74,4 +74,8 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 - **Only 13 of 33 papers are processed.** The rest are mostly materials papers with little on disruptions or ELMs.
 - **About two thirds of paper terms have no ontology match yet.** Approving rows in `data/match_review.csv` fixes many of them.
 
+## Future work
+
+- **Move the paper extraction into code that calls an LLM.** A notebook cell in `03_extract_verify` would send each paper's page text to the model with a fixed prompt and save the result in the same format as `data/extractions_raw/`. Then anyone could re-run the extraction, and the existing quote check would still verify it. We skipped this for now because it needs paid API credits.
+
 Shot data: UKAEA FAIR-MAST, licence CC BY-SA 4.0. Cite it in the report.
