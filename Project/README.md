@@ -76,6 +76,6 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 
 ## Future work
 
-- **Move the paper extraction into code that calls an LLM.** A notebook cell in `03_extract_verify` would send each paper's page text to the model with a fixed prompt and save the result in the same format as `data/extractions_raw/`. Then anyone could re-run the extraction, and the existing quote check would still verify it. We skipped this for now because it needs paid API credits.
+- **Script the extraction and run it on all 33 papers.** Add a cell in `03_extract_verify` that sends each paper's page text to an LLM with a fixed prompt and saves the result in the same format as `data/extractions_raw/`, so anyone can re-run it. Then run it on every paper, including the 20 not yet processed: first fill in their title, authors and year in `01_papers_csv` and set `use_first=1` on every row, and afterwards re-run notebooks 04, 06 and 08. The Claude API gives the best findings but costs credits, which is why we skipped this for now. A local Ollama model is free but finds less. The existing quote check verifies either one. Most of the 20 are fusion materials papers, so they would show up in paper-search answers but rarely in answers about shots.
 
 Shot data: UKAEA FAIR-MAST, licence CC BY-SA 4.0. Cite it in the report.
