@@ -1,0 +1,54 @@
+FusionKG: screenshots for the submission
+========================================
+
+Open the Neo4j Browser at http://localhost:7474, paste each query, and screenshot the result.
+
+
+Before you screenshot: make the graph readable
+----------------------------------------------
+Click each label chip at the top of the result and set its caption:
+  Shot    -> shot_id
+  Event   -> type
+  Phase   -> name
+  Class   -> name
+  Paper   -> year
+  Finding -> page
+Then drag the nodes apart so nothing overlaps.
+
+Don't screenshot MATCH (n) RETURN n or the schema view: the ontology import
+adds about 3,900 Resource nodes and the picture becomes an unreadable cloud.
+
+
+1. Shot linked to papers through a shared concept (the main one)
+----------------------------------------------------------------
+MATCH p1=(:Shot {shot_id:28765})-[:HAS_PHASE]->(:Phase)-[:HAS_EVENT]->(:Event {type:'Disruption'})-[:INSTANCE_OF]->(c:Class)
+MATCH p2=(c)<-[:ABOUT]-(:Finding)<-[:HAS_FINDING]-(:Paper)
+RETURN p1, p2 LIMIT 3
+
+Shows: shot 28765 -> its Disruption phase -> the Disruption event -> the
+ontology's Disruption class <- three paper findings <- their papers.
+Caption idea: "Shot data and literature meet at the same ontology class."
+
+
+2. What one shot looks like in the graph
+----------------------------------------
+MATCH p=(:Shot {shot_id:28765})-[:HAS_PHASE|HAS_EVENT|HAS_SIGNAL*1..2]->() RETURN p
+
+Shows: the shot with its 3 phases, 6 events (3 ELMs, then the current quench,
+thermal quench and disruption) and 3 signals (ip, vloop, bt).
+
+
+3. A paper finding with its quote and page (table view)
+-------------------------------------------------------
+MATCH (c:Class {name:'ThermalQuench'})<-[:ABOUT]-(f:Finding)<-[:HAS_FINDING]-(p:Paper)
+RETURN p.title AS paper, p.year AS year, f.page AS page, f.quote AS quote LIMIT 3
+
+After running it, switch to Table view on the left of the result.
+Shows: every claim in the graph has an exact quote you can check on a real page.
+
+
+4. An assistant answer with a quote and page (not Neo4j)
+--------------------------------------------------------
+In notebooks/07_assistant.ipynb, screenshot the output of:
+  "Explain what a thermal quench is. Give a quote and page as proof."
+Shows: the assistant answers from the graph and cites "exact quote" (Author Year, p.N).

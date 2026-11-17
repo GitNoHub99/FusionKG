@@ -1,81 +1,73 @@
 term,times_used
 peeling-ballooning mode,14
-pedestal,8
 DIII-D,7
 energetic ions,7
 ballooning mode,6
 negative triangularity,5
 DisruptionBench,5
-massive gas injection,4
 sawtooth,4
+massive gas injection,4
+electromagnetic load,4
 impurity injection,4
 disruption prediction,4
 eddy current,4
-M3D-C1,4
-disruption mitigation,4
-electromagnetic load,4
-electron drift wave,3
 Alcator C-Mod,3
-QH-mode,3
-DisruptionPy,3
+electron drift wave,3
 current channel contraction,3
 skin current,3
 current spike,3
+DisruptionPy,3
 radiation,3
-electron temperature hollowness,2
-resonant magnetic perturbation,2
-stochastic magnetic field,2
-heat load,2
-pedestal density,2
-disruption avoidance,2
-electron cyclotron heating,2
-EAST,2
-MAST-U shot 45270,2
-ELM crash,2
-pedestal turbulence,2
-D-alpha emission,2
+MDSplus,2
 loss of confinement,2
 MAST,2
-MDSplus,2
+pedestal turbulence,2
+electron temperature hollowness,2
+disruption avoidance,2
+EAST,2
+CCNN,2
+stochastic magnetic field,2
+pedestal density,2
+limit cycle oscillation,2
+resonant magnetic perturbation,2
+heat load,2
+D-alpha emission,2
+argon,2
+MAST-U shot 45270,2
+parallel electric field,2
 fast-ion losses,2
 divertor current,2
-argon,2
-parallel electric field,2
-CCNN,2
-limit cycle oscillation,2
-Alcator C-Mod disruptions,1
+neon,1
+tokamak components,1
 ELM-free regime,1
-HDL,1
-BALOO,1
-ITER requirements,1
+KPRAD,1
+pressure gradient,1
+MEGA,1
 JT-60U,1
+ITER requirements,1
+HDL,1
+Alcator C-Mod disruptions,1
+TEM-like mode,1
+pedestal recovery,1
+EPED model,1
+feature extraction,1
+NSTX,1
+core performance,1
 small ELM,1
 ELITE,1
-core performance,1
-feature extraction,1
-DIII-D shot 193843,1
-tokamak components,1
-ITPA scaling,1
-L-H power threshold,1
-ELM suppression,1
-EPED model,1
-ELM energy loss,1
-pedestal recovery,1
-TEM-like mode,1
-MEGA,1
-pressure gradient,1
-KPRAD,1
-NSTX,1
-JET shot 84782,1
-MAST-U,1
-metallic wall,1
-peeling mode,1
-SPARC,1
-neon,1
 vertical displacement,1
+ITPA scaling,1
+SPARC,1
+peeling mode,1
 density profile steepening,1
 MARFE,1
-radiation positive feedback instability,1
+MAST-U,1
+ELM suppression,1
 disruption prevention,1
 edge cooling,1
+JET shot 84782,1
+metallic wall,1
+L-H power threshold,1
+BALOO,1
+DIII-D shot 193843,1
 experimental machines,1

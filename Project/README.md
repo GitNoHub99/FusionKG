@@ -8,7 +8,7 @@ You ask a question in plain English and get an answer drawn from real MAST shot 
 - **It uses real shot data.** 40 MAST shots from UKAEA FAIR-MAST (campaign M9), with phases and events (ELM, thermal quench, current quench, disruption) worked out from the signals.
 - **Every literature claim is checked.** 302 findings from 13 papers, each with a quote that must appear on its page. The assistant re-checks quotes and pages before it answers.
 - **It reuses our team work.** Phong's duplicate-merge table (`data/ontology_canonical_map.csv`) decides which ontology class a term means.
-- **It has been tested.** Notebook 08 asks 11 test questions with known answers: all 11 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11. Failures seen in earlier runs: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
+- **It has been tested.** Notebook 08 asks 11 test questions with known answers: 9 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11 (one earlier run passed all 11). The two failures in the saved run are the ones seen before: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
 
 ## How it fits together
 
@@ -65,14 +65,14 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 | `assistant.py` | The chat assistant: picks tools, answers, checks quotes |
 | `data/extractions/` | Verified findings per paper |
 | `data/shots/` | The 40 MAST shots as 4 CSVs (raw downloads cached in `raw/`) |
-| `data/match_review.csv` | Suggested ontology matches waiting for a human yes/no |
+| `data/match_review.csv` | Suggested ontology matches, each with a recommendation (yes / no / unsure) and reason; rows marked `approve = yes` become aliases on the next run of notebook 04 |
 
 ## Known limits
 
 - **Events are our own rules, not MAST labels.** For example, a disruption is flagged when plasma current falls by 30% of its peak within 5 ms. 31 of the 40 shots are flagged. Check the plots in `data/shots/` before relying on them.
 - **The paper findings were extracted in a Claude Code session.** The saved files are in the repo and the quote check re-runs, but the extraction itself can't be re-run from a notebook yet.
 - **Only 13 of 33 papers are processed.** The rest are mostly materials papers with little on disruptions or ELMs.
-- **About two thirds of paper terms have no ontology match yet.** Approving rows in `data/match_review.csv` fixes many of them.
+- **72 of 123 paper terms have no ontology match, so 84 of 302 findings link to no class.** Most are device or software names (MAST, DisruptionPy) or concepts the ontology lacks (disruption prediction). 8 reviewed matches are approved in `data/match_review.csv`; 4 marked "unsure" are left for review.
 
 ## Future work
 
