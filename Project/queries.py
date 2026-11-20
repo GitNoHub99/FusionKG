@@ -17,8 +17,8 @@ def run(cypher: str, **params) -> List[dict]:
 
 # ---- Shared ontology resolver: the ONE place that turns a term into a Class node -------------------
 # Used by notebook 04 (papers), notebook 05 (shots) and queries 6 + 8, so all three land on the same nodes.
-# 1. Group duplicate classes with the team's canonical map (data/ontology_canonical_map.csv, copied read-only
-#    from ~/Documents/Project/outputs). The map only GROUPS; it does not pick the winner.
+# 1. Group duplicate classes with the canonical map (data/ontology_canonical_map.csv).
+#    The map only GROUPS; it does not pick the winner.
 # 2. Pick each group's representative with our ranking: not deprecated (+4) > has definition (+2) > has label (+1)
 #    > official FEDER v4 namespace (+0.5); ties broken by URI so the choice is stable.
 # 3. Aliases = name/label/prefLabel/altLabel of every group member + the map's labels + approved rows of

@@ -1,13 +1,13 @@
-# FusionKG: Jonathan's version
+# FusionKG
 
 You ask a question in plain English and get an answer drawn from real MAST shot data and fusion papers, with exact quotes and page numbers.
 
-## Why use this as our base
+## Highlights
 
-- **It covers all 6 steps of our proposal.** Schema, extraction, linking, Neo4j, 8 query tools, and an LLM assistant all run. Our team repo stops at step 4.
+- **It covers all 6 steps of our proposal.** Schema, extraction, linking, Neo4j, 8 query tools, and an LLM assistant all run.
 - **It uses real shot data.** 40 MAST shots from UKAEA FAIR-MAST (campaign M9), with phases and events (ELM, thermal quench, current quench, disruption) worked out from the signals.
 - **Every literature claim is checked.** 1,258 findings from all 33 papers, extracted by a scripted Claude API step, each with a quote that must appear on its page (1,258 of 1,266 extracted findings passed). The assistant re-checks quotes and pages before it answers.
-- **It reuses our team work.** Phong's duplicate-merge table (`data/ontology_canonical_map.csv`) decides which ontology class a term means.
+- **Duplicate ontology classes are merged.** A duplicate-merge table (`data/ontology_canonical_map.csv`) groups copies of the same concept, so every term lands on one ontology class.
 - **It has been tested.** Notebook 08 asks 11 test questions with known answers: all 11 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11. Failures seen in earlier runs: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
 
 ## How it fits together
@@ -51,7 +51,7 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 | `01_papers_csv` | Lists the 33 PDFs in `Publications/` with title, authors and year | `data/papers.csv` |
 | `02_load_ontology` | Checks the FEDER v7 ontology file is unchanged, then loads it into Neo4j with n10s (3,453 classes) | Neo4j `:Class` nodes |
 | `03_extract_verify` | Saves each PDF's page text, extracts entities and relations with the Claude API (fixed prompt and schema; replies cached, so re-runs make no API calls), then keeps only findings whose quote really appears on the stated page | `data/pages/`, `prompts/`, `data/llm_cache/`, `data/extractions_raw/`, `data/extractions/` |
-| `04_papers_to_graph` | Matches paper terms to ontology classes (using the team's duplicate-merge table) and loads papers and findings into Neo4j | Neo4j `Paper`/`Finding` nodes, `data/term_matches.csv`, `data/match_review.csv` |
+| `04_papers_to_graph` | Matches paper terms to ontology classes (using the duplicate-merge table) and loads papers and findings into Neo4j | Neo4j `Paper`/`Finding` nodes, `data/term_matches.csv`, `data/match_review.csv` |
 | `05_shots` | Downloads 40 real MAST shots from FAIR-MAST, detects phases and events (ELM, thermal quench, current quench, disruption) and loads them into Neo4j | `data/shots/*.csv`, Neo4j `Shot` nodes |
 | `06_queries` | Runs the 8 graph queries from `queries.py` on real shots and checks their answers | nothing (read only) |
 | `07_assistant` | Asks the chat assistant example questions; it calls the queries and cites quote + page | nothing (read only) |
