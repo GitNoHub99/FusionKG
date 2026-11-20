@@ -1,0 +1,267 @@
+{
+ "paper": "Ernst_2024_Divertor_heat_flux_broadening_manuscript.pdf",
+ "entities": [
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "We show that for qui- escent H-mode plasmas in the DIII-D tokamak where edge turbulence is sufficiently strong, \u03bbq does not follow the empirical scaling",
+   "page": 3
+  },
+  {
+   "term": "heat flux width",
+   "type": "Quantity",
+   "quote": "In this Letter we demonstrate experimentally that the divertor heat flux width (referred to the outer midplane) \u03bbq increases with the intensity of high frequency turbu- lence propagating in the electron diamagnetic direction",
+   "page": 3
+  },
+  {
+   "term": "divertor leg diffusive spreading",
+   "type": "Quantity",
+   "quote": "The exhaust heat flux profile width and divertor leg diffusive spreading both double as a high frequency band of turbulent fluctuations propagating in the electron diamagnetic direction doubles in amplitude.",
+   "page": 2
+  },
+  {
+   "term": "XGC",
+   "type": "Software",
+   "quote": "Both the WPQH-mode and QH-mode phases of dis- charge No. 184833 are simulated with the XGC total-f gyrokinetic particle code [5]",
+   "page": 5
+  },
+  {
+   "term": "langmuir probe",
+   "type": "Diagnostic",
+   "quote": "Because Langmuir probes measure mainly electrons, this result can be viewed as evidence that the electron contribution to the divertor heat flux underlies the broadening of \u03bbq measured by IR.",
+   "page": 7
+  },
+  {
+   "term": "infrared thermography",
+   "type": "Diagnostic",
+   "quote": "Divertor exhaust heat flux profiles measured by infrared thermography for turbulent QH-mode (No. 184833) and a matching WPQH-mode (No. 184829)",
+   "page": 3
+  },
+  {
+   "term": "beam emission spectroscopy",
+   "type": "Diagnostic",
+   "quote": "The tur- bulence produces large density fluctuations measured by beam emission spectroscopy (BES) [4].",
+   "page": 3
+  },
+  {
+   "term": "doppler backscattering",
+   "type": "Diagnostic",
+   "quote": "The stronger electron fluctuations in QH-mode measured by BES are confirmed in separate Doppler backscatter- ing (DBS) measurements",
+   "page": 4
+  },
+  {
+   "term": "radial interferometer-polarimeter",
+   "type": "Diagnostic",
+   "quote": "Density-weighted, radially line-integrated fluctuations of the fluctuating magnetic field, \u03b4BR, were measured by the radial interferometer-polarimeter (RIP) [19]",
+   "page": 5
+  },
+  {
+   "term": "h-mode",
+   "type": "Regime",
+   "quote": "Referred to as high confinement mode (H-mode), the edge transport barrier forms a \u201cpedestal\u201d which raises the entire pressure pro- file",
+   "page": 2
+  },
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "resulting in fre- quent, periodic edge localized mode (ELM) crashes which dump large bursts of energy and particles into the diver- tor.",
+   "page": 2
+  },
+  {
+   "term": "quiescent h-mode",
+   "type": "Regime",
+   "quote": "In addition to the doubling of \u03bbq shown, there are no ELMs in these quiescent H-mode (QH-mode) plasmas",
+   "page": 3
+  },
+  {
+   "term": "wide pedestal quiescent h-mode",
+   "type": "Regime",
+   "quote": "referred to as the wide pedestal quiescent H-mode (WPQH-mode) regime [10\u201313].",
+   "page": 3
+  },
+  {
+   "term": "quasi-continuous exhaust regime",
+   "type": "Regime",
+   "quote": "Broaden- ing of \u03bbq has also been observed in the quasi-continuous exhaust (QCE) or small ELM regime on the ASDEX Upgrade tokamak with increased fueling [7\u20139]",
+   "page": 3
+  },
+  {
+   "term": "eich scaling",
+   "type": "Model",
+   "quote": "Overall, we show the width of the exhaust layer in turbulence-limited QH-modes does not follow the empirical scaling with poloidal magnetic field Bp (T) at the outer midplane",
+   "page": 3
+  },
+  {
+   "term": "goldston heuristic model",
+   "type": "Model",
+   "quote": "The Goldston heuristic model [3] yields the estimate \u03bbGoldston q \u223cvdiqR/vT i \u223c \u03b5\u03c1pol,i \u221dB\u22121 pol",
+   "page": 5
+  },
+  {
+   "term": "eped scaling",
+   "type": "Model",
+   "quote": "Its pedestal width in nor- malized poloidal magnetic flux significantly exceeds that predicted by EPED scaling [14, 15]",
+   "page": 3
+  },
+  {
+   "term": "trapped electron mode",
+   "type": "Phenomenon",
+   "quote": "TEM turbulence is known to most efficiently transport electron thermal energy, particles, and impurities [18].",
+   "page": 6
+  },
+  {
+   "term": "edge harmonic oscillation",
+   "type": "Phenomenon",
+   "quote": "More typical standard QH-mode pedestals are limited by low toroidal mode number N = 1 \u22125 Edge Harmonic Oscillations (EHOs).",
+   "page": 3
+  },
+  {
+   "term": "neutral beam torque",
+   "type": "Quantity",
+   "quote": "During the period 4-5 s the counter-Ip NBI torque is increased from 0.6 to 4 Nm, provoking a back transition to a little explored variant of standard quiescent H-mode",
+   "page": 3
+  },
+  {
+   "term": "poloidal magnetic field",
+   "type": "Quantity",
+   "quote": "multimachine empirical scaling [1, 2] would predict the exhaust heat flux width depends inversely on (poloidal) magnetic field",
+   "page": 3
+  },
+  {
+   "term": "pedestal collisionality",
+   "type": "Quantity",
+   "quote": "Our results are ob- tained with pedestal top collisionality (\u03bd\u2217e \u223c0.1) similar to that expected in ITER regimes predicted to reach the goal of Q = 10 fusion gain.",
+   "page": 3
+  },
+  {
+   "term": "bootstrap current",
+   "type": "Quantity",
+   "quote": "This low collisionality in- creases the pedestal gradient-driven bootstrap current",
+   "page": 3
+  },
+  {
+   "term": "e \u00d7 b shear",
+   "type": "Phenomenon",
+   "quote": "The ratio of pedestal turbulent heat flux Q to the gy- roBohm flux QgB is predicted to increase asymptotically as a result of the decreased E \u00d7 B shear at low \u03c1\u2217ac-",
+   "page": 8
+  },
+  {
+   "term": "homoclinic tangles",
+   "type": "Phenomenon",
+   "quote": "Homo- clinic tangles [20] are observed in the XGC simulations near the X point, and are more pronounced in the QH- mode case, but subdominant.",
+   "page": 6
+  },
+  {
+   "term": "boronization",
+   "type": "Method",
+   "quote": "This regime is accessed through wall conditioning (boronization) to re- duce collisionality",
+   "page": 3
+  },
+  {
+   "term": "iter",
+   "type": "Device",
+   "quote": "For example, the scaling predicts a midplane width \u03bbq \u22721 mm for the heat exhaust layer of the ITER tokamak, now under construction.",
+   "page": 3
+  }
+ ],
+ "relations": [
+  {
+   "subject": "edge localized mode",
+   "predicate": "CAUSES",
+   "object": "heat flux width",
+   "quote": "resulting in fre- quent, periodic edge localized mode (ELM) crashes which dump large bursts of energy and particles into the diver- tor.",
+   "page": 2
+  },
+  {
+   "subject": "neutral beam torque",
+   "predicate": "TRIGGERS",
+   "object": "quiescent h-mode",
+   "quote": "During the period 4-5 s the counter-Ip NBI torque is increased from 0.6 to 4 Nm, provoking a back transition to a little explored variant of standard quiescent H-mode",
+   "page": 3
+  },
+  {
+   "subject": "edge harmonic oscillation",
+   "predicate": "LIMITS",
+   "object": "quiescent h-mode",
+   "quote": "More typical standard QH-mode pedestals are limited by low toroidal mode number N = 1 \u22125 Edge Harmonic Oscillations (EHOs).",
+   "page": 3
+  },
+  {
+   "subject": "beam emission spectroscopy",
+   "predicate": "MEASURES",
+   "object": "density fluctuations",
+   "quote": "The tur- bulence produces large density fluctuations measured by beam emission spectroscopy (BES) [4].",
+   "page": 3
+  },
+  {
+   "subject": "XGC",
+   "predicate": "SIMULATES",
+   "object": "DIII-D",
+   "quote": "XGC results for DIII-D No. 184833, showing the parallel heat flux at the last mesh point above the lower di- vertor plate",
+   "page": 5
+  },
+  {
+   "subject": "boronization",
+   "predicate": "REDUCES",
+   "object": "pedestal collisionality",
+   "quote": "This regime is accessed through wall conditioning (boronization) to re- duce collisionality",
+   "page": 3
+  },
+  {
+   "subject": "pedestal collisionality",
+   "predicate": "INCREASES",
+   "object": "bootstrap current",
+   "quote": "This low collisionality in- creases the pedestal gradient-driven bootstrap current",
+   "page": 3
+  },
+  {
+   "subject": "wide pedestal quiescent h-mode",
+   "predicate": "CONSISTENT_WITH",
+   "object": "eich scaling",
+   "quote": "While the \u03bbq values measured in WPQH-mode are consistent with the multimachine Eich scaling [1]",
+   "page": 5
+  },
+  {
+   "subject": "trapped electron mode",
+   "predicate": "TRANSPORTS",
+   "object": "electron thermal energy",
+   "quote": "TEM turbulence is known to most efficiently transport electron thermal energy, particles, and impurities [18].",
+   "page": 6
+  },
+  {
+   "subject": "doppler backscattering",
+   "predicate": "CONFIRMS",
+   "object": "beam emission spectroscopy",
+   "quote": "The stronger electron fluctuations in QH-mode measured by BES are confirmed in separate Doppler backscatter- ing (DBS) measurements",
+   "page": 4
+  },
+  {
+   "subject": "langmuir probe",
+   "predicate": "MEASURES",
+   "object": "heat flux width",
+   "quote": "Measured \u03bbq from Langmuir probes (LP) as a function of BES measured high-frequency electron mode den- sity fluctuation amplitude \u03b4n/n at \u03c1 = 0.97",
+   "page": 2
+  },
+  {
+   "subject": "goldston heuristic model",
+   "predicate": "CONSISTENT_WITH",
+   "object": "eich scaling",
+   "quote": "ion gyroradius using the poloidal magnetic field, which is consistent with the Eich scaling.",
+   "page": 5
+  },
+  {
+   "subject": "wide pedestal quiescent h-mode",
+   "predicate": "EXCEEDS",
+   "object": "eped scaling",
+   "quote": "Its pedestal width in nor- malized poloidal magnetic flux significantly exceeds that predicted by EPED scaling [14, 15]",
+   "page": 3
+  },
+  {
+   "subject": "e \u00d7 b shear",
+   "predicate": "REDUCES",
+   "object": "turbulent transport",
+   "quote": "Turbulent transport reduction by sheared flows is predicted to scale with the normalized ion gyroradius, \u03c1\u2217= \u03c1i/a, where a is the plasma minor radius [23].",
+   "page": 8
+  }
+ ]
+}

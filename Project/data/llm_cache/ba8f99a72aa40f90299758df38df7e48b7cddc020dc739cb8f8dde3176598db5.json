@@ -1,0 +1,311 @@
+{
+ "label": "extract_Nelson_2024_ELM_free_negative_triangularity_DIII-D_arxiv",
+ "request_sha256": "ba8f99a72aa40f90299758df38df7e48b7cddc020dc739cb8f8dde3176598db5",
+ "response_id": "msg_011ChDa2z6wASuVkP5hcBGJr",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 37569,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 37569,
+    "model": null,
+    "output_tokens": 3712,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3712,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "negative triangularity",
+    "type": "Configuration",
+    "quote": "Tokamak plasmas with strong negative triangularity (NT) shaping typically exhibit fundamentally different edge behavior than conventional L-mode or H-mode plasmas.",
+    "page": 1
+   },
+   {
+    "term": "DIII-D",
+    "type": "Device",
+    "quote": "the flexibility of the DIII-D tokamak makes it an ideal loca-tion in which to study the effects of shaping on plasma operation.",
+    "page": 2
+   },
+   {
+    "term": "edge localized mode",
+    "type": "Phenomenon",
+    "quote": "Since ELMs cannot be tolerated at the plasma currents forecasted for tokamak-based power plants [17–19]",
+    "page": 1
+   },
+   {
+    "term": "critical triangularity",
+    "type": "Quantity",
+    "quote": "A critical triangularly (δcrit ≃−0.15), consistent with inherently ELM-free operation is identified, beyond which access to the second stability region for infinite-n ballooning modes closes on DIII-D.",
+    "page": 1
+   },
+   {
+    "term": "infinite-n ballooning mode",
+    "type": "Phenomenon",
+    "quote": "infinite-n bal-looning stability depends explicitly on the magnetic shear in the plasma edge",
+    "page": 5
+   },
+   {
+    "term": "second stability region",
+    "type": "Regime",
+    "quote": "the onset of the inher-ently ELM-free NT edge on DIII-D has been found to be consistent with the closure of the window to the sec-ond stability region of infinite-n ballooning modes at a critical triangularity δcrit [16].",
+    "page": 3
+   },
+   {
+    "term": "h-mode",
+    "type": "Regime",
+    "quote": "Any plasma with fLH ≳1 is expected to spontaneously transition into an ELMy H-mode state according to the conventional wisdom devel-oped in PT configurations.",
+    "page": 4
+   },
+   {
+    "term": "pedestal",
+    "type": "Region",
+    "quote": "benefits from a boost in global confinement due to the formation of a region of steep edge pressure gradients called the pedestal.",
+    "page": 2
+   },
+   {
+    "term": "peeling-ballooning mode",
+    "type": "Phenomenon",
+    "quote": "they also almost inevitably destabilize coupled peeling-ballooning (PB) modes that trigger ELMs",
+    "page": 2
+   },
+   {
+    "term": "l-h power threshold",
+    "type": "Quantity",
+    "quote": "is the typical threshold power needed for H-mode access based on the scalings in reference [43], which stem from a multi-machine database.",
+    "page": 4
+   },
+   {
+    "term": "dithering regime",
+    "type": "Regime",
+    "quote": "a class of discharges that are characterized by a “dithering” or “limit-cycle-oscillation-like” behavior, which is typically present near the critical triangularity needed for second stability closure",
+    "page": 5
+   },
+   {
+    "term": "BALOO",
+    "type": "Software",
+    "quote": "which can be directly cal-culated using a magneto-hydrodynamic (MHD) stability code such as BALOO [50].",
+    "page": 6
+   },
+   {
+    "term": "CAKE",
+    "type": "Software",
+    "quote": "by creating kinetic equilibria for each discharge using the CAKE code [51] and modeling their respective ballooning stability with BALOO.",
+    "page": 6
+   },
+   {
+    "term": "thomson scattering",
+    "type": "Diagnostic",
+    "quote": "the Thomson scattering (TS) [32, 33] and charge-exchange recombination spec-troscopy (CER) [34] diagnostics, which measure the tem-perature and density of electrons and ions, respectively",
+    "page": 2
+   },
+   {
+    "term": "charge-exchange recombination spectroscopy",
+    "type": "Diagnostic",
+    "quote": "the Thomson scattering (TS) [32, 33] and charge-exchange recombination spec-troscopy (CER) [34] diagnostics, which measure the tem-perature and density of electrons and ions, respectively",
+    "page": 2
+   },
+   {
+    "term": "dα filterscope",
+    "type": "Diagnostic",
+    "quote": "Additional SOL measurements provided by Dα filterscopes [35] are also featured heavily in this work to assess the (non-)ELMy nature of the NT edge.",
+    "page": 2
+   },
+   {
+    "term": "EPED1 model",
+    "type": "Model",
+    "quote": "the EPED1 model can be used to predict the pedestal height and width based upon the intersection of the non-local PB stability boundary with the nearly-local kinetic ballooning mode (KBM) constraint [3, 58].",
+    "page": 9
+   },
+   {
+    "term": "EPED-CH",
+    "type": "Software",
+    "quote": "Simulations with EPED-CH predict that the pedestal height for reactor-relevant NT discharges may be on the order of ∼4 times lower than ‘equivalent’ PT discharges",
+    "page": 10
+   },
+   {
+    "term": "normalized pressure gradient",
+    "type": "Quantity",
+    "quote": "radial profiles of the normalized experimental pressure gradient (α) and the first stability boundary for infinite-n balloon-ing modes are presented in figure 6",
+    "page": 6
+   },
+   {
+    "term": "radial electric field well",
+    "type": "Phenomenon",
+    "quote": "The growth of the Er well in ELM-free NT plasmas is correlated with strong beam heating.",
+    "page": 9
+   },
+   {
+    "term": "n = −1 edge mode",
+    "type": "Phenomenon",
+    "quote": "In almost all of the campaign shapes run on DIII-D, an n = −1 edge mode appears in fast magnetic mea-surements.",
+    "page": 12
+   },
+   {
+    "term": "low field side magnetic fluctuations",
+    "type": "Signal",
+    "quote": "Enhanced low field side magnetic fluctuations during ELM-free operation are consistent with additional turbulence limiting the NT edge gradient.",
+    "page": 1
+   },
+   {
+    "term": "trapped electron mode",
+    "type": "Phenomenon",
+    "quote": "indicate that drift-wave like electron-diamagnetic-directed modes dominate outside of ρ ∼0.85, consistent with trapped electron modes [70].",
+    "page": 13
+   },
+   {
+    "term": "beam emission spectroscopy",
+    "type": "Diagnostic",
+    "quote": "Low-k density fluctuations studied using Beam Emission Spectroscopy [71] indicate that drift-wave like electron-diamagnetic-directed modes dominate",
+    "page": 13
+   },
+   {
+    "term": "i-mode",
+    "type": "Regime",
+    "quote": "I-mode plasmas, however, are also characterized by the presence of a weakly coherent mode, by an access condition re-quiring unfavorable B × ∇B drift direction",
+    "page": 8
+   },
+   {
+    "term": "core transport stiffness",
+    "type": "Phenomenon",
+    "quote": "suggesting that core transport is stiff in NT plasmas on DIII-D, consistent with degradation seen in scaling laws [30].",
+    "page": 11
+   },
+   {
+    "term": "normalized confinement h98y2",
+    "type": "Quantity",
+    "quote": "Figure 14b shows a relatively strong correlation between H98y2 and Te,ψN=0.9",
+    "page": 11
+   }
+  ],
+  "relations": [
+   {
+    "subject": "peeling-ballooning mode",
+    "predicate": "TRIGGERS",
+    "object": "edge localized mode",
+    "quote": "they also almost inevitably destabilize coupled peeling-ballooning (PB) modes that trigger ELMs",
+    "page": 2
+   },
+   {
+    "subject": "critical triangularity",
+    "predicate": "PREVENTS",
+    "object": "edge localized mode",
+    "quote": "all DIII-D plasmas with a sufficiently negative triangularity (δ < δcrit < 0) are in-herently ELM-free, regardless of heating power or other plasma conditions.",
+    "page": 4
+   },
+   {
+    "subject": "negative triangularity",
+    "predicate": "PREVENTS",
+    "object": "second stability region",
+    "quote": "for each set of machine conditions there exists some δcrit for both δtop or δbottom past which ac-cess to the second stability region in closed",
+    "page": 6
+   },
+   {
+    "subject": "infinite-n ballooning mode",
+    "predicate": "LIMITS",
+    "object": "normalized pressure gradient",
+    "quote": "the infinite-n bal-looning mode sets an absolute upper limit on the pressure gradient in the NT edge.",
+    "page": 6
+   },
+   {
+    "subject": "infinite-n ballooning mode",
+    "predicate": "PREVENTS",
+    "object": "h-mode",
+    "quote": "the high-n ballooning mode remains as a eventual upper bound on the potential growth of the NT pedestal, ensuring that H-mode remains suppressed regardless of the plasma conditions.",
+    "page": 14
+   },
+   {
+    "subject": "thomson scattering",
+    "predicate": "MEASURES",
+    "object": "electron temperature",
+    "quote": "the Thomson scattering (TS) [32, 33] and charge-exchange recombination spec-troscopy (CER) [34] diagnostics, which measure the tem-perature and density of electrons and ions, respectively",
+    "page": 2
+   },
+   {
+    "subject": "dα filterscope",
+    "predicate": "MEASURES",
+    "object": "edge localized mode",
+    "quote": "Additional SOL measurements provided by Dα filterscopes [35] are also featured heavily in this work to assess the (non-)ELMy nature of the NT edge.",
+    "page": 2
+   },
+   {
+    "subject": "BALOO",
+    "predicate": "SIMULATES",
+    "object": "infinite-n ballooning mode",
+    "quote": "by creating kinetic equilibria for each discharge using the CAKE code [51] and modeling their respective ballooning stability with BALOO.",
+    "page": 6
+   },
+   {
+    "subject": "EPED1 model",
+    "predicate": "PREDICTS",
+    "object": "pedestal",
+    "quote": "the EPED1 model can be used to predict the pedestal height and width based upon the intersection of the non-local PB stability boundary",
+    "page": 9
+   },
+   {
+    "subject": "radial electric field well",
+    "predicate": "CORRELATES_WITH",
+    "object": "beam heating",
+    "quote": "The growth of the Er well in ELM-free NT plasmas is correlated with strong beam heating.",
+    "page": 9
+   },
+   {
+    "subject": "negative triangularity",
+    "predicate": "ENHANCES",
+    "object": "low field side magnetic fluctuations",
+    "quote": "Strikingly, the ELM-free discharge features significantly (∼×2) larger LFS fluctuations, despite be-ing matched in everything except δ to the ELMy H-mode case.",
+    "page": 13
+   },
+   {
+    "subject": "dithering regime",
+    "predicate": "OCCURS_NEAR",
+    "object": "critical triangularity",
+    "quote": "a class of discharges that are characterized by a “dithering” or “limit-cycle-oscillation-like” behavior, which is typically present near the critical triangularity needed for second stability closure",
+    "page": 5
+   },
+   {
+    "subject": "normalized confinement h98y2",
+    "predicate": "CORRELATES_WITH",
+    "object": "edge electron temperature",
+    "quote": "Figure 14b shows a relatively strong correlation between H98y2 and Te,ψN=0.9",
+    "page": 11
+   },
+   {
+    "subject": "beam emission spectroscopy",
+    "predicate": "MEASURES",
+    "object": "trapped electron mode",
+    "quote": "Low-k density fluctuations studied using Beam Emission Spectroscopy [71] indicate that drift-wave like electron-diamagnetic-directed modes dominate outside of ρ ∼0.85, consistent with trapped electron modes [70].",
+    "page": 13
+   },
+   {
+    "subject": "negative triangularity",
+    "predicate": "SUPPRESSES",
+    "object": "edge modes below 70 khz",
+    "quote": "low phase velocity, edge modes below 70 kHz are observed in the low trian-gularity, H-mode phases; however, these modes are sup-pressed in the stronger triangularity, ELM-free phases",
+    "page": 13
+   }
+  ]
+ }
+}

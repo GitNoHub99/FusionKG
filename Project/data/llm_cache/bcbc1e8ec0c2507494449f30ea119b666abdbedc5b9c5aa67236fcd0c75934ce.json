@@ -1,0 +1,292 @@
+{
+ "label": "extract_Leide_2025_Deuterium_retention_SiC",
+ "request_sha256": "bcbc1e8ec0c2507494449f30ea119b666abdbedc5b9c5aa67236fcd0c75934ce",
+ "response_id": "msg_011ChDa1XYjDG6WQ72NZx34i",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 34679,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 34679,
+    "model": null,
+    "output_tokens": 3363,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3363,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "silicon carbide",
+    "type": "Material",
+    "quote": "Silicon carbide and its fibre reinforced composites can operate in radiation environments even at ~1,000°C",
+    "page": 1
+   },
+   {
+    "term": "deuterium retention",
+    "type": "Phenomenon",
+    "quote": "Experimental results show lower deuterium retention in single crystal SiC than in polycrystal SiC indicating that grain boundaries are key trapping features in unirradiated SiC.",
+    "page": 1
+   },
+   {
+    "term": "thermal desorption spectroscopy",
+    "type": "Diagnostic",
+    "quote": "low energy implantation with deuterium ions followed by thermal desorption spectroscopy (TDS) to measure the deuterium release rate as a function of temperature.",
+    "page": 2
+   },
+   {
+    "term": "grain boundaries",
+    "type": "Component",
+    "quote": "The comparative study indicated that grain boundaries are the most important trapping sites in pristine polycrystalline SiC, giving a range of trapping energies and desorption temperatures.",
+    "page": 14
+   },
+   {
+    "term": "neutron irradiation",
+    "type": "Phenomenon",
+    "quote": "This specimen was irradiated in the High Flux Isotope Reactor at ORNL to a nominal fluence of 2.24 × 1025 n/m2 (E > 0.1 MeV) ~2.24 displacements per atom.",
+    "page": 4
+   },
+   {
+    "term": "High Flux Isotope Reactor",
+    "type": "Device",
+    "quote": "This specimen was irradiated in the High Flux Isotope Reactor at ORNL to a nominal fluence of 2.24 × 1025 n/m2 (E > 0.1 MeV) ~2.24 displacements per atom.",
+    "page": 4
+   },
+   {
+    "term": "gas charging",
+    "type": "Method",
+    "quote": "The sample was heated in 1 atm of deuterium at 450°C and held for 1 hour before cooling.",
+    "page": 4
+   },
+   {
+    "term": "low energy ion implantation",
+    "type": "Method",
+    "quote": "Low energy ion implantation caused a high deuterium release temperature, highlighting the sensitivity of deuterium release behaviour to radiation defect characteristics.",
+    "page": 1
+   },
+   {
+    "term": "density functional theory",
+    "type": "Method",
+    "quote": "Interactions of hydrogen with vacancy defects in silicon carbide were investigated using Density Function Theory (DFT) calculations implemented with Vienna Ab-initio Simulation Package (VASP)",
+    "page": 5
+   },
+   {
+    "term": "VASP",
+    "type": "Software",
+    "quote": "Interactions of hydrogen with vacancy defects in silicon carbide were investigated using Density Function Theory (DFT) calculations implemented with Vienna Ab-initio Simulation Package (VASP)",
+    "page": 5
+   },
+   {
+    "term": "nudged elastic band",
+    "type": "Method",
+    "quote": "Nudged elastic band calculations were performed to investigate migration barriers along different pathways for interstitial hydrogen in SiC.",
+    "page": 5
+   },
+   {
+    "term": "SRIM",
+    "type": "Software",
+    "quote": "SRIM profiles for atomic concentration and displacements per atom are shown in Figure 2 with an implantation range of ~100 nm, 9.6 at% peak concentration, and 0.61 peak dpa",
+    "page": 4
+   },
+   {
+    "term": "raman spectroscopy",
+    "type": "Diagnostic",
+    "quote": "Raman spectroscopy shows signs of C-C bonding even after high temperature annealing during TDS which is evidence of partial amorphisation, and significant structural damage.",
+    "page": 13
+   },
+   {
+    "term": "silicon vacancy",
+    "type": "Component",
+    "quote": "The silicon vacancies have greater binding energies for hydrogen in all interstitial positions than carbon vacancies indicating that they are stronger trap sites.",
+    "page": 7
+   },
+   {
+    "term": "carbon vacancy",
+    "type": "Component",
+    "quote": "Carbon vacancies are discussed to be possibly dominant trapping sites in high temperature neutron irradiated SiC, having a lower binding energy and thermal desorption temperature than pristine SiC.",
+    "page": 14
+   },
+   {
+    "term": "binding energy",
+    "type": "Quantity",
+    "quote": "The sequential binding energy of hydrogen atoms in a silicon vacancy remains strong for up to 4 atoms.",
+    "page": 7
+   },
+   {
+    "term": "effective diffusivity",
+    "type": "Quantity",
+    "quote": "Binding energies can be incorporated into an effective diffusivity of hydrogen in SiC (Deff) using the McNabb and Foster formula",
+    "page": 8
+   },
+   {
+    "term": "migration barrier",
+    "type": "Quantity",
+    "quote": "DFT calculations show that hydrogen isotopes in a perfect crystal have low interstitial migration barrier energies so can diffuse easily in undamaged SiC",
+    "page": 14
+   },
+   {
+    "term": "amorphisation",
+    "type": "Phenomenon",
+    "quote": "The threshold amorphization dose of SiC at room temperature is below 0.5 dpa using light ions",
+    "page": 13
+   },
+   {
+    "term": "displacement damage",
+    "type": "Phenomenon",
+    "quote": "Radiation-induced displacement damage in SiC influences the retention of hydrogen isotopes compared to pristine SiC.",
+    "page": 1
+   },
+   {
+    "term": "tritium",
+    "type": "Particle",
+    "quote": "Minimising tritium trapped in the reactor components is vital to ensure sufficient tritium is available in the fuel cycle",
+    "page": 1
+   },
+   {
+    "term": "SiCf/SiC composite",
+    "type": "Material",
+    "quote": "Composite specimens with open porosity have very large deuterium release rates with a broad peak potentially related to the larger effective surface area of the composite or free carbon in their microstructure.",
+    "page": 10
+   },
+   {
+    "term": "breeder blanket",
+    "type": "Component",
+    "quote": "a fusion reactor breeder blanket must create tritium from the interaction of fusion",
+    "page": 1
+   },
+   {
+    "term": "stacking faults",
+    "type": "Component",
+    "quote": "The high stacking fault density of the CT sample may also contribute to strong trapping and will need further investigation of the energetics of stacking faults.",
+    "page": 12
+   },
+   {
+    "term": "McNabb and Foster formula",
+    "type": "Model",
+    "quote": "Binding energies can be incorporated into an effective diffusivity of hydrogen in SiC (Deff) using the McNabb and Foster formula",
+    "page": 8
+   }
+  ],
+  "relations": [
+   {
+    "subject": "grain boundaries",
+    "predicate": "TRAPS",
+    "object": "deuterium retention",
+    "quote": "Experimental results indicate that grain boundaries are also strong traps for deuterium.",
+    "page": 14
+   },
+   {
+    "subject": "thermal desorption spectroscopy",
+    "predicate": "MEASURES",
+    "object": "deuterium retention",
+    "quote": "low energy implantation with deuterium ions followed by thermal desorption spectroscopy (TDS) to measure the deuterium release rate as a function of temperature.",
+    "page": 2
+   },
+   {
+    "subject": "low energy ion implantation",
+    "predicate": "CAUSES",
+    "object": "displacement damage",
+    "quote": "However, ion implantation also causes atomic displacements which will alter the microstructure of the target material.",
+    "page": 2
+   },
+   {
+    "subject": "raman spectroscopy",
+    "predicate": "MEASURES",
+    "object": "amorphisation",
+    "quote": "Raman spectroscopy shows signs of C-C bonding even after high temperature annealing during TDS which is evidence of partial amorphisation, and significant structural damage.",
+    "page": 13
+   },
+   {
+    "subject": "silicon vacancy",
+    "predicate": "HAS_HIGHER_BINDING_ENERGY_THAN",
+    "object": "carbon vacancy",
+    "quote": "The silicon vacancies have greater binding energies for hydrogen in all interstitial positions than carbon vacancies indicating that they are stronger trap sites.",
+    "page": 7
+   },
+   {
+    "subject": "silicon vacancy",
+    "predicate": "LIMITS",
+    "object": "binding energy",
+    "quote": "Silicon vacancies can only trap 4 hydrogen atoms before becoming saturated",
+    "page": 13
+   },
+   {
+    "subject": "density functional theory",
+    "predicate": "IMPLEMENTED_IN",
+    "object": "VASP",
+    "quote": "Interactions of hydrogen with vacancy defects in silicon carbide were investigated using Density Function Theory (DFT) calculations implemented with Vienna Ab-initio Simulation Package (VASP)",
+    "page": 5
+   },
+   {
+    "subject": "nudged elastic band",
+    "predicate": "CALCULATES",
+    "object": "migration barrier",
+    "quote": "Nudged elastic band calculations were performed to investigate migration barriers along different pathways for interstitial hydrogen in SiC.",
+    "page": 5
+   },
+   {
+    "subject": "McNabb and Foster formula",
+    "predicate": "CALCULATES",
+    "object": "effective diffusivity",
+    "quote": "Binding energies can be incorporated into an effective diffusivity of hydrogen in SiC (Deff) using the McNabb and Foster formula",
+    "page": 8
+   },
+   {
+    "subject": "binding energy",
+    "predicate": "REDUCES",
+    "object": "effective diffusivity",
+    "quote": "Calculated effective diffusivities for deuterium in 3C-SiC containing vacancies are significantly lower than both the perfect crystal and polycrystal due to the strong binding of hydrogen in vacancies.",
+    "page": 13
+   },
+   {
+    "subject": "displacement damage",
+    "predicate": "INFLUENCES",
+    "object": "deuterium retention",
+    "quote": "Radiation-induced displacement damage in SiC influences the retention of hydrogen isotopes compared to pristine SiC.",
+    "page": 1
+   },
+   {
+    "subject": "SRIM",
+    "predicate": "SIMULATES",
+    "object": "displacement damage",
+    "quote": "SRIM profiles for atomic concentration and displacements per atom are shown in Figure 2 with an implantation range of ~100 nm, 9.6 at% peak concentration, and 0.61 peak dpa",
+    "page": 4
+   },
+   {
+    "subject": "breeder blanket",
+    "predicate": "PRODUCES",
+    "object": "tritium",
+    "quote": "a fusion reactor breeder blanket must create tritium from the interaction of fusion",
+    "page": 1
+   },
+   {
+    "subject": "High Flux Isotope Reactor",
+    "predicate": "IRRADIATES",
+    "object": "silicon carbide",
+    "quote": "This specimen was irradiated in the High Flux Isotope Reactor at ORNL to a nominal fluence of 2.24 × 1025 n/m2 (E > 0.1 MeV) ~2.24 displacements per atom.",
+    "page": 4
+   }
+  ]
+ }
+}

@@ -4,65 +4,189 @@
   {
    "term": "edge localized mode",
    "type": "Phenomenon",
-   "quote": "the ELMs are intermittent instabilities causing periodic and transient loss of energy and particles across the edge region of the confined plasma",
+   "quote": "the ELMs are intermittent instabilities caus- ing periodic and transient loss of energy and particles across the edge region of the confined plasma",
    "page": 3
   },
   {
    "term": "ELM frequency",
    "type": "Quantity",
-   "quote": "The edge localized mode (ELM) frequency (f ELM) decreased by 63% when electron cyclotron heating (ECH) deposition location is shifted from \u03c1 = 0.4 to \u03c1 = 0.8 in DIII-D discharges",
-   "page": 2
+   "quote": "In a pure NBI discharge, f ELM is 50 Hz.",
+   "page": 5
   },
   {
    "term": "electron cyclotron heating",
    "type": "Heating",
-   "quote": "The edge localized mode (ELM) frequency (f ELM) decreased by 63% when electron cyclotron heating (ECH) deposition location is shifted from \u03c1 = 0.4 to \u03c1 = 0.8 in DIII-D discharges",
-   "page": 2
+   "quote": "The ECH power deposition profiles for the \u03c1 = 0.4 and 0.8 depositions are shown in figure 1.",
+   "page": 4
+  },
+  {
+   "term": "neutral beam injection",
+   "type": "Heating",
+   "quote": "Note that NBI is optimized for core deposition.",
+   "page": 4
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "It is worth mentioning here that DIII-D is an elaborate ECH system involving several gyrotrons.",
+   "page": 4
+  },
+  {
+   "term": "pedestal",
+   "type": "Region",
+   "quote": "The edge transport barrier in the outer few per cent of the confined plasma is the pedestal [2]",
+   "page": 3
+  },
+  {
+   "term": "peeling-ballooning decoupling",
+   "type": "Phenomenon",
+   "quote": "It is observed that the critical pressure gradi- ent for ballooning is increased resulting in the decoupling of the peeling and ballooning thresholds.",
+   "page": 9
   },
   {
    "term": "peeling-ballooning mode",
    "type": "Phenomenon",
-   "quote": "in the pure NBI discharge a strong decoupling of the peeling\u2013ballooning (PB) thresholds is observed",
-   "page": 2
+   "quote": "As per the PB model, an ELM is triggered as the destabiliz- ation of PB instabilities when the pedestal pressure gradi- ent or edge current density reach a critical threshold [33].",
+   "page": 8
   },
   {
-   "term": "pedestal turbulence",
+   "term": "kinetic ballooning mode",
    "type": "Phenomenon",
-   "quote": "Increased pedestal turbulence is observed in beam emission spectroscopy (BES), Doppler backscattering and magnetic diagnostics",
-   "page": 2
-  },
-  {
-   "term": "beam emission spectroscopy",
-   "type": "Diagnostic",
-   "quote": "Increased pedestal turbulence is observed in beam emission spectroscopy (BES), Doppler backscattering and magnetic diagnostics",
-   "page": 2
+   "quote": "(ii) the local kinetic ballooning modes (KBMs)",
+   "page": 3
   },
   {
    "term": "EPED model",
    "type": "Model",
-   "quote": "developed to predict the pedestal height and width in H-mode plasmas",
+   "quote": "The EPED model [4\u20136], developed to pre- dict the pedestal height and width in H-mode plasmas",
    "page": 3
   },
   {
-   "term": "D-alpha emission",
-   "type": "Signal",
-   "quote": "The ELM synchronization procedure involves the detection of ELMs in the D\u03b1 amplitude beyond a user-defined threshold.",
-   "page": 8
+   "term": "Super-H mode",
+   "type": "Regime",
+   "quote": "the high- pressure solution refers to the Super-H mode regime featuring higher pedestal height and width compared to the conventional H-mode [2]",
+   "page": 3
   },
   {
-   "term": "ELM energy loss",
+   "term": "ELITE",
+   "type": "Software",
+   "quote": "However, ELITE [7] analysis revealed that the peeling and ballooning thresholds are widely decoupled in this discharge.",
+   "page": 9
+  },
+  {
+   "term": "VARYPED",
+   "type": "Software",
+   "quote": "All the scans are done in the VARYPED module [40] starting with the kin- etic EFIT [41, 42] while keeping the total stored energy con- stant.",
+   "page": 10
+  },
+  {
+   "term": "TRANSP",
+   "type": "Software",
+   "quote": "TRANSP interpretative simulations show that the ECH at the \u03c1 = 0.8 case is more susceptible to ITG/TEM turbulence.",
+   "page": 3
+  },
+  {
+   "term": "TORAY",
+   "type": "Software",
+   "quote": "The power deposition profile (referred to in figure 1) for the ECH discharges is calculated with TORAY",
+   "page": 4
+  },
+  {
+   "term": "Doppler backscattering",
+   "type": "Diagnostic",
+   "quote": "The DBS diagnostics are used to measure density fluctuations ( \u0303n) in the pedestal",
+   "page": 14
+  },
+  {
+   "term": "Thomson scattering",
+   "type": "Diagnostic",
+   "quote": "A multi-chord, multi-pulse Thomson scattering (TS) sys- tem is used to measure the profiles of electron density ne and electron temperature Te along a vertical chord in the machine",
+   "page": 4
+  },
+  {
+   "term": "pedestal turbulence",
+   "type": "Phenomenon",
+   "quote": "Increased pedestal turbulence is observed in beam emission spectroscopy (BES), Doppler backscattering and magnetic diagnostics for the ECH at the \u03c1 = 0.8 case.",
+   "page": 2
+  },
+  {
+   "term": "TEM-like mode",
+   "type": "Phenomenon",
+   "quote": "Strong growth of a TEM-like mode is observed in BES and the mode growth is correlated with the decrease in f ELM.",
+   "page": 2
+  },
+  {
+   "term": "edge harmonic oscillation-like fluctuations",
+   "type": "Phenomenon",
+   "quote": "These harmonics resemble the edge harmonic oscillation (EHO)-like fluctuations observed earlier in DIII-D [51\u201354].",
+   "page": 16
+  },
+  {
+   "term": "micro tearing mode",
+   "type": "Phenomenon",
+   "quote": "Magnetic fluctuations in the range of 200\u2013400 kHz have been characterized as MTM-like in DIII-D [55, 56].",
+   "page": 16
+  },
+  {
+   "term": "inter-ELM pedestal recovery time",
+   "type": "Quantity",
+   "quote": "The inter-ELM pedestal recovery time is considerably larger for the ECH at \u03c1 = 0.8 case.",
+   "page": 2
+  },
+  {
+   "term": "energy loss per ELM",
    "type": "Quantity",
    "quote": "The energy loss per ELM (\u2206WMHD) is 0.012 MJ and 0.031 MJ for the core and edge ECH cases respectively.",
    "page": 8
   },
   {
-   "term": "DIII-D",
-   "type": "Device",
-   "quote": "a reduction in ELM frequency with an increase in density is observed in high-power DND discharges in DIII-D due to the decoupling of the peeling and ballooning branch limits",
-   "page": 3
+   "term": "E \u00d7 B shear",
+   "type": "Quantity",
+   "quote": "The absolute value of \u03c9E and hence E \u00d7 B rota- tion shear is the highest in the core ECH case.",
+   "page": 6
+  },
+  {
+   "term": "ITG/TEM turbulence",
+   "type": "Phenomenon",
+   "quote": "Finally, the ratio of transport coefficients in the TRANSP analysis shows that ITG/TEM-like fluctuations are the most likely candidates for the observed fluctuations.",
+   "page": 20
+  },
+  {
+   "term": "density pump-out",
+   "type": "Phenomenon",
+   "quote": "In the ECH case neave is at \u223c3.6 \u00d7 1019 m\u22123 during the ECH phase due to the density pump-out [10, 17, 18].",
+   "page": 4
   }
  ],
  "relations": [
+  {
+   "subject": "peeling-ballooning mode",
+   "predicate": "LIMITS",
+   "object": "pedestal",
+   "quote": "The two-fold con- straints in EPED prescribe that the pedestal growth is lim- ited by: (i) the non-local peeling\u2013ballooning (PB) modes",
+   "page": 3
+  },
+  {
+   "subject": "peeling-ballooning mode",
+   "predicate": "TRIGGERS",
+   "object": "edge localized mode",
+   "quote": "As per the PB model, an ELM is triggered as the destabiliz- ation of PB instabilities when the pedestal pressure gradi- ent or edge current density reach a critical threshold [33].",
+   "page": 8
+  },
+  {
+   "subject": "EPED model",
+   "predicate": "PREDICTS",
+   "object": "Super-H mode",
+   "quote": "The Super-H mode regime is predicted by EPED when multiple solutions are achieved",
+   "page": 3
+  },
+  {
+   "subject": "TEM-like mode",
+   "predicate": "CORRELATES_WITH",
+   "object": "ELM frequency",
+   "quote": "Strong growth of a TEM-like mode is observed in BES and the mode growth is correlated with the decrease in f ELM.",
+   "page": 2
+  },
   {
    "subject": "electron cyclotron heating",
    "predicate": "REDUCES",
@@ -71,39 +195,60 @@
    "page": 2
   },
   {
+   "subject": "beam emission spectroscopy",
+   "predicate": "MEASURES",
+   "object": "pedestal turbulence",
+   "quote": "Increased turbulence is observed in the density fluctuations measured by both BES (low wavenum- ber) and DBS (intermediate wavenumber) diagnostics for the edge ECH case.",
+   "page": 20
+  },
+  {
+   "subject": "ELITE",
+   "predicate": "SIMULATES",
+   "object": "peeling-ballooning decoupling",
+   "quote": "However, ELITE [7] analysis revealed that the peeling and ballooning thresholds are widely decoupled in this discharge.",
+   "page": 9
+  },
+  {
+   "subject": "TORAY",
+   "predicate": "SIMULATES",
+   "object": "electron cyclotron heating",
+   "quote": "The power deposition profile (referred to in figure 1) for the ECH discharges is calculated with TORAY",
+   "page": 4
+  },
+  {
+   "subject": "electron cyclotron heating",
+   "predicate": "CAUSES",
+   "object": "density pump-out",
+   "quote": "In the ECH case neave is at \u223c3.6 \u00d7 1019 m\u22123 during the ECH phase due to the density pump-out [10, 17, 18].",
+   "page": 4
+  },
+  {
    "subject": "pedestal turbulence",
-   "predicate": "DELAYS",
-   "object": "pedestal recovery",
-   "quote": "the increased pedestal turbulence seems to be the plausible reason behind the delayed pedestal recovery following an ELM event",
-   "page": 2
-  },
-  {
-   "subject": "peeling-ballooning mode",
-   "predicate": "TRIGGERS",
-   "object": "edge localized mode",
-   "quote": "Instabilities, manifested as ELMs, can be triggered by either increasing \u03b1 (i.e., the ballooning branch) or JPED (i.e. the kink-peeling branch).",
-   "page": 3
-  },
-  {
-   "subject": "density",
    "predicate": "INCREASES",
-   "object": "ELM frequency",
-   "quote": "Under the standard H-mode scenario, the ELM frequency increases with density",
-   "page": 3
+   "object": "inter-ELM pedestal recovery time",
+   "quote": "In this case, the recovery time is prolonged in the edge ECH case due to increased turbulence- driven transport.",
+   "page": 20
   },
   {
-   "subject": "triangularity",
+   "subject": "peeling-ballooning decoupling",
    "predicate": "REDUCES",
    "object": "ELM frequency",
-   "quote": "increased triangularity leads to lower f ELM and larger energy loss per ELM",
-   "page": 8
+   "quote": "As the PB thresholds tend to decouple with the edge ECH, the operating point is less sus- ceptible to hit either of these two thresholds, hence lowering the ELM frequency.",
+   "page": 20
   },
   {
-   "subject": "TEM-like mode",
-   "predicate": "CORRELATES_WITH",
-   "object": "ELM frequency",
-   "quote": "Strong growth of a TEM-like mode is observed in BES and the mode growth is correlated with the decrease in f ELM.",
-   "page": 2
+   "subject": "Doppler backscattering",
+   "predicate": "MEASURES",
+   "object": "pedestal turbulence",
+   "quote": "The DBS diagnostics are used to measure density fluctuations ( \u0303n) in the pedestal",
+   "page": 14
+  },
+  {
+   "subject": "TRANSP",
+   "predicate": "SIMULATES",
+   "object": "ITG/TEM turbulence",
+   "quote": "TRANSP interpretative simulations show that the ECH at the \u03c1 = 0.8 case is more susceptible to ITG/TEM turbulence.",
+   "page": 3
   }
  ]
 }

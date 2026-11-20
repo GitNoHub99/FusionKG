@@ -1,0 +1,259 @@
+{
+ "label": "extract_Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite",
+ "request_sha256": "419ad39cf836be64c68fe593aa5519978e8d239b5ac793af0f30ce2bf73919a7",
+ "response_id": "msg_011ChDZvaJ3MYaqDudVo5ugr",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 18916,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 18916,
+    "model": null,
+    "output_tokens": 2906,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 2906,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "plasma-driven permeation",
+    "type": "Method",
+    "quote": "In laboratory settings, HI permeation is typically invest-\nigated using ion-driven permeation, gas-driven permeation\n(GDP) and plasma-driven permeation (PDP).",
+    "page": 3
+   },
+   {
+    "term": "CVD-W/Cu composite",
+    "type": "Material",
+    "quote": "CVD-W/Cu\nwas produced using CVD, which has advantages of high pur-\nity, high density, excellent thermal conductivity, and pre-\nferred orientation along <001>.",
+    "page": 4
+   },
+   {
+    "term": "tungsten",
+    "type": "Material",
+    "quote": "Tungsten (W) is considered as\nthe most probable plasma-facing material [1–4] due to its high\nmelting point, high sputtering threshold and low fuel invent-\nory.",
+    "page": 3
+   },
+   {
+    "term": "CuCrZr",
+    "type": "Material",
+    "quote": "Copper–chromium–zirconium (CuCrZr) alloy is com-\nmonly selected as the heat-sink material due to its high ductil-\nity and favorable thermal conductivity [5, 6].",
+    "page": 3
+   },
+   {
+    "term": "copper interlayer",
+    "type": "Component",
+    "quote": "To mitigate the\nhigh mechanical stress between W and CuCrZr, a copper (Cu)\ninterlayer is employed [7].",
+    "page": 3
+   },
+   {
+    "term": "plasma-facing components",
+    "type": "Component",
+    "quote": "For future fusion devices, the design of robust plasma-facing\ncomponents (PFCs) is essential.",
+    "page": 3
+   },
+   {
+    "term": "PREFACE",
+    "type": "Device",
+    "quote": "PDP experiments were carried out in the PREFACE facility at\nthe Institute of Plasma Physics, Chinese Academy of Sciences\n[6].",
+    "page": 4
+   },
+   {
+    "term": "quadrupole mass-spectrometer",
+    "type": "Diagnostic",
+    "quote": "the downstream\nside was connected to a quadrupole mass-spectrometer (QMS)\nfor detecting the permeation flux.",
+    "page": 4
+   },
+   {
+    "term": "energy dispersive spectrometer",
+    "type": "Diagnostic",
+    "quote": "The distribution of W and Cu near the CVD-W/Cu interface\nwas assessed using EDS with 20 keV electrons at Beihang\nUniversity.",
+    "page": 4
+   },
+   {
+    "term": "TMAP",
+    "type": "Software",
+    "quote": "The rate equation code TMAP [18] was used to simulate\nD permeation in samples.",
+    "page": 4
+   },
+   {
+    "term": "VASP",
+    "type": "Software",
+    "quote": "a typical W(110)/Cu(111) interface structure\nis fabricated in DFT calculations, using the Vienna ab ini-\ntio Simulation Package (VASP)17.",
+    "page": 4
+   },
+   {
+    "term": "density functional theory",
+    "type": "Method",
+    "quote": "Density functional theory calculations confirmed that the presence of Cu in W could reduce the",
+    "page": 2
+   },
+   {
+    "term": "steady state permeation flux",
+    "type": "Quantity",
+    "quote": "The steady state permeation flux in the three materials\nincreases gradually with the increasing temperature.",
+    "page": 6
+   },
+   {
+    "term": "effective diffusion coefficient",
+    "type": "Quantity",
+    "quote": "The effective D diffusion coefficient of CVD-W was found to be higher than\nthat of rolled W, likely due to the grain boundaries serving as high-diffusivity pathways for D\ndiffusion.",
+    "page": 2
+   },
+   {
+    "term": "surface recombination coefficient",
+    "type": "Quantity",
+    "quote": "Kr1 is the front surface recombination coefficient,\nD is the diffusion coefficient and L is the sample thickness.",
+    "page": 7
+   },
+   {
+    "term": "hydrogen isotope solution energy",
+    "type": "Quantity",
+    "quote": "The solution energy\nof D in segment2 was determined to be 0.6 eV.",
+    "page": 7
+   },
+   {
+    "term": "cu-entry region",
+    "type": "Region",
+    "quote": "Energy dis-\npersive spectrometer (EDS) measurements showed a ∼65 μm\nentry length of Cu in the CVD-W layer at the interface in the\nCVD-W/Cu composite.",
+    "page": 3
+   },
+   {
+    "term": "grain boundaries",
+    "type": "Component",
+    "quote": "grain boundaries\nnormal to the exposure surface could serve as fast diffusion\npaths, facilitating higher D diffusion rates.",
+    "page": 6
+   },
+   {
+    "term": "rd-regime",
+    "type": "Regime",
+    "quote": "recombination-limited HI release from the upstream\nsurface and diffusion-limited release from the down-\nstream surface (RD-regime)",
+    "page": 6
+   },
+   {
+    "term": "deuterium accumulation",
+    "type": "Phenomenon",
+    "quote": "The substantial D accumu-\nlation in segment2 drives more D atoms diffusing into the Cu\nlayer, thereby enhancing the permeation flux in W/Cu com-\nposite compared to bare Cu.",
+    "page": 7
+   },
+   {
+    "term": "modified analytical solution",
+    "type": "Model",
+    "quote": "According to the modified analytical\nsolution, the steady state permeation flux in multi-layer mater-\nials can be rapidly evaluated",
+    "page": 10
+   },
+   {
+    "term": "rolled tungsten",
+    "type": "Material",
+    "quote": "Moreover, the effective D diffusion coefficient of CVD-W is\nhigher than that of rolled W.",
+    "page": 6
+   },
+   {
+    "term": "tritium release into coolant",
+    "type": "Phenomenon",
+    "quote": "But the enhanced permeation flux through Cu\nis not favorable considering tritium release into the coolant.",
+    "page": 10
+   }
+  ],
+  "relations": [
+   {
+    "subject": "grain boundaries",
+    "predicate": "INCREASES",
+    "object": "effective diffusion coefficient",
+    "quote": "This is likely due to the typical\ncolumnar grain structure of CVD-W, where grain boundaries\nnormal to the exposure surface could serve as fast diffusion\npaths, facilitating higher D diffusion rates.",
+    "page": 6
+   },
+   {
+    "subject": "cu-entry region",
+    "predicate": "REDUCES",
+    "object": "hydrogen isotope solution energy",
+    "quote": "DFT calculation confirms that the pres-\nence of Cu in W could reduce the HI solution energy in W.",
+    "page": 10
+   },
+   {
+    "subject": "deuterium accumulation",
+    "predicate": "ENHANCES",
+    "object": "steady state permeation flux",
+    "quote": "The substantial D accumu-\nlation in segment2 drives more D atoms diffusing into the Cu\nlayer, thereby enhancing the permeation flux in W/Cu com-\nposite compared to bare Cu.",
+    "page": 7
+   },
+   {
+    "subject": "deuterium accumulation",
+    "predicate": "EXTENDS",
+    "object": "time to steady state",
+    "quote": "Moreover, the accumulation of D\natoms in segment2 extends the time required for W/Cu com-\nposite to reach steady state.",
+    "page": 7
+   },
+   {
+    "subject": "TMAP",
+    "predicate": "SIMULATES",
+    "object": "plasma-driven permeation",
+    "quote": "PDP experiments\nat the temperature of 741 K were simulated using the rate\nequation modeling code TMAP.",
+    "page": 7
+   },
+   {
+    "subject": "quadrupole mass-spectrometer",
+    "predicate": "MEASURES",
+    "object": "steady state permeation flux",
+    "quote": "the downstream\nside was connected to a quadrupole mass-spectrometer (QMS)\nfor detecting the permeation flux.",
+    "page": 4
+   },
+   {
+    "subject": "density functional theory",
+    "predicate": "CALCULATES",
+    "object": "hydrogen isotope solution energy",
+    "quote": "H solution energies in\nthe W/Cu composite were calculated using DFT.",
+    "page": 9
+   },
+   {
+    "subject": "copper interlayer",
+    "predicate": "MITIGATES",
+    "object": "mechanical stress",
+    "quote": "To mitigate the\nhigh mechanical stress between W and CuCrZr, a copper (Cu)\ninterlayer is employed [7].",
+    "page": 3
+   },
+   {
+    "subject": "plasma-driven permeation",
+    "predicate": "EVALUATED_ON",
+    "object": "PREFACE",
+    "quote": "PDP experiments were carried out in the PREFACE facility at\nthe Institute of Plasma Physics, Chinese Academy of Sciences\n[6].",
+    "page": 4
+   },
+   {
+    "subject": "modified analytical solution",
+    "predicate": "PREDICTS",
+    "object": "steady state permeation flux",
+    "quote": "According to the modified analytical\nsolution, the steady state permeation flux in multi-layer mater-\nials can be rapidly evaluated",
+    "page": 10
+   },
+   {
+    "subject": "energy dispersive spectrometer",
+    "predicate": "MEASURES",
+    "object": "cu-entry region",
+    "quote": "Energy dis-\npersive spectrometer (EDS) measurements showed a ∼65 μm\nentry length of Cu in the CVD-W layer at the interface in the\nCVD-W/Cu composite.",
+    "page": 3
+   }
+  ]
+ }
+}

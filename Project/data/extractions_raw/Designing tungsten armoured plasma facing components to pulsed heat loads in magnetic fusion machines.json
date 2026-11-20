@@ -1,0 +1,254 @@
+{
+ "paper": "Designing tungsten armoured plasma facing components to pulsed heat loads in magnetic fusion machines.pdf",
+ "entities": [
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "Tungsten is widely regarded as the best solid armour material for plasma facing components (PFCs) in future magnetic fusion machines",
+   "page": 1
+  },
+  {
+   "term": "plasma facing component",
+   "type": "Component",
+   "quote": "Cooled PFCs are usually designed primarily for steady-state thermal loads, as this is their dominant operation mode.",
+   "page": 2
+  },
+  {
+   "term": "heat flux factor",
+   "type": "Quantity",
+   "quote": "The key controlling parameter to damage magnitude is the heat flux factor FHF.",
+   "page": 3
+  },
+  {
+   "term": "fatigue usage factor",
+   "type": "Quantity",
+   "quote": "The usage factor is dimensionless and additive, allowing loads of various magnitudes to be summed.",
+   "page": 4
+  },
+  {
+   "term": "design curve",
+   "type": "Model",
+   "quote": "The most constraining curve is the /2 load curve in Fig. 2, leading to the proposed design curve, defined by:",
+   "page": 4
+  },
+  {
+   "term": "ultimate damage curve",
+   "type": "Model",
+   "quote": "This curve expresses the ultimate damage load (FHF) as a function of the number of load cycles (Ncyc).",
+   "page": 4
+  },
+  {
+   "term": "SDC-IC",
+   "type": "Method",
+   "quote": "The most advanced design code for PFCs is the standard design code for internal components (SDC-IC, [8]).",
+   "page": 2
+  },
+  {
+   "term": "transient heat load",
+   "type": "Phenomenon",
+   "quote": "Transient heat loads are unavoidable in magnetic fusion machines.",
+   "page": 2
+  },
+  {
+   "term": "conducto-convective heat load",
+   "type": "Phenomenon",
+   "quote": "The conducto- convective heat flux is strongly oriented, following the magnetic field lines with a small incidence angle (<5◦, sometimes as small as 1◦).",
+   "page": 2
+  },
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "The vessel ceiling also faces ELMs, with a transient thermal load of e// = 1.3 MJ/m2 over 0.375 ms, using the same sources.",
+   "page": 4
+  },
+  {
+   "term": "disruption",
+   "type": "Event",
+   "quote": "As of 2024, many power discharges still end in disruptions due to various events",
+   "page": 3
+  },
+  {
+   "term": "runaway electrons",
+   "type": "Particle",
+   "quote": "REs are cat-4 events. They produce volumetric damage are not considered for this paper proposed design rule.",
+   "page": 2
+  },
+  {
+   "term": "vertical displacement event",
+   "type": "Event",
+   "quote": "although larger disruptions and VDEs are classified as cat-2 and 3.",
+   "page": 2
+  },
+  {
+   "term": "thermal quench",
+   "type": "Phase",
+   "quote": "The thermal quench of mitigated disruptions at the vessel ceiling is modelled with e// = 5.2 MJ/m2 over 2 ms",
+   "page": 4
+  },
+  {
+   "term": "WEST",
+   "type": "Device",
+   "quote": "The WEST data point reflects the divertor leading edge exposed to all plasma discharges since the WEST’s start in 2018.",
+   "page": 3
+  },
+  {
+   "term": "JET",
+   "type": "Device",
+   "quote": "The JET 2013 melt layer experiment [23] is also shown in Fig. 2.",
+   "page": 3
+  },
+  {
+   "term": "infrared viewing system",
+   "type": "Diagnostic",
+   "quote": "corroborated by the surface temperature increase measured by the infrared viewing system (IRVS) during thermal quenches.",
+   "page": 3
+  },
+  {
+   "term": "divertor",
+   "type": "Component",
+   "quote": "Publications [20,21] cite a FHF of 30 MJm-2s-1⁄2 for the WEST divertor leading edge",
+   "page": 3
+  },
+  {
+   "term": "surface temperature increase",
+   "type": "Quantity",
+   "quote": "the surface temperature increase scales proportionally to FHF in the semi-infinite wall approximation",
+   "page": 3
+  },
+  {
+   "term": "semi-infinite wall approximation",
+   "type": "Model",
+   "quote": "any finite solid homogenous armour behaves as a semi-infinite wall for short pulses",
+   "page": 3
+  },
+  {
+   "term": "thermal cycling",
+   "type": "Phenomenon",
+   "quote": "Thermal cycling induces wear through alternating thermal expansion and contraction (Fig. 1).",
+   "page": 1
+  },
+  {
+   "term": "recrystallization temperature",
+   "type": "Quantity",
+   "quote": "from the ductile-to-brittle temperature transition of about 400 ◦C to the recrystallization temperature of about 1200 ◦C",
+   "page": 1
+  },
+  {
+   "term": "low cycle fatigue",
+   "type": "Phenomenon",
+   "quote": "Fatigue damage leading to loss of functionality in fewer than 104 load cycles (low cycle fatigue) remains an active research domain",
+   "page": 4
+  },
+  {
+   "term": "roof-shaped first wall component",
+   "type": "Component",
+   "quote": "Typically, the vessel ceiling is covered with a system of roof shaped components able to handle bidirectional plasma loading (Fig. 4)",
+   "page": 4
+  },
+  {
+   "term": "ufo",
+   "type": "Event",
+   "quote": "so called UFOs, which are eroded material chips from the wall",
+   "page": 3
+  },
+  {
+   "term": "edge setback",
+   "type": "Quantity",
+   "quote": "For the present example, ΔSet-back is assumed to 50 mm, with shadowing effects tripling the effective recess, to 150 mm.",
+   "page": 4
+  }
+ ],
+ "relations": [
+  {
+   "subject": "thermal cycling",
+   "predicate": "CAUSES",
+   "object": "tungsten",
+   "quote": "Thermal cycling induces wear through alternating thermal expansion and contraction (Fig. 1).",
+   "page": 1
+  },
+  {
+   "subject": "surface temperature increase",
+   "predicate": "SCALES_WITH",
+   "object": "heat flux factor",
+   "quote": "the surface temperature increase scales proportionally to FHF in the semi-infinite wall approximation",
+   "page": 3
+  },
+  {
+   "subject": "infrared viewing system",
+   "predicate": "MEASURES",
+   "object": "surface temperature increase",
+   "quote": "corroborated by the surface temperature increase measured by the infrared viewing system (IRVS) during thermal quenches.",
+   "page": 3
+  },
+  {
+   "subject": "ufo",
+   "predicate": "CAUSES",
+   "object": "disruption",
+   "quote": "As of 2024, many power discharges still end in disruptions due to various events (so called UFOs, which are eroded material chips from the wall, MHD, medium-Z impurity ingress into the plasma [24]).",
+   "page": 3
+  },
+  {
+   "subject": "design curve",
+   "predicate": "DERIVED_FROM",
+   "object": "ultimate damage curve",
+   "quote": "The design curve is then obtained from the ultimate damage curve by taking the smaller of two following curves",
+   "page": 4
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "CAUSES",
+   "object": "transient heat load",
+   "quote": "Edge Localized Modes (ELMs), plasma disruptions and Runaway Electron events (REs) among others bring transient heat loads to the PFCs.",
+   "page": 2
+  },
+  {
+   "subject": "disruption",
+   "predicate": "CAUSES",
+   "object": "transient heat load",
+   "quote": "Edge Localized Modes (ELMs), plasma disruptions and Runaway Electron events (REs) among others bring transient heat loads to the PFCs.",
+   "page": 2
+  },
+  {
+   "subject": "disruption",
+   "predicate": "HAS_PHASE",
+   "object": "thermal quench",
+   "quote": "The thermal quench of mitigated disruptions at the vessel ceiling is modelled with e// = 5.2 MJ/m2 over 2 ms",
+   "page": 4
+  },
+  {
+   "subject": "disruption",
+   "predicate": "LIMITS",
+   "object": "roof-shaped first wall component",
+   "quote": "For the edge, the lifetime is already exhausted by 47 disruptions, leaving no allowance for ELMs.",
+   "page": 5
+  },
+  {
+   "subject": "runaway electrons",
+   "predicate": "CAUSES",
+   "object": "tungsten",
+   "quote": "REs dump energy into the tile volume, making the damage-energy relation different from surface heat load, rendering the proposed design rule inapplicable.",
+   "page": 5
+  },
+  {
+   "subject": "conducto-convective heat load",
+   "predicate": "DOMINATES",
+   "object": "plasma facing component",
+   "quote": "The plasma heat load on the PFCs is often the dominant contributor to the thermal load.",
+   "page": 1
+  },
+  {
+   "subject": "SDC-IC",
+   "predicate": "LACKS",
+   "object": "heat flux factor",
+   "quote": "The lack of surface damage criteria makes the SDC-IC incomplete as regards design prescriptions.",
+   "page": 2
+  },
+  {
+   "subject": "edge setback",
+   "predicate": "INCREASES",
+   "object": "conducto-convective heat load",
+   "quote": "This could necessitate revising the component shape to increase ΔSet-back, though this would increase front heat loads due to a steeper roof slope",
+   "page": 5
+  }
+ ]
+}

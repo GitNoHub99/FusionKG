@@ -1,0 +1,286 @@
+{
+ "label": "extract_Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript",
+ "request_sha256": "642164638e85dd566f809d58091fa38f6a8606a643458ef4801e95cdf7e2e21f",
+ "response_id": "msg_011ChDZwzGDv3dM2JQyjzTrN",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 20121,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 20121,
+    "model": null,
+    "output_tokens": 3093,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3093,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "M3D-C1",
+    "type": "Software",
+    "quote": "We also describe the implementation of these models in M3D-C1 [18, 19], a three-dimensional finite element code.",
+    "page": 3
+   },
+   {
+    "term": "KPRAD",
+    "type": "Model",
+    "quote": "This implementation makes use of the KPRAD model, which calculates bremsstrahlung radiation and impurity ionization, recombination, and radiation rates using a model in which the density of each charge state is advanced separately.",
+    "page": 1
+   },
+   {
+    "term": "NIMROD",
+    "type": "Software",
+    "quote": "The implementation of the single-temperature model is verified through a benchmark with the NIMROD code in section 4, in which a core-localized source of impurities is simulated.",
+    "page": 3
+   },
+   {
+    "term": "NSTX",
+    "type": "Device",
+    "quote": "This model is used to simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities, using physically realistic resistivity.",
+    "page": 1
+   },
+   {
+    "term": "DIII-D",
+    "type": "Device",
+    "quote": "The simulation was initialized using an equilibrium reconstruction of DIII-D discharge 137611 at t = 1950 ms.",
+    "page": 6
+   },
+   {
+    "term": "disruption mitigation",
+    "type": "Method",
+    "quote": "Disruption mitigation, the intentional cooling of the plasma to dissipate plasma current and thermal energy during a disruption, is critical for ensuring the lifespan of plasma facing components on large fusion experiments such as ITER [1].",
+    "page": 2
+   },
+   {
+    "term": "thermal quench",
+    "type": "Phenomenon",
+    "quote": "In 3D, the global stochastization of the magnetic field due to the instability of the skin current leads to a rapid thermal quench, starting at about t = 100 μs.",
+    "page": 11
+   },
+   {
+    "term": "current quench",
+    "type": "Phenomenon",
+    "quote": "The rapid thermal quench after the field stochasticizes leads to a rapid increase in the rate of the current quench, as can be seen in figure 6.",
+    "page": 11
+   },
+   {
+    "term": "two-temperature model",
+    "type": "Model",
+    "quote": "a two-temperature model in which the electron temperature Te and ion temperature Ti are evolved independently using equations (8) and (9).",
+    "page": 5
+   },
+   {
+    "term": "argon",
+    "type": "Material",
+    "quote": "Neutral argon gas is introduced uniformly throughout the simulation domain as an initial condition, with density 1019 m−3 neutral atoms.",
+    "page": 8
+   },
+   {
+    "term": "skin current",
+    "type": "Phenomenon",
+    "quote": "In the 3D simulation, these skin currents become unstable to non-axisymmetric modes.",
+    "page": 10
+   },
+   {
+    "term": "current channel contraction",
+    "type": "Phenomenon",
+    "quote": "This causes the current channel to contract, which in turn causes the formation of skin currents, as can be seen in figure 3.",
+    "page": 10
+   },
+   {
+    "term": "magnetic field stochastization",
+    "type": "Phenomenon",
+    "quote": "As these modes grow, the magnetic fields outside of the current channel become stochastic, starting around t ≈60 μs in this simulation.",
+    "page": 10
+   },
+   {
+    "term": "resistivity",
+    "type": "Quantity",
+    "quote": "Even though the temperature drops most rapidly in the core, the resistivity rises most rapidly in the edge due to the T −3/2 e dependence of the resistivity.",
+    "page": 10
+   },
+   {
+    "term": "parallel electric field",
+    "type": "Quantity",
+    "quote": "Large, spatially localized spikes in the maximum value of the parallel electric field ⃗E∥are observed during the stochastic phase of the 3D simulation.",
+    "page": 11
+   },
+   {
+    "term": "runaway electrons",
+    "type": "Particle",
+    "quote": "Even in the axisymmetric phase, the value of ⃗E∥significantly exceeds the critical electric field for the formation of runaway electrons [25], which is roughly 0.1 V/m here.",
+    "page": 13
+   },
+   {
+    "term": "current spike",
+    "type": "Phenomenon",
+    "quote": "However, no current spike is observed during the thermal quench caused by the stochastization of the magnetic field in the 3D simulation.",
+    "page": 13
+   },
+   {
+    "term": "line radiation",
+    "type": "Phenomenon",
+    "quote": "The rapid initial drop in thermal energy is primarily due to line radiation from the impurities.",
+    "page": 10
+   },
+   {
+    "term": "parallel thermal transport",
+    "type": "Phenomenon",
+    "quote": "This thermal quench is primarily due to parallel thermal transport along stochastic field lines, although a burst of radiation is also seen at this time due to line radiation from the cooling impurities.",
+    "page": 11
+   },
+   {
+    "term": "dilution",
+    "type": "Phenomenon",
+    "quote": "The electron temperature drops rapidly, primarily because of the rise in electron density.",
+    "page": 9
+   },
+   {
+    "term": "electron-ion equilibration time",
+    "type": "Quantity",
+    "quote": "equilibration time, which can vary from ∼10 ms for in the pre-TQ phase to ∼10 μs in the post-TQ phase.",
+    "page": 3
+   },
+   {
+    "term": "single temperature model",
+    "type": "Model",
+    "quote": "For this benchmark, we use a model in which a single temperature equation is advanced and Te/Ti = const is assumed (model #2 in Appendix A), since this is the model implemented in NIMROD.",
+    "page": 7
+   },
+   {
+    "term": "internal inductance",
+    "type": "Quantity",
+    "quote": "This current spike is clearly associated with a brief drop in the internal inductance of the plasma, suggesting that the spike is a result of redistribution of plasma current together with conservation of flux at the simulation boundary.",
+    "page": 13
+   },
+   {
+    "term": "shell pellets",
+    "type": "Method",
+    "quote": "Methods such as shell pellets [3] and shattered pellets [4, 5] are presently favored for their ability to deliver gas relatively deep into the core of large devices such as ITER.",
+    "page": 2
+   }
+  ],
+  "relations": [
+   {
+    "subject": "M3D-C1",
+    "predicate": "USES",
+    "object": "KPRAD",
+    "quote": "This implementation makes use of the KPRAD model, which calculates bremsstrahlung radiation and impurity ionization, recombination, and radiation rates",
+    "page": 1
+   },
+   {
+    "subject": "M3D-C1",
+    "predicate": "BENCHMARKED_AGAINST",
+    "object": "NIMROD",
+    "quote": "To verify the accuracy of the implementation of the impurity model described here, a benchmark simulation was conducted using both M3D-C1 and NIMROD.",
+    "page": 6
+   },
+   {
+    "subject": "M3D-C1",
+    "predicate": "SIMULATES",
+    "object": "NSTX",
+    "quote": "We then present results of three-dimensional M3D-C1 simulations of the disruption of an NSTX plasma, caused by the introduction of neutral argon, in section 4.2.",
+    "page": 3
+   },
+   {
+    "subject": "resistivity",
+    "predicate": "CAUSES",
+    "object": "current channel contraction",
+    "quote": "This causes the current channel to contract, which in turn causes the formation of skin currents, as can be seen in figure 3.",
+    "page": 10
+   },
+   {
+    "subject": "current channel contraction",
+    "predicate": "CAUSES",
+    "object": "skin current",
+    "quote": "The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field",
+    "page": 15
+   },
+   {
+    "subject": "skin current",
+    "predicate": "CAUSES",
+    "object": "magnetic field stochastization",
+    "quote": "The contraction of the current channel results in strong skin currents which become unstable and stochasticize the field",
+    "page": 15
+   },
+   {
+    "subject": "magnetic field stochastization",
+    "predicate": "CAUSES",
+    "object": "thermal quench",
+    "quote": "In 3D, the global stochastization of the magnetic field due to the instability of the skin current leads to a rapid thermal quench, starting at about t = 100 μs.",
+    "page": 11
+   },
+   {
+    "subject": "parallel thermal transport",
+    "predicate": "CAUSES",
+    "object": "thermal quench",
+    "quote": "This thermal quench is primarily due to parallel thermal transport along stochastic field lines",
+    "page": 11
+   },
+   {
+    "subject": "thermal quench",
+    "predicate": "ACCELERATES",
+    "object": "current quench",
+    "quote": "The rapid thermal quench after the field stochasticizes leads to a rapid increase in the rate of the current quench, as can be seen in figure 6.",
+    "page": 11
+   },
+   {
+    "subject": "line radiation",
+    "predicate": "REDUCES",
+    "object": "thermal energy",
+    "quote": "The rapid initial drop in thermal energy is primarily due to line radiation from the impurities.",
+    "page": 10
+   },
+   {
+    "subject": "current channel contraction",
+    "predicate": "CAUSES",
+    "object": "parallel electric field",
+    "quote": "We find that ⃗E∥can exhibit large, spatially localized spikes due to the MHD instabilities caused by the contraction of the current channel.",
+    "page": 15
+   },
+   {
+    "subject": "current spike",
+    "predicate": "CORRELATES_WITH",
+    "object": "internal inductance",
+    "quote": "This current spike is clearly associated with a brief drop in the internal inductance of the plasma",
+    "page": 13
+   },
+   {
+    "subject": "parallel electric field",
+    "predicate": "EXCEEDS",
+    "object": "runaway electrons",
+    "quote": "Even in the axisymmetric phase, the value of ⃗E∥significantly exceeds the critical electric field for the formation of runaway electrons [25], which is roughly 0.1 V/m here.",
+    "page": 13
+   },
+   {
+    "subject": "NIMROD",
+    "predicate": "USES",
+    "object": "single temperature model",
+    "quote": "For this benchmark, we use a model in which a single temperature equation is advanced and Te/Ti = const is assumed (model #2 in Appendix A), since this is the model implemented in NIMROD.",
+    "page": 7
+   }
+  ]
+ }
+}

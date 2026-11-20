@@ -1,0 +1,250 @@
+{
+ "paper": "Irradiation hardening and mechanical behavior of K-RAFM steels subjected to Fe ion irradiation at doses up to 20 dpa.pdf",
+ "entities": [
+  {
+   "term": "K-RAFM steel",
+   "type": "Material",
+   "quote": "K-RAFM steel exhibited superior resistance to irradiation hardening compared to Reference steel across all irradiation conditions.",
+   "page": 1
+  },
+  {
+   "term": "reference steel",
+   "type": "Material",
+   "quote": "The Reference steel shares a composition similar to Eurofer97.",
+   "page": 2
+  },
+  {
+   "term": "irradiation hardening",
+   "type": "Phenomenon",
+   "quote": "These phenomena induce irradiation hardening, an increase in the ductile-to-brittle transition temperature (DBTT), helium bubble swelling, and embrittlement",
+   "page": 1
+  },
+  {
+   "term": "micropillar compression test",
+   "type": "Method",
+   "quote": "This study explores the irradiation hardening behavior of K-RAFM steel and Reference steel through micropillar compression tests.",
+   "page": 1
+  },
+  {
+   "term": "fe ion irradiation",
+   "type": "Method",
+   "quote": "Fe ion irradiation at 300 \u25e6C was conducted to achieve a dose of 20 dpa.",
+   "page": 1
+  },
+  {
+   "term": "yield strength",
+   "type": "Quantity",
+   "quote": "Fig. 5(a) shows the 0.2 % offset yield strength of unirradiated and irradiated micropillars under various irradiation conditions.",
+   "page": 2
+  },
+  {
+   "term": "strain burst",
+   "type": "Phenomenon",
+   "quote": "The unirradiated micropillars exhibit lower strength and pronounced strain bursts, sharp stress drop followed by rapid recoveries, commonly attributed to dislocations escaping to free surfaces.",
+   "page": 2
+  },
+  {
+   "term": "radiation-induced defects",
+   "type": "Phenomenon",
+   "quote": "The irradiated specimens exhibited increased yield strength and reduced strain bursts, which are attributed to the formation of radiation-induced defects.",
+   "page": 1
+  },
+  {
+   "term": "mx precipitates",
+   "type": "Material",
+   "quote": "In K-RAFM steels, (Ta/Ti)-rich MX precipitates dominate, whereas Ta-rich MX precipitates prevail in the Reference steel [11].",
+   "page": 4
+  },
+  {
+   "term": "m23c6 precipitates",
+   "type": "Material",
+   "quote": "M23C6, rich in Cr, primarily decorates prior austenite grain (PAG), block, and lath boundaries, while MX carbides are uniformly distributed within the grains (Fig. 6).",
+   "page": 4
+  },
+  {
+   "term": "titanium",
+   "type": "Material",
+   "quote": "The addition of Ti promotes MX precipitation, consuming more carbon from the matrix and thereby suppressing the coarsening of M23C6 [25].",
+   "page": 4
+  },
+  {
+   "term": "tantalum",
+   "type": "Material",
+   "quote": "Ta, with its slower diffusion rate compared to Ti, enhances thermal stability, mitigating the degradation observed in the earlier Ti-only variant.",
+   "page": 2
+  },
+  {
+   "term": "dislocation loops",
+   "type": "Phenomenon",
+   "quote": "At 325 \u25e6C, dislocation loops, often referred to as \u201ccoffee bean\u201d defects, were observed [12], which are known to significantly contribute to irradiation hardening and embrittlement around this temperature range [22].",
+   "page": 4
+  },
+  {
+   "term": "size effect",
+   "type": "Phenomenon",
+   "quote": "The yield strength of unirradiated micropillars is significantly higher than that of bulk specimens due to the well-known \"smaller is stronger\" size effect.",
+   "page": 3
+  },
+  {
+   "term": "SRIM",
+   "type": "Software",
+   "quote": "Fig. 1. Profiles of Depth-dependent dose and implanted ion concentration for Fe-ion irradiation calculated with the SRIM code.",
+   "page": 3
+  },
+  {
+   "term": "focused ion beam",
+   "type": "Device",
+   "quote": "Micropillars, aligned along the (101) planes, were fabricated using a Focused Ion Beam (FIB).",
+   "page": 2
+  },
+  {
+   "term": "electron backscatter diffraction",
+   "type": "Diagnostic",
+   "quote": "Prior to micropillar fabrication, Electron Backscatter Diffraction (EBSD) analysis was conducted on the plane perpendicular to the irradiation surface.",
+   "page": 2
+  },
+  {
+   "term": "scanning electron microscopy",
+   "type": "Diagnostic",
+   "quote": "Pre-deformed and post- compression morphologies of the micropillars were analyzed using Scanning Electron Microscopy (SEM).",
+   "page": 2
+  },
+  {
+   "term": "displacement per atom",
+   "type": "Quantity",
+   "quote": "Peak damage was determined to be 20 dpa at a depth of 1.5 \u03bcm, with a corresponding Fe ion concentration of 5000 appm at 1.7 \u03bcm.",
+   "page": 2
+  },
+  {
+   "term": "irradiation temperature",
+   "type": "Quantity",
+   "quote": "demonstrated that irradiation temperature and dose influenced defect growth, with temperature having a more significant effect.",
+   "page": 7
+  },
+  {
+   "term": "RAFM steels",
+   "type": "Material",
+   "quote": "RAFM steels have been developed as leading candidate materials for fusion reactor applications",
+   "page": 1
+  },
+  {
+   "term": "ImageJ",
+   "type": "Software",
+   "quote": "The analysis was performed on etched micrographs using ImageJ software.",
+   "page": 6
+  },
+  {
+   "term": "irradiation-induced amorphization",
+   "type": "Phenomenon",
+   "quote": "M23C6 precipitates can undergo irradiation-induced amorphization, as previously reported [26\u201328], which further reduces their efficiency as dislocation barriers.",
+   "page": 6
+  }
+ ],
+ "relations": [
+  {
+   "subject": "radiation-induced defects",
+   "predicate": "INCREASES",
+   "object": "yield strength",
+   "quote": "The irradiated specimens exhibited increased yield strength and reduced strain bursts, which are attributed to the formation of radiation-induced defects.",
+   "page": 1
+  },
+  {
+   "subject": "radiation-induced defects",
+   "predicate": "SUPPRESSES",
+   "object": "strain burst",
+   "quote": "These defects act as barriers to dislocation motion, resulting in smoother stress-strain curves and suppression of strain bursts.",
+   "page": 2
+  },
+  {
+   "subject": "titanium",
+   "predicate": "PROMOTES",
+   "object": "mx precipitates",
+   "quote": "The addition of Ti promotes MX precipitation, consuming more carbon from the matrix and thereby suppressing the coarsening of M23C6 [25].",
+   "page": 4
+  },
+  {
+   "subject": "titanium",
+   "predicate": "SUPPRESSES",
+   "object": "m23c6 precipitates",
+   "quote": "The addition of Ti promotes MX precipitation, consuming more carbon from the matrix and thereby suppressing the coarsening of M23C6 [25].",
+   "page": 4
+  },
+  {
+   "subject": "mx precipitates",
+   "predicate": "REDUCES",
+   "object": "irradiation hardening",
+   "quote": "K-RAFM steel exhibited superior resistance to irradiation hardening compared to Reference steel, attributed to a higher fraction of MX precipitates acting as efficient defect traps.",
+   "page": 7
+  },
+  {
+   "subject": "dislocation loops",
+   "predicate": "CONTRIBUTES_TO",
+   "object": "irradiation hardening",
+   "quote": "At 325 \u25e6C, dislocation loops, often referred to as \u201ccoffee bean\u201d defects, were observed [12], which are known to significantly contribute to irradiation hardening and embrittlement around this temperature range [22].",
+   "page": 4
+  },
+  {
+   "subject": "tantalum",
+   "predicate": "ENHANCES",
+   "object": "thermal stability",
+   "quote": "Ta, with its slower diffusion rate compared to Ti, enhances thermal stability, mitigating the degradation observed in the earlier Ti-only variant.",
+   "page": 2
+  },
+  {
+   "subject": "irradiation-induced amorphization",
+   "predicate": "REDUCES",
+   "object": "m23c6 precipitates",
+   "quote": "M23C6 precipitates can undergo irradiation-induced amorphization, as previously reported [26\u201328], which further reduces their efficiency as dislocation barriers.",
+   "page": 6
+  },
+  {
+   "subject": "radiation-induced defects",
+   "predicate": "REDUCES",
+   "object": "size effect",
+   "quote": "In contrast, irradiated micropillars exhibit reduced size dependence due to the presence of irradiation-induced defects, which act as internal barriers to dislocation motion.",
+   "page": 3
+  },
+  {
+   "subject": "SRIM",
+   "predicate": "CALCULATES",
+   "object": "displacement per atom",
+   "quote": "Fig. 1. Profiles of Depth-dependent dose and implanted ion concentration for Fe-ion irradiation calculated with the SRIM code.",
+   "page": 3
+  },
+  {
+   "subject": "focused ion beam",
+   "predicate": "FABRICATES",
+   "object": "micropillar compression test",
+   "quote": "Micropillars, aligned along the (101) planes, were fabricated using a Focused Ion Beam (FIB).",
+   "page": 2
+  },
+  {
+   "subject": "micropillar compression test",
+   "predicate": "EVALUATED_ON",
+   "object": "K-RAFM steel",
+   "quote": "This study evaluated the irradiation hardening behavior of K-RAFM steel and Reference steel using micropillar compression tests.",
+   "page": 6
+  },
+  {
+   "subject": "displacement per atom",
+   "predicate": "INCREASES",
+   "object": "irradiation hardening",
+   "quote": "As expected, the higher dose of 20 dpa led to more significant hardening.",
+   "page": 4
+  },
+  {
+   "subject": "irradiation temperature",
+   "predicate": "INFLUENCES",
+   "object": "radiation-induced defects",
+   "quote": "demonstrated that irradiation temperature and dose influenced defect growth, with temperature having a more significant effect.",
+   "page": 7
+  },
+  {
+   "subject": "mx precipitates",
+   "predicate": "GOVERNS",
+   "object": "yield strength",
+   "quote": "Consequently, MX precipitates play the dominant role in governing the mechanical behavior observed under irradiation.",
+   "page": 6
+  }
+ ]
+}

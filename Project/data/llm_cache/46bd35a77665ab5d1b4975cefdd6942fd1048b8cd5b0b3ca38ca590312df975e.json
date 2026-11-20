@@ -1,0 +1,261 @@
+{
+ "label": "extract_Paidpilli_Selvamanickam_2024_REBCO_tapes",
+ "request_sha256": "46bd35a77665ab5d1b4975cefdd6942fd1048b8cd5b0b3ca38ca590312df975e",
+ "response_id": "msg_011ChDa3RQhE1jE4qbDUAybf",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 13391,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 13391,
+    "model": null,
+    "output_tokens": 3056,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3056,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "REBCO",
+    "type": "Material",
+    "quote": "REBa2Cu3O7−δ (REBCO, RE = rare earth) tapes doped with 5% and 15% Zr have been scaled up to lengths\nmore than 40 m",
+    "page": 1
+   },
+   {
+    "term": "A-MOCVD",
+    "type": "Method",
+    "quote": "Our work is built on the A‐MOCVD technique that was developed\nto grow >4‐μm‐thick REBCO films without any Jc degradation with\nfilm thickness, in short samples [15].",
+    "page": 2
+   },
+   {
+    "term": "critical current",
+    "type": "Quantity",
+    "quote": "The 40‐m‐\nlong tapes exhibited a critical current (Ic) over 4,000 A/12 mm at 4.2 K and 13 T",
+    "page": 1
+   },
+   {
+    "term": "critical current density",
+    "type": "Quantity",
+    "quote": "The critical current densities of a 40‐m‐long tape doped with 5% Zr at 4.2 K mea-\nsured at the National High Magnetic Field Laboratory (NHMFL) were > 10 MAcm−2",
+    "page": 1
+   },
+   {
+    "term": "Nb3Sn",
+    "type": "Material",
+    "quote": "The only viable option during the design of\nITER for constraining burning plasmas at the center of the reactor was\nNb3Sn.",
+    "page": 1
+   },
+   {
+    "term": "ITER",
+    "type": "Device",
+    "quote": "ITER, the most ambitious international scientific fusion project,\nuses superconducting magnets to confine the plasma designed to gen-\nerate 500 MW power [7].",
+    "page": 1
+   },
+   {
+    "term": "toroidal field coil",
+    "type": "Component",
+    "quote": "In\n2001, MIT planned to construct a REBCO‐based toroidal field (TF) coil\nby stacking demountable REBCO‐coated structural plates",
+    "page": 1
+   },
+   {
+    "term": "BMO nanocolumns",
+    "type": "Component",
+    "quote": "When an applied magnetic field is oriented along the c‐axis\nof the film, the BMO nanocolumns serve as pinning centers, improving\ncritical current [18,19].",
+    "page": 2
+   },
+   {
+    "term": "lift factor",
+    "type": "Quantity",
+    "quote": "Lift factor is the ratio of Ic at 4.2 or 20 K, 13 T\n(B?tape) to Ic at 77 K, 0 T, measured using VSM.",
+    "page": 2
+   },
+   {
+    "term": "scanning hall probe microscopy",
+    "type": "Diagnostic",
+    "quote": "Using 2D Scanning Hall Probe Microscopy\n(SHPM) at a speed of 36 cm/min, the Ic uniformity of all the long tapes\nwas determined at 77 K, 0 T [26].",
+    "page": 2
+   },
+   {
+    "term": "vibrating sample magnetometer",
+    "type": "Diagnostic",
+    "quote": "Vibrating sample magnetometer (VSM) measure-\nments were made in the direction of B ? tape at 0–14 T and\n4.2 K–77 K to determine the infield performance.",
+    "page": 2
+   },
+   {
+    "term": "four-probe method",
+    "type": "Diagnostic",
+    "quote": "Short samples were cut from each\nend of the long tapes for transport Ic measurements using the four‐\nprobe method.",
+    "page": 2
+   },
+   {
+    "term": "ICP-MS",
+    "type": "Diagnostic",
+    "quote": "Inductively coupled plasma mass spec-\ntrometry (ICP‐MS) was used to determine the composition of the film.",
+    "page": 2
+   },
+   {
+    "term": "(ba + dopant)/cu ratio",
+    "type": "Quantity",
+    "quote": "The findings indicate that for the\nhighest in‐field Ic at 4.2 K and 20 K, the Hf‐doped REBCO film requires\nless Ba content than the Zr‐doped sample",
+    "page": 2
+   },
+   {
+    "term": "zr doping",
+    "type": "Material",
+    "quote": "The pilot‐scale A‐MOCVD tool was used to produce 40‐m‐long\nREBCO tapes doped with 5 mol.% or 15 mol.% Zr.",
+    "page": 3
+   },
+   {
+    "term": "n-value",
+    "type": "Quantity",
+    "quote": "Across all tapes, n‐values\nranged from 20 to 30, and are comparable with those of commercial\ntapes [29].",
+    "page": 3
+   },
+   {
+    "term": "pilot-scale A-MOCVD tool",
+    "type": "Device",
+    "quote": "A pilot‐scale A‐MOCVD system\nwas constructed to fabricate 40–50‐m‐long REBCO tape in a single\npass.",
+    "page": 2
+   },
+   {
+    "term": "ohmic heating",
+    "type": "Heating",
+    "quote": "This method uses Ohmic heating\nof the substrate, and laminar precursor vapor flow",
+    "page": 2
+   },
+   {
+    "term": "flux pinning",
+    "type": "Phenomenon",
+    "quote": "The higher Zr con-\ntent results in an increased density of BZO nanocolumns which con-\ntribute to improved pinning and a higher lift factor.",
+    "page": 3
+   },
+   {
+    "term": "accommodation field",
+    "type": "Quantity",
+    "quote": "field dependence of Jc of both 5% and 15% Zr tapes followed a power law\ntrend Jc = H −α, at magnetic fields >6 T, which is the accommodation\nfield for all three tapes.",
+    "page": 3
+   },
+   {
+    "term": "NHMFL",
+    "type": "Device",
+    "quote": "Transport current measurements in magnetic fields up to 32 T were\nperformed at the National High Magnetic Field Laboratory (NHMFL),\nTallahassee.",
+    "page": 2
+   }
+  ],
+  "relations": [
+   {
+    "subject": "BMO nanocolumns",
+    "predicate": "INCREASES",
+    "object": "critical current",
+    "quote": "When an applied magnetic field is oriented along the c‐axis\nof the film, the BMO nanocolumns serve as pinning centers, improving\ncritical current [18,19].",
+    "page": 2
+   },
+   {
+    "subject": "zr doping",
+    "predicate": "INCREASES",
+    "object": "lift factor",
+    "quote": "The higher Zr con-\ntent results in an increased density of BZO nanocolumns which con-\ntribute to improved pinning and a higher lift factor.",
+    "page": 3
+   },
+   {
+    "subject": "zr doping",
+    "predicate": "INCREASES",
+    "object": "BMO nanocolumns",
+    "quote": "The higher Zr con-\ntent results in an increased density of BZO nanocolumns",
+    "page": 3
+   },
+   {
+    "subject": "BMO nanocolumns",
+    "predicate": "ENHANCES",
+    "object": "flux pinning",
+    "quote": "The higher Zr con-\ntent results in an increased density of BZO nanocolumns which con-\ntribute to improved pinning and a higher lift factor.",
+    "page": 3
+   },
+   {
+    "subject": "zr doping",
+    "predicate": "REDUCES",
+    "object": "critical current",
+    "quote": "A lower Ic at 77 K, 0 T of the tape with higher\nZr content is consistent with our previous observations [15].",
+    "page": 3
+   },
+   {
+    "subject": "scanning hall probe microscopy",
+    "predicate": "MEASURES",
+    "object": "critical current",
+    "quote": "Using 2D Scanning Hall Probe Microscopy\n(SHPM) at a speed of 36 cm/min, the Ic uniformity of all the long tapes\nwas determined at 77 K, 0 T [26].",
+    "page": 2
+   },
+   {
+    "subject": "vibrating sample magnetometer",
+    "predicate": "MEASURES",
+    "object": "lift factor",
+    "quote": "Lift factor is the ratio of Ic at 4.2 or 20 K, 13 T\n(B?tape) to Ic at 77 K, 0 T, measured using VSM.",
+    "page": 2
+   },
+   {
+    "subject": "ICP-MS",
+    "predicate": "MEASURES",
+    "object": "(ba + dopant)/cu ratio",
+    "quote": "Inductively coupled plasma mass spec-\ntrometry (ICP‐MS) was used to determine the composition of the film.",
+    "page": 2
+   },
+   {
+    "subject": "ITER",
+    "predicate": "USES",
+    "object": "Nb3Sn",
+    "quote": "The only viable option during the design of\nITER for constraining burning plasmas at the center of the reactor was\nNb3Sn.",
+    "page": 1
+   },
+   {
+    "subject": "pilot-scale A-MOCVD tool",
+    "predicate": "PRODUCES",
+    "object": "REBCO",
+    "quote": "The pilot‐scale A‐MOCVD tool was used to produce 40‐m‐long\nREBCO tapes doped with 5 mol.% or 15 mol.% Zr.",
+    "page": 3
+   },
+   {
+    "subject": "A-MOCVD",
+    "predicate": "USES",
+    "object": "ohmic heating",
+    "quote": "This method uses Ohmic heating\nof the substrate, and laminar precursor vapor flow",
+    "page": 2
+   },
+   {
+    "subject": "NHMFL",
+    "predicate": "MEASURES",
+    "object": "critical current density",
+    "quote": "We measured the Jc of\nthe end section of a 40‐m‐long 5% Zr‐doped REBCO tape at 4.2 K\nand fields up to 32 T at NHMFL.",
+    "page": 6
+   },
+   {
+    "subject": "(ba + dopant)/cu ratio",
+    "predicate": "INCREASES",
+    "object": "lift factor",
+    "quote": "The lift factor of\nsamples from the end section of all tapes exhibited a higher value,\nwhich is attributed to a higher (Ba + Zr)/Cu composition resulting\nfrom variations in the MOCVD process.",
+    "page": 3
+   }
+  ]
+ }
+}

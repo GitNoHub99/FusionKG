@@ -1,0 +1,310 @@
+{
+ "label": "extract_Imada_2024_Nucl._Fusion_64_086002",
+ "request_sha256": "183e48b8acc3284d092aa70408e8d4c4ac8fc6d86adde4b60393282b2aac1a40",
+ "response_id": "msg_011ChDZypdqBGuBkAtwwVHYn",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 24760,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 24760,
+    "model": null,
+    "output_tokens": 3388,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3388,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "MAST Upgrade",
+    "type": "Device",
+    "quote": "MAST Upgrade (MAST-U) is a recent extensive recon-\nfiguration and improvement of the MAST spherical tokamak",
+    "page": 3
+   },
+   {
+    "term": "MAST",
+    "type": "Device",
+    "quote": "in contrast with MAST H-mode pedestals which were deeply in the high-n\nballooning branch",
+    "page": 2
+   },
+   {
+    "term": "h-mode",
+    "type": "Regime",
+    "quote": "Modern tokamaks can operate in the high confinement, or\nH-mode regime [1], in which a steep radial plasma pres-\nsure gradient is established near the edge, creating a pedestal.",
+    "page": 3
+   },
+   {
+    "term": "pedestal",
+    "type": "Region",
+    "quote": "in which a steep radial plasma pres-\nsure gradient is established near the edge, creating a pedestal.",
+    "page": 3
+   },
+   {
+    "term": "edge localized mode",
+    "type": "Phenomenon",
+    "quote": "ELMs) [2–5], in which filaments of plasma are\nejected in short, periodic outbursts.",
+    "page": 3
+   },
+   {
+    "term": "type i elm",
+    "type": "Phenomenon",
+    "quote": "Type I ELMs are typically the largest and, if\nleft uncontrolled, can result in large amounts of particles and\nheat being deposited on vessel walls.",
+    "page": 3
+   },
+   {
+    "term": "peeling-ballooning instability",
+    "type": "Phenomenon",
+    "quote": "a steep ped-\nestal pressure gradient or the associated bootstrap current can\ntrigger peeling-ballooning instabilities resulting in edge local-\nized modes (ELMs)",
+    "page": 3
+   },
+   {
+    "term": "ideal ballooning mode",
+    "type": "Phenomenon",
+    "quote": "High-n\nideal ballooning modes are triggered when the pedestal pres-\nsure gradient exceeds the stability threshold, thus limiting the\nmaximum value of α attainable by plasma.",
+    "page": 8
+   },
+   {
+    "term": "peeling mode",
+    "type": "Phenomenon",
+    "quote": "Peeling modes are typic-\nally characterized by lower mode numbers, n = 5–15 in case\nof MAST/MAST-U.",
+    "page": 8
+   },
+   {
+    "term": "bootstrap current",
+    "type": "Quantity",
+    "quote": "JN,ped because of the boot-\nstrap current component [13], which is approximately propor-\ntional to the pressure gradient.",
+    "page": 3
+   },
+   {
+    "term": "normalized pedestal current density",
+    "type": "Quantity",
+    "quote": "normalized pedestal current density, JN,ped, and nor-\nmalized pedestal pressure gradient, α [12]",
+    "page": 3
+   },
+   {
+    "term": "normalized pressure gradient",
+    "type": "Quantity",
+    "quote": "Exceeding the stability threshold on α can cause the growth\nof near-ideal ballooning modes [14], with typically high tor-\noidal numbers, n.",
+    "page": 3
+   },
+   {
+    "term": "pedestal collisionality",
+    "type": "Quantity",
+    "quote": "In all three MAST/MAST-\nU discharges, pedestal collisionality was moderately high at\naround ∼2 (see table 1).",
+    "page": 13
+   },
+   {
+    "term": "elongation",
+    "type": "Quantity",
+    "quote": "In general, higher elonga-\ntion can improve the pedestal stability by suppressing balloon-\ning modes [42], which pushes the limit on α to higher values.",
+    "page": 11
+   },
+   {
+    "term": "squareness",
+    "type": "Quantity",
+    "quote": "A\ndiamond-shaped plasma has ζ = 0, whereas a rectangular plasma\ncorresponds to ζ = 1.",
+    "page": 12
+   },
+   {
+    "term": "pedestal top temperature",
+    "type": "Quantity",
+    "quote": "#45270 at 480 ms and #45272 at 477 ms have the\nhighest pedestal top temperature (exceeding 200 eV)",
+    "page": 8
+   },
+   {
+    "term": "quiescent h-mode",
+    "type": "Regime",
+    "quote": "This offers the possibility of reaching the ELM-free quiescent H-mode",
+    "page": 2
+   },
+   {
+    "term": "super h-mode",
+    "type": "Regime",
+    "quote": "can eventually\nlead to the super-H regime with significantly higher JN,ped and\nα in the second stability region",
+    "page": 3
+   },
+   {
+    "term": "ELITE",
+    "type": "Software",
+    "quote": "this set of model equilibria is analyzed for peeling-\nballooning stability using ELITE code [3, 32], and the stability\nboundary in J −α space is determined.",
+    "page": 4
+   },
+   {
+    "term": "VARYPED",
+    "type": "Software",
+    "quote": "a set of model fixed-boundary equilibria with varying JN,ped\nand α values are created, matching the shape of the experi-\nmental equilibrium, using the VARYPED code [30, 31].",
+    "page": 4
+   },
+   {
+    "term": "TRANSP",
+    "type": "Software",
+    "quote": "Fast ion\ndensity and pressure profiles are determined using the trans-\nport code TRANSP [28, 29]",
+    "page": 4
+   },
+   {
+    "term": "EFIT++",
+    "type": "Software",
+    "quote": "an MHD equilibrium is reconstructed\nby running EFIT++ (a rewrite of the original EFIT) on the\noutput from TRANSP and fitted profiles.",
+    "page": 4
+   },
+   {
+    "term": "OMFIT",
+    "type": "Software",
+    "quote": "radial plasma profiles are created from diagnostic\nmeasurements, using the OMFIT [25, 26] kineticEFITtime\nmodule.",
+    "page": 4
+   },
+   {
+    "term": "thomson scattering",
+    "type": "Diagnostic",
+    "quote": "Thomson\nscattering (TS) (electron density and temperature profiles)",
+    "page": 4
+   },
+   {
+    "term": "EPED",
+    "type": "Model",
+    "quote": "The EPED model predicts the pedestal height and\nwidth based on calculated criticality conditions for non-local\npeeling-ballooning modes, and nearly local kinetic balloon-\ning modes (KBMs).",
+    "page": 11
+   },
+   {
+    "term": "neutral beam injection",
+    "type": "Heating",
+    "quote": "∼3.5 MW of neutral beam injec-\ntion (NBI) heating power",
+    "page": 3
+   },
+   {
+    "term": "sauter model",
+    "type": "Model",
+    "quote": "with a computed bootstrap current\ndensity profile, using the Sauter model [33, 34].",
+    "page": 7
+   },
+   {
+    "term": "second stability region",
+    "type": "Regime",
+    "quote": "the peeling and ballooning branches can be\ndecoupled, opening an access channel to the second stability\nregion with significantly higher JN,ped and α.",
+    "page": 11
+   }
+  ],
+  "relations": [
+   {
+    "subject": "peeling-ballooning instability",
+    "predicate": "CAUSES",
+    "object": "edge localized mode",
+    "quote": "trigger peeling-ballooning instabilities resulting in edge local-\nized modes (ELMs)",
+    "page": 3
+   },
+   {
+    "subject": "bootstrap current",
+    "predicate": "TRIGGERS",
+    "object": "peeling-ballooning instability",
+    "quote": "a steep ped-\nestal pressure gradient or the associated bootstrap current can\ntrigger peeling-ballooning instabilities",
+    "page": 3
+   },
+   {
+    "subject": "ideal ballooning mode",
+    "predicate": "LIMITS",
+    "object": "normalized pressure gradient",
+    "quote": "High-n\nideal ballooning modes are triggered when the pedestal pres-\nsure gradient exceeds the stability threshold, thus limiting the\nmaximum value of α attainable by plasma.",
+    "page": 8
+   },
+   {
+    "subject": "elongation",
+    "predicate": "SUPPRESSES",
+    "object": "ideal ballooning mode",
+    "quote": "In general, higher elonga-\ntion can improve the pedestal stability by suppressing balloon-\ning modes [42], which pushes the limit on α to higher values.",
+    "page": 11
+   },
+   {
+    "subject": "pedestal collisionality",
+    "predicate": "REDUCES",
+    "object": "bootstrap current",
+    "quote": "which reduces trapped particular frac-\ntion in the region and hence the bootstrap current contribu-\ntion.",
+    "page": 7
+   },
+   {
+    "subject": "pedestal collisionality",
+    "predicate": "LIMITS",
+    "object": "normalized pedestal current density",
+    "quote": "This will have an impact on the\npedestal current density, limiting the peak value of JN,ped\nwith contribution from the bootstrap current in the region.",
+    "page": 13
+   },
+   {
+    "subject": "pedestal top temperature",
+    "predicate": "REDUCES",
+    "object": "pedestal collisionality",
+    "quote": "the higher temperature helps to lower the pedestal collisionality,\nthus allowing for greater increase in pedestal current dens-\nity",
+    "page": 13
+   },
+   {
+    "subject": "ELITE",
+    "predicate": "CALCULATES",
+    "object": "peeling-ballooning instability",
+    "quote": "Using the VARYPED\nequilibria as inputs, ELITE calculates the growth rate, γ, for\neach of the toroidal mode numbers.",
+    "page": 4
+   },
+   {
+    "subject": "thomson scattering",
+    "predicate": "MEASURES",
+    "object": "pedestal",
+    "quote": "Thomson\nscattering (TS) (electron density and temperature profiles)",
+    "page": 4
+   },
+   {
+    "subject": "TRANSP",
+    "predicate": "SIMULATES",
+    "object": "fast ion profiles",
+    "quote": "These fitted profiles are then used as inputs for a TRANSP\nrun, to generate fast ion profiles.",
+    "page": 7
+   },
+   {
+    "subject": "EPED",
+    "predicate": "PREDICTS",
+    "object": "pedestal",
+    "quote": "The EPED model predicts an average 22% increase",
+    "page": 11
+   },
+   {
+    "subject": "elongation",
+    "predicate": "DOMINATES_SHIFT_OF",
+    "object": "peeling-ballooning instability",
+    "quote": "The\ndominant contribution to the shifts in the stability boundary\ncomes from elongation",
+    "page": 12
+   },
+   {
+    "subject": "MAST Upgrade",
+    "predicate": "HAS_HIGHER",
+    "object": "elongation",
+    "quote": "MAST-U plasma is significantly more elongated (κ > 2.1 as\nopposed to ∼1.6) and more square (ζ ≃0.38 instead of ∼0.2).",
+    "page": 10
+   },
+   {
+    "subject": "type i elm",
+    "predicate": "LIMITS",
+    "object": "density accumulation",
+    "quote": "typical of Type-I\nELMs at the given collisionality [24] (following the initial\nType-III ELM phase, similar to #45261), which limited the\ndensity accumulation and led to a long ‘flat-top’ period.",
+    "page": 4
+   }
+  ]
+ }
+}

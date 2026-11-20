@@ -1,0 +1,243 @@
+{
+ "paper": "Modeling and simulation for surface helium effect on hydrogen isotopes diffusion and trapping-detrapping behavior in plasma facing materials.pdf",
+ "entities": [
+  {
+   "term": "HIDT",
+   "type": "Software",
+   "quote": "a code named HIDT (Hydrogen Isotope Diffusion and Trapping) was first developed based on the macro- scopic rate equations model",
+   "page": 2
+  },
+  {
+   "term": "helium bubbles",
+   "type": "Phenomenon",
+   "quote": "These He bubbles can play an effective role on reducing HIs retention [17,39,41e43].",
+   "page": 4
+  },
+  {
+   "term": "hydrogen retention",
+   "type": "Quantity",
+   "quote": "Total hydrogen retention was reduced with the existence of He bubbles near surface.",
+   "page": 1
+  },
+  {
+   "term": "diffusion barrier",
+   "type": "Phenomenon",
+   "quote": "It is commonly believed that this field could act as a diffusion barrier for H diffusion",
+   "page": 4
+  },
+  {
+   "term": "barrier factor",
+   "type": "Quantity",
+   "quote": "where f is a constant, namely barrier factor here, which is related to the volume fraction of He bubbles",
+   "page": 4
+  },
+  {
+   "term": "thermal desorption spectrometry",
+   "type": "Diagnostic",
+   "quote": "Thermal desorption spectrometry (TDS) has been proved to be an effective experimental method to provide access to study the kinetic diffusion and trapping behaviors of H in metals.",
+   "page": 2
+  },
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "tungsten (W), the primary candidate for PFMs in future fusion reactors",
+   "page": 2
+  },
+  {
+   "term": "plasma facing materials",
+   "type": "Material",
+   "quote": "plasma facing materials (PFMs) will be exposed to hydrogen (H) isotopes (HIs), i.e., deuterium (D) and tritium (T), in addition to neutrons and helium (He)",
+   "page": 1
+  },
+  {
+   "term": "surface desorption",
+   "type": "Phenomenon",
+   "quote": "Surface desorption: the desorption source comes from the D retained in the He bubble layer",
+   "page": 7
+  },
+  {
+   "term": "major desorption",
+   "type": "Phenomenon",
+   "quote": "Major desorption: it comes from the bulk D diffusing across He bubble layer.",
+   "page": 7
+  },
+  {
+   "term": "backside desorption",
+   "type": "Phenomenon",
+   "quote": "backside desorption comes from the bulk D diffusing towards the backside surface.",
+   "page": 8
+  },
+  {
+   "term": "effective diffusion coefficient",
+   "type": "Quantity",
+   "quote": "So the diffusion coefficient in Eq. (10) can be replaced by the effective diffusion coefficient.",
+   "page": 4
+  },
+  {
+   "term": "recombination coefficient",
+   "type": "Quantity",
+   "quote": "where J is the re-emission flux, and Kr is recombination coefficient.",
+   "page": 3
+  },
+  {
+   "term": "reflection rate",
+   "type": "Quantity",
+   "quote": "The altered recycling effect, in other words, mainly comes from the effective reflection rate.",
+   "page": 5
+  },
+  {
+   "term": "trapping site",
+   "type": "Component",
+   "quote": "If the adjacent site is a defect, it will become a trapping site (TS) for H atom.",
+   "page": 2
+  },
+  {
+   "term": "binding energy",
+   "type": "Quantity",
+   "quote": "The value of binding energy (Et) determines whether it is a strong TS or weak TS.",
+   "page": 2
+  },
+  {
+   "term": "SRIM",
+   "type": "Software",
+   "quote": "r and F can be calculated by code like SRIM [36].",
+   "page": 4
+  },
+  {
+   "term": "TMAP",
+   "type": "Software",
+   "quote": "Both HIDT and TMAP show a good agreement on the peak position and the spectral shape.",
+   "page": 9
+  },
+  {
+   "term": "MHIMS",
+   "type": "Software",
+   "quote": "Hodille et al. simulated this implantation and TDS using their own developed code, MIHMS [12].",
+   "page": 10
+  },
+  {
+   "term": "short circuit pathway",
+   "type": "Phenomenon",
+   "quote": "it is speculated in that interconnected He bubbles can make a short circuit pathway",
+   "page": 4
+  },
+  {
+   "term": "he bubble layer",
+   "type": "Region",
+   "quote": "It was reported that the thickness of He bubble layers is ~30 nm under a wide range of ion fluence and exposure tempera- ture",
+   "page": 4
+  },
+  {
+   "term": "lattice distortion",
+   "type": "Phenomenon",
+   "quote": "Since the He bubbles existed in W lattice, it will produce lattice distortion, which will induce the strain field",
+   "page": 5
+  },
+  {
+   "term": "rate equations model",
+   "type": "Model",
+   "quote": "Some more complicated models were established considering the coupling trapping and detrapping processes based on the rate equations proposed by McNabb and Foster [6].",
+   "page": 2
+  }
+ ],
+ "relations": [
+  {
+   "subject": "helium bubbles",
+   "predicate": "REDUCES",
+   "object": "hydrogen retention",
+   "quote": "Total hydrogen retention was reduced with the existence of He bubbles near surface.",
+   "page": 1
+  },
+  {
+   "subject": "helium bubbles",
+   "predicate": "CAUSES",
+   "object": "diffusion barrier",
+   "quote": "It was found that the most significant influence came from the diffusion barrier induced by He bubbles.",
+   "page": 1
+  },
+  {
+   "subject": "helium bubbles",
+   "predicate": "CAUSES",
+   "object": "lattice distortion",
+   "quote": "Since the He bubbles existed in W lattice, it will produce lattice distortion, which will induce the strain field",
+   "page": 5
+  },
+  {
+   "subject": "HIDT",
+   "predicate": "SIMULATES",
+   "object": "hydrogen retention",
+   "quote": "surface helium (He) effect on hydrogen isotopes diffusion and trapping/detrapping behavior was modelled and integrated into the HIDT simulation code.",
+   "page": 1
+  },
+  {
+   "subject": "HIDT",
+   "predicate": "BASED_ON",
+   "object": "rate equations model",
+   "quote": "a code named HIDT (Hydrogen Isotope Diffusion and Trapping) was first developed based on the macro- scopic rate equations model",
+   "page": 2
+  },
+  {
+   "subject": "thermal desorption spectrometry",
+   "predicate": "MEASURES",
+   "object": "hydrogen retention",
+   "quote": "Through analyzing TDS spectra, some important information, such as total H retention in the materials, trapping site type with the respective density, can be obtained",
+   "page": 2
+  },
+  {
+   "subject": "barrier factor",
+   "predicate": "INCREASES",
+   "object": "backside desorption",
+   "quote": "With increasing the barrier factor, the contribution of this backside desorption to total D desorption is grown",
+   "page": 6
+  },
+  {
+   "subject": "barrier factor",
+   "predicate": "INCREASES",
+   "object": "hydrogen retention",
+   "quote": "However, when the barrier factor is larger than 0.4, the retention increases.",
+   "page": 6
+  },
+  {
+   "subject": "helium bubbles",
+   "predicate": "REDUCES",
+   "object": "effective diffusion coefficient",
+   "quote": "Firstly, the presence of He bubbles leads to a volumetric reduction in W, which means available diffusive volume for HIs should be reduced.",
+   "page": 4
+  },
+  {
+   "subject": "helium bubbles",
+   "predicate": "INCREASES",
+   "object": "recombination coefficient",
+   "quote": "As to the desorption of HIs on the surface, the presence of He bubbles will increase the recombination area.",
+   "page": 4
+  },
+  {
+   "subject": "HIDT",
+   "predicate": "USES",
+   "object": "SRIM",
+   "quote": "We first used SRIM to calculate the damage profile during ions implantation.",
+   "page": 10
+  },
+  {
+   "subject": "HIDT",
+   "predicate": "OUTPERFORMS",
+   "object": "MHIMS",
+   "quote": "It can be found the accuracy was evidently improved by HIDT.",
+   "page": 10
+  },
+  {
+   "subject": "diffusion barrier",
+   "predicate": "CHANGES",
+   "object": "thermal desorption spectrometry",
+   "quote": "The most significant influence was the diffusion barrier created by He bubbles, which can decrease H retention and change the shape of TDS profile.",
+   "page": 8
+  },
+  {
+   "subject": "major desorption",
+   "predicate": "OCCURS_IN",
+   "object": "he bubble layer",
+   "quote": "Major desorption: it comes from the bulk D diffusing across He bubble layer.",
+   "page": 7
+  }
+ ]
+}

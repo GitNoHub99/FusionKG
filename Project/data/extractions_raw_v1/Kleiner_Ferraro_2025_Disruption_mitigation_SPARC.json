@@ -1,0 +1,25 @@
+{"paper":"Kleiner_Ferraro_2025_Disruption_mitigation_SPARC.pdf",
+"entities":[
+{"term":"disruption","type":"Phenomenon","quote":"Disruptions are a sudden loss of thermal energy and plasma current.","page":3},
+{"term":"massive gas injection","type":"Method","quote":"We present extended-magnetohydrodynamic (MHD) simulations of disruption mitigation via massive gas injection (MGI) in SPARC.","page":2},
+{"term":"disruption mitigation system","type":"System","quote":"the machine needs to be equipped with an effective disruption mitigation system (DMS)","page":3},
+{"term":"thermal quench","type":"Phase","quote":"the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)","page":4},
+{"term":"current quench","type":"Phase","quote":"the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)","page":4},
+{"term":"sawtooth","type":"Phenomenon","quote":"As a result of the q = 1 surface in the SPARC baseline case a sawtooth is observed early in the simulations.","page":2},
+{"term":"plasma current","type":"Quantity","quote":"The initial plasma current is Ip = 8.8 MA at an on-axis magnetic field of B0 = 12.2 T","page":4},
+{"term":"magnetic field","type":"Quantity","quote":"The initial plasma current is Ip = 8.8 MA at an on-axis magnetic field of B0 = 12.2 T","page":4},
+{"term":"safety factor","type":"Quantity","quote":"The central safety factor value is below one, and thus the plasma is prone to developing a sawtooth instability.","page":4},
+{"term":"SPARC","type":"Device","quote":"is currently under construction by Commonwealth Fusion Systems in Devens, Massachusetts","page":3},
+{"term":"M3D-C1","type":"Software","quote":"Recent developments to the M3D-C1 code enable higher fidelity modeling of disruptions","page":2},
+{"term":"tungsten","type":"Material","quote":"disruptions in SPARC can result in heat flux high enough to melt the surface of the tungsten plasma-facing components","page":3},
+{"term":"heat load","type":"Quantity","quote":"Strong heat loads, especially in the divertor region as well as forces on the vessel occur as a result of disruptions","page":3}
+],
+"relations":[
+{"subject":"massive gas injection","predicate":"MITIGATES","object":"disruption","quote":"MGI has been shown to be effective in the rapid shutdown of plasmas","page":3},
+{"subject":"disruption","predicate":"CAUSES","object":"heat load","quote":"Strong heat loads, especially in the divertor region as well as forces on the vessel occur as a result of disruptions","page":3},
+{"subject":"disruption","predicate":"DAMAGES","object":"tungsten","quote":"disruptions in SPARC can result in heat flux high enough to melt the surface of the tungsten plasma-facing components","page":3},
+{"subject":"disruption","predicate":"HAS_PHASE","object":"thermal quench","quote":"the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)","page":4},
+{"subject":"disruption","predicate":"HAS_PHASE","object":"current quench","quote":"the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)","page":4},
+{"subject":"safety factor","predicate":"CAUSES","object":"sawtooth","quote":"The central safety factor value is below one, and thus the plasma is prone to developing a sawtooth instability.","page":4},
+{"subject":"M3D-C1","predicate":"SIMULATES","object":"massive gas injection","quote":"We demonstrate that M3D-C1 can model a rapid shutdown via MGI using narrow and more realistic gas plumes than in previous simulations.","page":2}
+]}

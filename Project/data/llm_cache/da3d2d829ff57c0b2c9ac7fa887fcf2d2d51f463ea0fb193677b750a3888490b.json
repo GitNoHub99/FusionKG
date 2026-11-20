@@ -1,0 +1,299 @@
+{
+ "label": "extract_Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge",
+ "request_sha256": "da3d2d829ff57c0b2c9ac7fa887fcf2d2d51f463ea0fb193677b750a3888490b",
+ "response_id": "msg_011ChDa2kvgP4mikzyaEdRjf",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 22419,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 22419,
+    "model": null,
+    "output_tokens": 3408,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3408,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "edge localized mode",
+    "type": "Phenomenon",
+    "quote": "These instabilities arise in the steep pressure pedestal at the plasma edge when magnetohydrodynamic thresholds are crossed, inflicting damaging heat loads on reactor components.",
+    "page": 1
+   },
+   {
+    "term": "peeling-ballooning mode",
+    "type": "Phenomenon",
+    "quote": "we show that small-scale electron drift wave turbulence actively scatters the large-scale peeling-ballooning modes.",
+    "page": 1
+   },
+   {
+    "term": "electron drift wave",
+    "type": "Phenomenon",
+    "quote": "Supporting the experimental observation, reduced two-fluid modeling using the BOUT + + code has also identified two key components: a large-scale peeling-ballooning mode (PBM) and a small- scale electron drift wave (EDW)13.",
+    "page": 2
+   },
+   {
+    "term": "wide-pedestal qh-mode",
+    "type": "Regime",
+    "quote": "A particular recent advance in the latter approach was the discovery of the “wide-pedes- tal” QH-mode on the DIII-D tokamak, which achieved ELM-free high- confinement operation with net-zero input torque, peeling-limited pedestal and other reactor-relevant parameters9–12.",
+    "page": 2
+   },
+   {
+    "term": "quiescent h-mode",
+    "type": "Regime",
+    "quote": "The latter, on the other hand, aims to achieve ELM-free operation by maintaining a mildly turbulent plasma edge.",
+    "page": 2
+   },
+   {
+    "term": "resonant magnetic perturbation",
+    "type": "Method",
+    "quote": "The former involves the use of externally applied magnetic fields to reduce the edge plasma pressure, leading to the suppression of ELMs.",
+    "page": 2
+   },
+   {
+    "term": "DIII-D",
+    "type": "Device",
+    "quote": "The DIII-D tokamak is the largest magnetic fusion experimental device in the United States, supported by the U.S. Department of Energy Office of Science.",
+    "page": 9
+   },
+   {
+    "term": "BOUT++",
+    "type": "Software",
+    "quote": "BOUT + + reduced two-fluid three field module is employed for the numerical modeling of the wide-pedestal QH discharge #173707",
+    "page": 9
+   },
+   {
+    "term": "beam emission spectroscopy",
+    "type": "Diagnostic",
+    "quote": "The beam emission spectroscopy (BES)35 diagnostic is applied for the study of dynamics of long-wavelength (k? < 3cm1) density turbulence structures on DIII-D.",
+    "page": 9
+   },
+   {
+    "term": "bes velocimetry",
+    "type": "Method",
+    "quote": "Turbulence velocity fields are obtained from BES images using velocimetry analysis based on an orthogonal dynamic programming (ODP) algorithm35,47,48.",
+    "page": 9
+   },
+   {
+    "term": "doppler backscattering",
+    "type": "Diagnostic",
+    "quote": "high-frequency turbulence measured by Doppler-Back-Scattering52 (DBS, blue) in the pedestal ψN ~ 0.92",
+    "page": 3
+   },
+   {
+    "term": "cross-phase",
+    "type": "Quantity",
+    "quote": "These observations underscore the critical role of the cross-phase between perturbed density and radial velocity in regulating transport during multi-scale MHD-turbulence interactions.",
+    "page": 3
+   },
+   {
+    "term": "turbulent particle flux",
+    "type": "Quantity",
+    "quote": "During the MHD dominant phase, we observed radially outward particle transport with a positive turbulent particle flux.",
+    "page": 2
+   },
+   {
+    "term": "bicoherence",
+    "type": "Quantity",
+    "quote": "This indicates a strongly nonlinear interaction between the MHD and turbulence.",
+    "page": 2
+   },
+   {
+    "term": "edge bootstrap current",
+    "type": "Quantity",
+    "quote": "To simulate the dynamic approaching ELM crash at 2373 ms, the edge bootstrap cur- rent is increased by 20% compared to the stationary phase",
+    "page": 9
+   },
+   {
+    "term": "elm onset boundary",
+    "type": "Quantity",
+    "quote": "Such con- sideration determines an ELM onset boundary that extends beyond the linear peeling-ballooning theory.",
+    "page": 8
+   },
+   {
+    "term": "drift wave diffusion tensor",
+    "type": "Quantity",
+    "quote": "Note that D>0 requires a critical level of drift wave turbulence.",
+    "page": 7
+   },
+   {
+    "term": "VARYPED-ELITE",
+    "type": "Software",
+    "quote": "The J  α stability diagram iscalculated for the stationary phase (2270–2370 ms) of QH-mode discharge #173707 using the VARYPED-ELITE suite38,55",
+    "page": 8
+   },
+   {
+    "term": "thomson scattering",
+    "type": "Diagnostic",
+    "quote": "Ensemble-averaged electron density profile at the pedestal, relative to the tur- bulence burst phase, measured using Thomson scattering.",
+    "page": 4
+   },
+   {
+    "term": "reflectometry",
+    "type": "Diagnostic",
+    "quote": "electron density gradient at ψN = 0.92 (black) and 0.98 (green) measured by Reflectometry53",
+    "page": 3
+   },
+   {
+    "term": "electron cyclotron emission",
+    "type": "Diagnostic",
+    "quote": "electron temperature gradient at ψN ~ 0.91 (black) and 0.96 (green) measured by ECE54.",
+    "page": 3
+   },
+   {
+    "term": "EFIT",
+    "type": "Software",
+    "quote": "The pedestal plasma profiles are based on the well-converged reconstructed equi- librium using EFIT code.",
+    "page": 9
+   },
+   {
+    "term": "discharge #173707",
+    "type": "Shot",
+    "quote": "Temporal evolution of edge turbulence and pedestal gradients in DIII-D wide-pedestal QH mode discharge #173707.",
+    "page": 3
+   },
+   {
+    "term": "discharge #169862",
+    "type": "Shot",
+    "quote": "The zoomed-in plot of one strong turbulence mode burst and turbulent particle flux in DIII-D wide-pedestal QH mode discharge #169862.",
+    "page": 4
+   },
+   {
+    "term": "pedestal",
+    "type": "Region",
+    "quote": "These instabilities arise in the steep pressure pedestal at the plasma edge when magnetohydrodynamic thresholds are crossed",
+    "page": 1
+   }
+  ],
+  "relations": [
+   {
+    "subject": "electron drift wave",
+    "predicate": "SCATTERS",
+    "object": "peeling-ballooning mode",
+    "quote": "we show that small-scale electron drift wave turbulence actively scatters the large-scale peeling-ballooning modes.",
+    "page": 1
+   },
+   {
+    "subject": "electron drift wave",
+    "predicate": "MITIGATES",
+    "object": "edge localized mode",
+    "quote": "we quantitatively established thatthe high-frequency, small-scale electron drift wave scatters the cross-phase between δn/δP and δvr of the low- frequency, large-scale peeling-ballooning mode, thus causing deco- herence of the cross-phase, and so mitigating the ELMs.",
+    "page": 8
+   },
+   {
+    "subject": "electron drift wave",
+    "predicate": "SCATTERS",
+    "object": "cross-phase",
+    "quote": "Figure 5d, e demonstrate that the cross-phase between δp and δvr is strongly scattered in the presence of the EDW.",
+    "page": 5
+   },
+   {
+    "subject": "cross-phase",
+    "predicate": "REDUCES",
+    "object": "turbulent particle flux",
+    "quote": "This scattering significantly reduces the outward turbulent particle flux.",
+    "page": 2
+   },
+   {
+    "subject": "resonant magnetic perturbation",
+    "predicate": "SUPPRESSES",
+    "object": "edge localized mode",
+    "quote": "The former involves the use of externally applied magnetic fields to reduce the edge plasma pressure, leading to the suppression of ELMs.",
+    "page": 2
+   },
+   {
+    "subject": "beam emission spectroscopy",
+    "predicate": "MEASURES",
+    "object": "peeling-ballooning mode",
+    "quote": "a low-frequency MHD mode mea- sured by Beam-Emission-Spectroscopy51 (BES, red) in the pedestal ψN ~ 0.95",
+    "page": 3
+   },
+   {
+    "subject": "doppler backscattering",
+    "predicate": "MEASURES",
+    "object": "electron drift wave",
+    "quote": "high-frequency turbulence measured by Doppler-Back-Scattering52 (DBS, blue) in the pedestal ψN ~ 0.92",
+    "page": 3
+   },
+   {
+    "subject": "bes velocimetry",
+    "predicate": "MEASURES",
+    "object": "turbulent particle flux",
+    "quote": "This technique enables the measurement of the perturbated radial velocity evr and the nor- malized turbulent particle flux",
+    "page": 2
+   },
+   {
+    "subject": "BOUT++",
+    "predicate": "SIMULATES",
+    "object": "peeling-ballooning mode",
+    "quote": "Within this framework, BOUT + + identifies the large-scale electromagnetic MHD mode as PBM and the small-scale electron turbulence as the drift Alfvén wave.",
+    "page": 4
+   },
+   {
+    "subject": "electron drift wave",
+    "predicate": "EXPANDS",
+    "object": "elm onset boundary",
+    "quote": "This figure illustrates how small- scale drift-wave scattering can expand the ELM-stable operational space.",
+    "page": 8
+   },
+   {
+    "subject": "electron drift wave",
+    "predicate": "SUPPRESSES",
+    "object": "peeling-ballooning mode",
+    "quote": "Taken together, these results provide compelling evidence that the turbulence sup- presses the large-scale PBM.",
+    "page": 5
+   },
+   {
+    "subject": "VARYPED-ELITE",
+    "predicate": "EVALUATED_ON",
+    "object": "discharge #173707",
+    "quote": "The J  α stability diagram iscalculated for the stationary phase (2270–2370 ms) of QH-mode discharge #173707 using the VARYPED-ELITE suite38,55",
+    "page": 8
+   },
+   {
+    "subject": "BOUT++",
+    "predicate": "SIMULATES",
+    "object": "discharge #173707",
+    "quote": "BOUT + + reduced two-fluid three field module is employed for the numerical modeling of the wide-pedestal QH discharge #173707",
+    "page": 9
+   },
+   {
+    "subject": "thomson scattering",
+    "predicate": "MEASURES",
+    "object": "pedestal",
+    "quote": "Ensemble-averaged electron density profile at the pedestal, relative to the tur- bulence burst phase, measured using Thomson scattering.",
+    "page": 4
+   },
+   {
+    "subject": "electron drift wave",
+    "predicate": "SUSTAINS",
+    "object": "wide-pedestal qh-mode",
+    "quote": "The interaction between the EDW and PBM helps the turbulent pedestal of the wide- pedestal QH mode to remain quiescent.",
+    "page": 7
+   }
+  ]
+ }
+}

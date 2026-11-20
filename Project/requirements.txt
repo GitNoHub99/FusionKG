@@ -8,4 +8,5 @@ requests==2.32.5
 numcodecs==0.17.1    # zstd chunks of the FAIR-MAST zarr stores
 matplotlib==3.9.4
 ollama==0.6.3
+anthropic==2.11.0    # notebook 03: scripted extraction (cached replies replay without a key)
 jupyter==1.1.1

@@ -1,0 +1,247 @@
+{
+ "paper": "Plasma heat load in the toroidal gaps of the ITER-like plasma facing units in WEST tokamak.pdf",
+ "entities": [
+  {
+   "term": "WEST",
+   "type": "Device",
+   "quote": "With a divertor fully equipped with the ITER-like actively cooled components, the WEST tokamak (CEA Cadarache) provides a relevant environment to carry out experiments on plasma facing components [2].",
+   "page": 1
+  },
+  {
+   "term": "divertor",
+   "type": "Component",
+   "quote": "The divertor is a critical component for every tokamak-like fusion device.",
+   "page": 1
+  },
+  {
+   "term": "tungsten monoblock",
+   "type": "Component",
+   "quote": "consist of centimetric bulk tungsten monoblocks (MBs) bounded along a copper cooling pipe.",
+   "page": 1
+  },
+  {
+   "term": "toroidal gap",
+   "type": "Region",
+   "quote": "MBs of a same PFU are separated by 0.5 mm gaps called toroidal gaps (TG).",
+   "page": 1
+  },
+  {
+   "term": "poloidal gap",
+   "type": "Region",
+   "quote": "Likewise, 0.5 mm poloidal gaps (PG) separate two neighboring PFUs",
+   "page": 1
+  },
+  {
+   "term": "toroidal bevel",
+   "type": "Configuration",
+   "quote": "this design has been modified to introduce a 1\u25e6(~ 0.5 mm height) toroidal bevel of the top surface in order to protect the leading edge (LE) (Fig. 2) from extremely high heat fluxes [4].",
+   "page": 1
+  },
+  {
+   "term": "very high spatial resolution infrared camera",
+   "type": "Diagnostic",
+   "quote": "With a spatial resolution of about 0.1 mm/px, this diagnostic is well adapted for studies at the MB scale, and in the 0.5 mm PG and TG as well.",
+   "page": 2
+  },
+  {
+   "term": "tungsten emissivity",
+   "type": "Quantity",
+   "quote": "The magenta one is the same profile but corrected assuming an emissivity of 0.15 (value extrapolated from the post-mortem measurements and temperature dependence found in laboratory).",
+   "page": 4
+  },
+  {
+   "term": "cavity effect",
+   "type": "Phenomenon",
+   "quote": "The result is a local enhancement of the collected signal and then of the estimated temperature. This effect is known as the cavity effect.",
+   "page": 3
+  },
+  {
+   "term": "magnetic shadowing",
+   "type": "Phenomenon",
+   "quote": "The magnetic shadowing induced by the toroidal bevel appears clearly on the MBs top surface",
+   "page": 3
+  },
+  {
+   "term": "optical approximation",
+   "type": "Model",
+   "quote": "Under OA the gyro motion of the ions and electrons is neglected, assuming then that the particles strictly follow the MFLs.",
+   "page": 3
+  },
+  {
+   "term": "optical hot spot",
+   "type": "Phenomenon",
+   "quote": "These localized areas receiving the high heat flux are called optical hot spot (OHS).",
+   "page": 4
+  },
+  {
+   "term": "PFCFlux",
+   "type": "Software",
+   "quote": "A magnetic field line tracing code, called PFCFlux [12], is used to calculate the heat loads under the OA approximation.",
+   "page": 4
+  },
+  {
+   "term": "ANSYS",
+   "type": "Software",
+   "quote": "The temperature distribition are computed with the 3D FEM ANSYS code.",
+   "page": 4
+  },
+  {
+   "term": "heat flux decay length",
+   "type": "Quantity",
+   "quote": "\u03bbOMP q and SOMP are respectively the heat flux decay length in the SOL, and the spreading factor (diffusion in the private flux region) taken at the outer midplane.",
+   "page": 4
+  },
+  {
+   "term": "monte carlo ray tracing code",
+   "type": "Software",
+   "quote": "The resulting surface temperature computed by FEM is used as input to a Monte Carlo Ray Tracing code [17,18].",
+   "page": 5
+  },
+  {
+   "term": "bidirectional reflectivity distribution function",
+   "type": "Model",
+   "quote": "The reflection model (also known as the Bidirectional Reflectivity Distribution Function or BRDF), describes the behavior of reflected photon for a given incident angle",
+   "page": 5
+  },
+  {
+   "term": "specular reflection",
+   "type": "Phenomenon",
+   "quote": "The importance of specular reflection is highlighted in the two cases because the reflective facets of the block facing each other.",
+   "page": 1
+  },
+  {
+   "term": "false hot spot",
+   "type": "Phenomenon",
+   "quote": "This proves that the shifted hot spot is a \u201cfalse hot spot\u201d (FHS) resulting from the specular reflection of the hot corner of the upstream MBs.",
+   "page": 5
+  },
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "particularly during transient events like ELMs (edge localized modes), where the ion gyro radius increase dramatically [19,20].",
+   "page": 6
+  },
+  {
+   "term": "ion orbit model",
+   "type": "Model",
+   "quote": "Ion orbit model (IO) [21] \u2013which takes into account the ion gyro motion\u2013",
+   "page": 6
+  },
+  {
+   "term": "particle-in-cell model",
+   "type": "Model",
+   "quote": "particle-in-cell (PIC) model [22]\u2013 which takes into account also the plasma sheath effects and the E \u00d7 B",
+   "page": 6
+  },
+  {
+   "term": "lower hybrid power",
+   "type": "Heating",
+   "quote": "The total lower hybrid power injected was from 4 up to 4.7 MW over 15 s to reach the thermal equilibrium of the MB",
+   "page": 3
+  },
+  {
+   "term": "outer strike point",
+   "type": "Region",
+   "quote": "the OSP has been successfully put in the TG between MB25 and MB26 with a good and quite stable control of the position over the pulse duration",
+   "page": 3
+  },
+  {
+   "term": "leading edge",
+   "type": "Component",
+   "quote": "the magnetic field lines (MFLs) can strike the poloidal LE of a MB with quasi-normal incidence, which makes these tiny surfaces vulnerable to damaging processes such as cracking and",
+   "page": 1
+  },
+  {
+   "term": "ion gyro radius",
+   "type": "Quantity",
+   "quote": "The ion gyration effect is particularly important into the gaps, as the Larmor radius of the ions is typically the same order of magnitude as the gaps in WEST plasma",
+   "page": 6
+  }
+ ],
+ "relations": [
+  {
+   "subject": "toroidal bevel",
+   "predicate": "PROTECTS",
+   "object": "leading edge",
+   "quote": "this design has been modified to introduce a 1\u25e6(~ 0.5 mm height) toroidal bevel of the top surface in order to protect the leading edge (LE) (Fig. 2) from extremely high heat fluxes [4].",
+   "page": 1
+  },
+  {
+   "subject": "toroidal bevel",
+   "predicate": "CAUSES",
+   "object": "magnetic shadowing",
+   "quote": "The magnetic shadowing induced by the toroidal bevel appears clearly on the MBs top surface",
+   "page": 3
+  },
+  {
+   "subject": "specular reflection",
+   "predicate": "CAUSES",
+   "object": "false hot spot",
+   "quote": "This proves that the shifted hot spot is a \u201cfalse hot spot\u201d (FHS) resulting from the specular reflection of the hot corner of the upstream MBs.",
+   "page": 5
+  },
+  {
+   "subject": "specular reflection",
+   "predicate": "CAUSES",
+   "object": "cavity effect",
+   "quote": "These reflections lead to the local apparent temperature enhancement into the gaps (PG s and TG s), named cavity effect",
+   "page": 6
+  },
+  {
+   "subject": "PFCFlux",
+   "predicate": "IMPLEMENTS",
+   "object": "optical approximation",
+   "quote": "A magnetic field line tracing code, called PFCFlux [12], is used to calculate the heat loads under the OA approximation.",
+   "page": 4
+  },
+  {
+   "subject": "very high spatial resolution infrared camera",
+   "predicate": "MEASURES",
+   "object": "tungsten monoblock",
+   "quote": "the surface temperature of the MBs of interest was monitored by infrared (IR) thermography, using the VHR camera of WEST.",
+   "page": 2
+  },
+  {
+   "subject": "specular reflection",
+   "predicate": "PREVENTS",
+   "object": "optical hot spot",
+   "quote": "Due to the reflections on the poloidal chamfer, the OHS is not measurable (the surface emission is drowned in the reflected flux).",
+   "page": 6
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "INCREASES",
+   "object": "ion gyro radius",
+   "quote": "particularly during transient events like ELMs (edge localized modes), where the ion gyro radius increase dramatically [19,20].",
+   "page": 6
+  },
+  {
+   "subject": "ANSYS",
+   "predicate": "PROVIDES_INPUT_TO",
+   "object": "monte carlo ray tracing code",
+   "quote": "The resulting surface temperature computed by FEM is used as input to a Monte Carlo Ray Tracing code [17,18].",
+   "page": 5
+  },
+  {
+   "subject": "PFCFlux",
+   "predicate": "PROVIDES_INPUT_TO",
+   "object": "ANSYS",
+   "quote": "This heat flux map generated by the PFCflux simulation is then mapped on a ANSYS 3D model of the MB of interest for the FEM calculation.",
+   "page": 4
+  },
+  {
+   "subject": "WEST",
+   "predicate": "HAS_COMPONENT",
+   "object": "divertor",
+   "quote": "Since the end of the year 2022, WEST operates with a full actively cooled tungsten divertor equipped with ITER-like PFUs.",
+   "page": 2
+  },
+  {
+   "subject": "ion orbit model",
+   "predicate": "PREDICTS",
+   "object": "toroidal gap",
+   "quote": "Then, while the optical approximation predicts flux deposition only on one side of the gap, the IO and PIC models predict flux deposition on both sides.",
+   "page": 7
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "label": "extract_Gong_2025_Multiscale_fusion_steel",
+ "request_sha256": "04388a3f5f4ac2895485178bd87b1a972c3124b99c5e1c3c93d9ccf2c4d7bea1",
+ "response_id": "msg_011ChDZx45AJ6pqiKPi5PspT",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 26630,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 26630,
+    "model": null,
+    "output_tokens": 3460,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3460,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "RAFM steel",
+    "type": "Material",
+    "quote": "Fusion reactor materials for the first wall and blanket must have high strength,\nbe radiation tolerant and be reduced activation (low post-use radioactivity),\nwhich has resulted in reduced activation ferritic/martensitic (RAFM) steels.",
+    "page": 1
+   },
+   {
+    "term": "Eurofer97",
+    "type": "Material",
+    "quote": "Eurofer97 RAFM steel with the nominal composition\nof Fe-0.11C-9Cr-1.1W-0.2V-0.07Ta-0.4Mn-0.25Si-0.01Ti was used as\nthe baseline.",
+    "page": 2
+   },
+   {
+    "term": "ODS-RAFM steel",
+    "type": "Material",
+    "quote": "For example, ODS\nsteels have high strength, but poor impact toughness, which is a pro-\nblem for fusion applications",
+    "page": 5
+   },
+   {
+    "term": "irradiation-induced embrittlement",
+    "type": "Phenomenon",
+    "quote": "The current steels suffer irradiation-induced hardening and embrittlement\nand are not adequate for planned commercial fusion reactors.",
+    "page": 1
+   },
+   {
+    "term": "strength-ductility trade-off",
+    "type": "Phenomenon",
+    "quote": "Therefore, as the yield stress is raised, tensile ductility\nand the ability to blunt a crack generally drops, which gives the well-\nknown strength-ductility trade-off.",
+    "page": 2
+   },
+   {
+    "term": "modified thermomechanical process",
+    "type": "Method",
+    "quote": "A modified thermomechanical manufacturing process was devel-\noped, shown schematically in Fig. 1, to provide a multi-scale ferrite/\nmartensite structure, expressly designed to give improved strength\nand ductility.",
+    "page": 2
+   },
+   {
+    "term": "deformation induced ferrite transformation",
+    "type": "Phenomenon",
+    "quote": "The steel was then rolled in Stage 2 at 950–900 °C, just above the\naustenite-to-ferrite transformation, in order to bring about Deforma-\ntion Induced Ferrite Transformation (DIFT)",
+    "page": 2
+   },
+   {
+    "term": "tempered martensite",
+    "type": "Phase",
+    "quote": "These can be distinguished from the tempered\nmartensite grains as the latter have an abundance of Low Angle Grain\nBoundaries (LAGBs, red lines) within each grain",
+    "page": 3
+   },
+   {
+    "term": "ferrite",
+    "type": "Phase",
+    "quote": "The ferrite phase is usually avoided due to the\nease with which it coarsens, however, we show that ferrite with a non-\nuniform grain size can in fact be used to enhance the damage tol-\nerance of the steel.",
+    "page": 2
+   },
+   {
+    "term": "(ti,v)c carbides",
+    "type": "Material",
+    "quote": "The population of ~15 nm diameter cubic\n(Ti, V)C intragranular carbides was found by SANS to make up 0.16%\nvolume fraction in the Stage 3 steel",
+    "page": 3
+   },
+   {
+    "term": "m23c6 carbides",
+    "type": "Material",
+    "quote": "Grain growth is retarded by the precipitation\nof M23C6 (M = Cr,Fe) carbides on the grain boundaries of γ3, γ4 and γ5.",
+    "page": 2
+   },
+   {
+    "term": "dislocation density",
+    "type": "Quantity",
+    "quote": "The modified process route induces an extremely\nhigh dislocation density throughout the microstructure.",
+    "page": 2
+   },
+   {
+    "term": "small-angle neutron scattering",
+    "type": "Diagnostic",
+    "quote": "Small-Angle Neutron Scattering (SANS) experiments have been\nundertaken for the measurement of the precipitation density, Fig. 3.",
+    "page": 3
+   },
+   {
+    "term": "electron backscatter diffraction",
+    "type": "Diagnostic",
+    "quote": "Microstructural observations were performed by electron backscatter\ndiffraction (EBSD), and transmission electron microscopy (TEM).",
+    "page": 8
+   },
+   {
+    "term": "transmission kikuchi diffraction",
+    "type": "Diagnostic",
+    "quote": "Figure 5 shows TKD maps from near the fracture surface (necked\nregion).",
+    "page": 5
+   },
+   {
+    "term": "yield strength",
+    "type": "Quantity",
+    "quote": "Both Stage 2 and Stage 3 samples had a higher yield\nstrength than the baseline Eurofer97 RAFM steel.",
+    "page": 4
+   },
+   {
+    "term": "total elongation",
+    "type": "Quantity",
+    "quote": "However, the total elongation for the Stage\n3 steel was a remarkable 49%, which far exceeds that found in current\nRAFM steels.",
+    "page": 7
+   },
+   {
+    "term": "bimodal grain structure",
+    "type": "Configuration",
+    "quote": "Recent work has shown in several metal systems that a bimodal\ngrain size can improve ductility without significantly impairing\nstrength.",
+    "page": 7
+   },
+   {
+    "term": "ashby-orowan model",
+    "type": "Model",
+    "quote": "The contribution of precipitation to the yield strength, ΔσP can be\ncalculated using the Ashby-Orowan model",
+    "page": 7
+   },
+   {
+    "term": "hall-petch relationship",
+    "type": "Model",
+    "quote": "The grain size contribution, (ΔσGB) is based on the Hall-Petch\nrelationship",
+    "page": 7
+   },
+   {
+    "term": "strain-free nanograins",
+    "type": "Phenomenon",
+    "quote": "New fine scale (<100 nm), strain-\nfree, ferrite grains appeared, first in the EBSD-Transmission\nKikuchi Diffraction (TKD) map",
+    "page": 5
+   },
+   {
+    "term": "planar slip",
+    "type": "Phenomenon",
+    "quote": "With continued increase\nin strain to 38%, two planar slip systems are observed within the net-\nwork cell structures",
+    "page": 5
+   },
+   {
+    "term": "voids",
+    "type": "Phenomenon",
+    "quote": "In Fig. 5a–c voids can be observed at both the ferrite/ferrite\nand ferrite/tempered martensite boundaries.",
+    "page": 5
+   },
+   {
+    "term": "Mantidplot",
+    "type": "Software",
+    "quote": "using the software Mantidplot75, as shown in Fig. 3a.",
+    "page": 8
+   },
+   {
+    "term": "SasView",
+    "type": "Software",
+    "quote": "Thus fv = 0.0016 was calculated using the SasView software76.",
+    "page": 9
+   },
+   {
+    "term": "ISIS Pulsed Neutron Source",
+    "type": "Device",
+    "quote": "Small-Angle neutron scattering (SANS) experiments were performed\non the Sans2d and ZOOM beamlines at the ISIS Pulsed Neutron Source\nUK70.",
+    "page": 8
+   }
+  ],
+  "relations": [
+   {
+    "subject": "deformation induced ferrite transformation",
+    "predicate": "NUCLEATES",
+    "object": "ferrite",
+    "quote": "This nucleates DIFT\nferrite grains (α1) on both the γ1 and γ2 grain boundaries.",
+    "page": 2
+   },
+   {
+    "subject": "dislocation density",
+    "predicate": "INDUCES",
+    "object": "(ti,v)c carbides",
+    "quote": "During heat\ntreatment the high dislocation density subsequently induces an\nextremely high number density of nanoscale precipitates",
+    "page": 2
+   },
+   {
+    "subject": "m23c6 carbides",
+    "predicate": "RETARDS",
+    "object": "grain growth",
+    "quote": "Grain growth is retarded by the precipitation\nof M23C6 (M = Cr,Fe) carbides on the grain boundaries of γ3, γ4 and γ5.",
+    "page": 2
+   },
+   {
+    "subject": "small-angle neutron scattering",
+    "predicate": "MEASURES",
+    "object": "(ti,v)c carbides",
+    "quote": "The population of ~15 nm diameter cubic\n(Ti, V)C intragranular carbides was found by SANS to make up 0.16%\nvolume fraction in the Stage 3 steel",
+    "page": 3
+   },
+   {
+    "subject": "(ti,v)c carbides",
+    "predicate": "PINS",
+    "object": "dislocation density",
+    "quote": "forming high number density of nanoscale MC carbides (~15 nm)\n(nominally, (Ti, V)C, see Supplementary Figs. 4 and 5) on and in the\nimmediate vicinity of these dislocations, effectively pinning the LEDS\nin place after Stage 3 processing",
+    "page": 3
+   },
+   {
+    "subject": "modified thermomechanical process",
+    "predicate": "INCREASES",
+    "object": "dislocation density",
+    "quote": "The modified process route induces an extremely\nhigh dislocation density throughout the microstructure.",
+    "page": 2
+   },
+   {
+    "subject": "bimodal grain structure",
+    "predicate": "IMPROVES",
+    "object": "ductility",
+    "quote": "Recent work has shown in several metal systems that a bimodal\ngrain size can improve ductility without significantly impairing\nstrength.",
+    "page": 7
+   },
+   {
+    "subject": "ferrite",
+    "predicate": "ENHANCES",
+    "object": "total elongation",
+    "quote": "The enhanced total ductility was believed to arise for\nthree reasons: (a) the presence of ferrite in the Stage 2 and Stage 3\nmaterials",
+    "page": 7
+   },
+   {
+    "subject": "voids",
+    "predicate": "LIMITS",
+    "object": "ductility",
+    "quote": "In conventional DP steels, voids form at stress concentrations at the marten-\nsite/ferrite interface, which ultimately limit ductility.",
+    "page": 7
+   },
+   {
+    "subject": "ODS-RAFM steel",
+    "predicate": "HAS_PROPERTY",
+    "object": "poor impact toughness",
+    "quote": "For example, ODS\nsteels have high strength, but poor impact toughness, which is a pro-\nblem for fusion applications",
+    "page": 5
+   },
+   {
+    "subject": "electron backscatter diffraction",
+    "predicate": "MEASURES",
+    "object": "tempered martensite",
+    "quote": "In Fig. 2a, e, the short\nchains of α4 necklace grains are observed using Electron Backscattered\nDiffraction (EBSD).",
+    "page": 3
+   },
+   {
+    "subject": "ashby-orowan model",
+    "predicate": "CALCULATES",
+    "object": "yield strength",
+    "quote": "The contribution of precipitation to the yield strength, ΔσP can be\ncalculated using the Ashby-Orowan model",
+    "page": 7
+   },
+   {
+    "subject": "SasView",
+    "predicate": "CALCULATES",
+    "object": "(ti,v)c carbides",
+    "quote": "Thus fv = 0.0016 was calculated using the SasView software76.",
+    "page": 9
+   },
+   {
+    "subject": "m23c6 carbides",
+    "predicate": "DEGRADES",
+    "object": "creep performance",
+    "quote": "This is sig-\nnificant, as these grain boundary carbides are believed to be deleter-\nious to creep performance55.",
+    "page": 3
+   }
+  ]
+ }
+}

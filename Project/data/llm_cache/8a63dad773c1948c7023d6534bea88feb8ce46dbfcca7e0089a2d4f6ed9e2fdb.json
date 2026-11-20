@@ -1,0 +1,273 @@
+{
+ "label": "extract_Baldwin_Doerner_2017_Hydrogen_isotope_transport",
+ "request_sha256": "8a63dad773c1948c7023d6534bea88feb8ce46dbfcca7e0089a2d4f6ed9e2fdb",
+ "response_id": "msg_011ChDZtmEZBv76kWyeUaPnA",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 20725,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 20725,
+    "model": null,
+    "output_tokens": 3134,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3134,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "tungsten",
+    "type": "Material",
+    "quote": "There is a growing consensus [1] that future nuclear fusion concepts reacting deuterium (D) with tritium (T) will be designed with tungsten (W) plasma-facing surfaces.",
+    "page": 2
+   },
+   {
+    "term": "reduced inventory effect",
+    "type": "Phenomenon",
+    "quote": "However, recent findings by Miyamoto et al [2], reveal a ‘reduced inventory’ effect in W, that is serendipitously caused by He implantation, meaning that the effect will be active during burning plasma operation.",
+    "page": 2
+   },
+   {
+    "term": "Pisces-A",
+    "type": "Device",
+    "quote": "Targets of Plansee W (99.97 w%), 20 mm in diameter and 1.2 mm thickness cut into half pieces, were exposed to D2 and He plasmas in the Pisces-A linear divertor plasma simulator [21].",
+    "page": 4
+   },
+   {
+    "term": "thermal desorption mass spectrometry",
+    "type": "Diagnostic",
+    "quote": "Tests are therefore conducted using sequences of comparable D2 and He plasma exposures of W targets, followed by analysis with thermal desorption mass spectrometry (TDS) and modeling of the TDS data with the Tmap-7 hydrogen transport code package.",
+    "page": 3
+   },
+   {
+    "term": "Tmap-7",
+    "type": "Software",
+    "quote": "The deuterium released from W targets during TDS analysis is modeled with the tritium migration and analysis program (Tmap-7) [24–26].",
+    "page": 4
+   },
+   {
+    "term": "he nanobubble layer",
+    "type": "Region",
+    "quote": "In plasma studies (incident He+ below 100 eV), near surface He nanobubble layers of ∼30 nm in thickness [11, 13, 15] are observed over a wide range of ion fluence and expo-sure temper­ature.",
+    "page": 3
+   },
+   {
+    "term": "permeation barrier",
+    "type": "Phenomenon",
+    "quote": "For outward transport, exper­imental shifting of the D release is found to be consistent with the He nanobubble layer acting as a permeation bar-rier.",
+    "page": 10
+   },
+   {
+    "term": "porosity",
+    "type": "Quantity",
+    "quote": "φ is referred to as the porosity.",
+    "page": 5
+   },
+   {
+    "term": "migration energy",
+    "type": "Quantity",
+    "quote": "where Em is the migration energy, Es is the solution enthalpy, and D0 and S0 are prefactors.",
+    "page": 5
+   },
+   {
+    "term": "diffusivity",
+    "type": "Quantity",
+    "quote": "The Arrhenius W-hydrogen isotope transport properties of diffusivity, D, and solubility, S, are taken from Frauenfelder [27], and the D-D2 surface recombination rate, kr, from Anderl et al [28].",
+    "page": 5
+   },
+   {
+    "term": "surface recombination rate",
+    "type": "Quantity",
+    "quote": "A further adjustment to the surface segment, that must be made computationally, is to the D-D2 surface recombination rate",
+    "page": 5
+   },
+   {
+    "term": "altered recycling",
+    "type": "Phenomenon",
+    "quote": "Altered recycling: a mechanism believed to be associ-ated with reduced hydrogen isotope uptake is increased recycling.",
+    "page": 3
+   },
+   {
+    "term": "altered transport",
+    "type": "Phenomenon",
+    "quote": "with altered transport, the otherwise usual hydrogen isotope uptake by the W surface is reduced due to the He nano-bubbles acting as a permeation barrier.",
+    "page": 3
+   },
+   {
+    "term": "implanted flux ratio",
+    "type": "Quantity",
+    "quote": "To simulate altered recycling, the simplest manipulation is to adjust the implanted ion flux ratio",
+    "page": 5
+   },
+   {
+    "term": "nuclear reaction analysis",
+    "type": "Diagnostic",
+    "quote": "The depth profile in figure 4(b) (full symbols) is measured by nuclear reaction analysis (NRA) for a different W target exposed under compa-rable plasma conditions [10]",
+    "page": 6
+   },
+   {
+    "term": "Langmuir probe",
+    "type": "Diagnostic",
+    "quote": "in the target region, as measured by a reciprocating Langmuir probe.",
+    "page": 4
+   },
+   {
+    "term": "residual-gas analyzer",
+    "type": "Diagnostic",
+    "quote": "The close proximity of D2 and He in mass neces-sitates the use of a high precision 0-6 u residual-gas analyzer (RGA) obtained from MKS Instruments.",
+    "page": 4
+   },
+   {
+    "term": "SRIM",
+    "type": "Software",
+    "quote": "had to be set well below the value expected for particle reflec-tion specified by the binary collision model SRIM [29].",
+    "page": 6
+   },
+   {
+    "term": "porosity and diffusion barrier model",
+    "type": "Model",
+    "quote": "On inspection, the model which includes porosity and a diffusion barrier influence gives the better agreement, but requires",
+    "page": 7
+   },
+   {
+    "term": "he void fraction",
+    "type": "Quantity",
+    "quote": "At ∼500 K, the typical nanobubble size is reported to be ∼1–2 nm, as inferred from x-ray scattering [13], and the measured He void fraction in the layer is ∼20% [16].",
+    "page": 3
+   },
+   {
+    "term": "annealing",
+    "type": "Method",
+    "quote": "Annealing to 1273 K led to a recovery in D perme-ability of target B-2*.",
+    "page": 10
+   },
+   {
+    "term": "deuterium",
+    "type": "Particle",
+    "quote": "with a view to studying the outward and inward transport of D across a He implanted surface, using thermal desorption mass spectrometry.",
+    "page": 2
+   },
+   {
+    "term": "tritium inventory",
+    "type": "Quantity",
+    "quote": "Fuel implant­ation and diffusion leads to a T inventory build up that negatively impacts both the fuel breeding efficiency of the reactor, and safety limits.",
+    "page": 2
+   }
+  ],
+  "relations": [
+   {
+    "subject": "he implantation",
+    "predicate": "CAUSES",
+    "object": "reduced inventory effect",
+    "quote": "reveal a ‘reduced inventory’ effect in W, that is serendipitously caused by He implantation",
+    "page": 2
+   },
+   {
+    "subject": "tritium inventory",
+    "predicate": "LIMITS",
+    "object": "fuel breeding efficiency",
+    "quote": "Fuel implant­ation and diffusion leads to a T inventory build up that negatively impacts both the fuel breeding efficiency of the reactor, and safety limits.",
+    "page": 2
+   },
+   {
+    "subject": "Langmuir probe",
+    "predicate": "MEASURES",
+    "object": "electron density",
+    "quote": "in the target region, as measured by a reciprocating Langmuir probe.",
+    "page": 4
+   },
+   {
+    "subject": "Tmap-7",
+    "predicate": "SIMULATES",
+    "object": "thermal desorption mass spectrometry",
+    "quote": "A dual segment (surface-30 nm, bulk) W Tmap-7 model is developed, that simulates both plasma exposure and thermal desorption.",
+    "page": 2
+   },
+   {
+    "subject": "he nanobubble layer",
+    "predicate": "ACTS_AS",
+    "object": "permeation barrier",
+    "quote": "For outward transport, exper­imental shifting of the D release is found to be consistent with the He nanobubble layer acting as a permeation bar-rier.",
+    "page": 10
+   },
+   {
+    "subject": "porosity and diffusion barrier model",
+    "predicate": "PREDICTS",
+    "object": "reduced inventory effect",
+    "quote": "For inward transport cases, the same changes to the permeation properties of the near surface are found to predict the reduced inventory effect and the shallow D depth profiles seen experimentally.",
+    "page": 11
+   },
+   {
+    "subject": "nuclear reaction analysis",
+    "predicate": "MEASURES",
+    "object": "d depth profile",
+    "quote": "The depth profile in figure 4(b) (full symbols) is measured by nuclear reaction analysis (NRA) for a different W target exposed under compa-rable plasma conditions [10]",
+    "page": 6
+   },
+   {
+    "subject": "annealing",
+    "predicate": "RECOVERS",
+    "object": "d permeability",
+    "quote": "Annealing to 1273 K led to a recovery in D perme-ability of target B-2*.",
+    "page": 10
+   },
+   {
+    "subject": "altered transport",
+    "predicate": "CONTRIBUTES_TO",
+    "object": "reduced inventory effect",
+    "quote": "both mechanisms of altered transport and altered recycling are thought to contribute to the He induced reduced hydrogen isotope retention effect in W.",
+    "page": 11
+   },
+   {
+    "subject": "altered recycling",
+    "predicate": "CONTRIBUTES_TO",
+    "object": "reduced inventory effect",
+    "quote": "both mechanisms of altered transport and altered recycling are thought to contribute to the He induced reduced hydrogen isotope retention effect in W.",
+    "page": 11
+   },
+   {
+    "subject": "porosity",
+    "predicate": "REDUCES",
+    "object": "diffusivity",
+    "quote": "The effect on diffusivity is considered by taking into account the reduced diffusive area caused by the void fraction, as well as the tortuous path that must be taken for diffu-sion around voids.",
+    "page": 3
+   },
+   {
+    "subject": "porosity and diffusion barrier model",
+    "predicate": "EVALUATED_ON",
+    "object": "thermal desorption mass spectrometry",
+    "quote": "if increased diffusional migration energy (diffusion barrier) is assumed, the simulated outward transport of D (dashed line), figure 6(b), agrees with the TDS data for an increase over the Frauenfelder [27] value of 0.39 eV, by a factor of 1.41.",
+    "page": 7
+   },
+   {
+    "subject": "he removal",
+    "predicate": "WEAKENS",
+    "object": "permeation barrier",
+    "quote": "This recovery, caused by the removal of some fraction of the trapped He in the near surface, is sug-gested by model as due to a weakening of the permeation bar-rier",
+    "page": 10
+   }
+  ]
+ }
+}

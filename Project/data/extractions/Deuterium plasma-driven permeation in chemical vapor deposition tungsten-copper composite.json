@@ -1,0 +1,222 @@
+{
+ "paper": "Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite.pdf",
+ "entities": [
+  {
+   "term": "plasma-driven permeation",
+   "type": "Method",
+   "quote": "In laboratory settings, HI permeation is typically invest- igated using ion-driven permeation, gas-driven permeation (GDP) and plasma-driven permeation (PDP).",
+   "page": 3
+  },
+  {
+   "term": "CVD-W/Cu composite",
+   "type": "Material",
+   "quote": "CVD-W/Cu was produced using CVD, which has advantages of high pur- ity, high density, excellent thermal conductivity, and pre- ferred orientation along <001>.",
+   "page": 4
+  },
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "Tungsten (W) is considered as the most probable plasma-facing material [1\u20134] due to its high melting point, high sputtering threshold and low fuel invent- ory.",
+   "page": 3
+  },
+  {
+   "term": "CuCrZr",
+   "type": "Material",
+   "quote": "Copper\u2013chromium\u2013zirconium (CuCrZr) alloy is com- monly selected as the heat-sink material due to its high ductil- ity and favorable thermal conductivity [5, 6].",
+   "page": 3
+  },
+  {
+   "term": "copper interlayer",
+   "type": "Component",
+   "quote": "To mitigate the high mechanical stress between W and CuCrZr, a copper (Cu) interlayer is employed [7].",
+   "page": 3
+  },
+  {
+   "term": "plasma-facing components",
+   "type": "Component",
+   "quote": "For future fusion devices, the design of robust plasma-facing components (PFCs) is essential.",
+   "page": 3
+  },
+  {
+   "term": "PREFACE",
+   "type": "Device",
+   "quote": "PDP experiments were carried out in the PREFACE facility at the Institute of Plasma Physics, Chinese Academy of Sciences [6].",
+   "page": 4
+  },
+  {
+   "term": "quadrupole mass-spectrometer",
+   "type": "Diagnostic",
+   "quote": "the downstream side was connected to a quadrupole mass-spectrometer (QMS) for detecting the permeation flux.",
+   "page": 4
+  },
+  {
+   "term": "energy dispersive spectrometer",
+   "type": "Diagnostic",
+   "quote": "The distribution of W and Cu near the CVD-W/Cu interface was assessed using EDS with 20 keV electrons at Beihang University.",
+   "page": 4
+  },
+  {
+   "term": "TMAP",
+   "type": "Software",
+   "quote": "The rate equation code TMAP [18] was used to simulate D permeation in samples.",
+   "page": 4
+  },
+  {
+   "term": "VASP",
+   "type": "Software",
+   "quote": "a typical W(110)/Cu(111) interface structure is fabricated in DFT calculations, using the Vienna ab ini- tio Simulation Package (VASP)17.",
+   "page": 4
+  },
+  {
+   "term": "density functional theory",
+   "type": "Method",
+   "quote": "Density functional theory calculations confirmed that the presence of Cu in W could reduce the",
+   "page": 2
+  },
+  {
+   "term": "steady state permeation flux",
+   "type": "Quantity",
+   "quote": "The steady state permeation flux in the three materials increases gradually with the increasing temperature.",
+   "page": 6
+  },
+  {
+   "term": "effective diffusion coefficient",
+   "type": "Quantity",
+   "quote": "The effective D diffusion coefficient of CVD-W was found to be higher than that of rolled W, likely due to the grain boundaries serving as high-diffusivity pathways for D diffusion.",
+   "page": 2
+  },
+  {
+   "term": "surface recombination coefficient",
+   "type": "Quantity",
+   "quote": "Kr1 is the front surface recombination coefficient, D is the diffusion coefficient and L is the sample thickness.",
+   "page": 7
+  },
+  {
+   "term": "hydrogen isotope solution energy",
+   "type": "Quantity",
+   "quote": "The solution energy of D in segment2 was determined to be 0.6 eV.",
+   "page": 7
+  },
+  {
+   "term": "cu-entry region",
+   "type": "Region",
+   "quote": "Energy dis- persive spectrometer (EDS) measurements showed a \u223c65 \u03bcm entry length of Cu in the CVD-W layer at the interface in the CVD-W/Cu composite.",
+   "page": 3
+  },
+  {
+   "term": "grain boundaries",
+   "type": "Component",
+   "quote": "grain boundaries normal to the exposure surface could serve as fast diffusion paths, facilitating higher D diffusion rates.",
+   "page": 6
+  },
+  {
+   "term": "rd-regime",
+   "type": "Regime",
+   "quote": "recombination-limited HI release from the upstream surface and diffusion-limited release from the down- stream surface (RD-regime)",
+   "page": 6
+  },
+  {
+   "term": "deuterium accumulation",
+   "type": "Phenomenon",
+   "quote": "The substantial D accumu- lation in segment2 drives more D atoms diffusing into the Cu layer, thereby enhancing the permeation flux in W/Cu com- posite compared to bare Cu.",
+   "page": 7
+  },
+  {
+   "term": "modified analytical solution",
+   "type": "Model",
+   "quote": "According to the modified analytical solution, the steady state permeation flux in multi-layer mater- ials can be rapidly evaluated",
+   "page": 10
+  },
+  {
+   "term": "rolled tungsten",
+   "type": "Material",
+   "quote": "Moreover, the effective D diffusion coefficient of CVD-W is higher than that of rolled W.",
+   "page": 6
+  },
+  {
+   "term": "tritium release into coolant",
+   "type": "Phenomenon",
+   "quote": "But the enhanced permeation flux through Cu is not favorable considering tritium release into the coolant.",
+   "page": 10
+  }
+ ],
+ "relations": [
+  {
+   "subject": "grain boundaries",
+   "predicate": "INCREASES",
+   "object": "effective diffusion coefficient",
+   "quote": "This is likely due to the typical columnar grain structure of CVD-W, where grain boundaries normal to the exposure surface could serve as fast diffusion paths, facilitating higher D diffusion rates.",
+   "page": 6
+  },
+  {
+   "subject": "cu-entry region",
+   "predicate": "REDUCES",
+   "object": "hydrogen isotope solution energy",
+   "quote": "DFT calculation confirms that the pres- ence of Cu in W could reduce the HI solution energy in W.",
+   "page": 10
+  },
+  {
+   "subject": "deuterium accumulation",
+   "predicate": "ENHANCES",
+   "object": "steady state permeation flux",
+   "quote": "The substantial D accumu- lation in segment2 drives more D atoms diffusing into the Cu layer, thereby enhancing the permeation flux in W/Cu com- posite compared to bare Cu.",
+   "page": 7
+  },
+  {
+   "subject": "deuterium accumulation",
+   "predicate": "EXTENDS",
+   "object": "time to steady state",
+   "quote": "Moreover, the accumulation of D atoms in segment2 extends the time required for W/Cu com- posite to reach steady state.",
+   "page": 7
+  },
+  {
+   "subject": "TMAP",
+   "predicate": "SIMULATES",
+   "object": "plasma-driven permeation",
+   "quote": "PDP experiments at the temperature of 741 K were simulated using the rate equation modeling code TMAP.",
+   "page": 7
+  },
+  {
+   "subject": "quadrupole mass-spectrometer",
+   "predicate": "MEASURES",
+   "object": "steady state permeation flux",
+   "quote": "the downstream side was connected to a quadrupole mass-spectrometer (QMS) for detecting the permeation flux.",
+   "page": 4
+  },
+  {
+   "subject": "density functional theory",
+   "predicate": "CALCULATES",
+   "object": "hydrogen isotope solution energy",
+   "quote": "H solution energies in the W/Cu composite were calculated using DFT.",
+   "page": 9
+  },
+  {
+   "subject": "copper interlayer",
+   "predicate": "MITIGATES",
+   "object": "mechanical stress",
+   "quote": "To mitigate the high mechanical stress between W and CuCrZr, a copper (Cu) interlayer is employed [7].",
+   "page": 3
+  },
+  {
+   "subject": "plasma-driven permeation",
+   "predicate": "EVALUATED_ON",
+   "object": "PREFACE",
+   "quote": "PDP experiments were carried out in the PREFACE facility at the Institute of Plasma Physics, Chinese Academy of Sciences [6].",
+   "page": 4
+  },
+  {
+   "subject": "modified analytical solution",
+   "predicate": "PREDICTS",
+   "object": "steady state permeation flux",
+   "quote": "According to the modified analytical solution, the steady state permeation flux in multi-layer mater- ials can be rapidly evaluated",
+   "page": 10
+  },
+  {
+   "subject": "energy dispersive spectrometer",
+   "predicate": "MEASURES",
+   "object": "cu-entry region",
+   "quote": "Energy dis- persive spectrometer (EDS) measurements showed a \u223c65 \u03bcm entry length of Cu in the CVD-W layer at the interface in the CVD-W/Cu composite.",
+   "page": 3
+  }
+ ]
+}

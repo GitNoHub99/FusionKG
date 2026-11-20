@@ -1,0 +1,254 @@
+{
+ "paper": "Simon_2025_TMAP8_manuscript.pdf",
+ "entities": [
+  {
+   "term": "TMAP8",
+   "type": "Software",
+   "quote": "This paper presents the Tritium Migration Analysis Program, Version 8 (TMAP8), an open-source, MOOSE-based application developed to provide state-of-the-art tritium transport and fuel cycle modeling capabilities.",
+   "page": 4
+  },
+  {
+   "term": "MOOSE",
+   "type": "Software",
+   "quote": "MOOSE is an open source framework developed primarily by INL with contributions from many institutions worldwide [13].",
+   "page": 5
+  },
+  {
+   "term": "TMAP4",
+   "type": "Software",
+   "quote": "TMAP4 enabled tritium permeation and heat conduction modeling in one-dimensional (1D) domains with one trapping site population",
+   "page": 4
+  },
+  {
+   "term": "TMAP7",
+   "type": "Software",
+   "quote": "TMAP7 expanded these capabilities by enabling three different trapping site populations to be modeled (instead of one)",
+   "page": 4
+  },
+  {
+   "term": "FENIX",
+   "type": "Software",
+   "quote": "Recently, TMAP8 was added to the MOOSE-based Fusion ENergy Integrated multiphys-X (FENIX) application, which is a fully integrated multi-physics application designed to perform high fidelity modeling of fusion systems [24,43].",
+   "page": 5
+  },
+  {
+   "term": "stochastic tools module",
+   "type": "Software",
+   "quote": "The STM is under constant development but already en-ables parameter study, sensitivity analysis, parameter calibration, sur-rogate modeling, uncertainty quantification (UQ) (including Bayesian inference), and deep reinforcement learning.",
+   "page": 5
+  },
+  {
+   "term": "tritium",
+   "type": "Particle",
+   "quote": "As a radioactive hydrogen isotope, tracking tritium is one of the main focuses of fusion safety assess-ments [1].",
+   "page": 4
+  },
+  {
+   "term": "method of manufactured solutions",
+   "type": "Method",
+   "quote": "The MMS approach is especially powerful when the case is too complex to derive an analytical solution.",
+   "page": 7
+  },
+  {
+   "term": "finite element method",
+   "type": "Method",
+   "quote": "TMAP8 uses the finite element method implemented in MOOSE to solve the partial different equations (PDEs) governing tritium trans-port.",
+   "page": 7
+  },
+  {
+   "term": "preconditioned jfnk solver",
+   "type": "Method",
+   "quote": "This solver often appropriately balances accuracy and costs for tritium transport applications.",
+   "page": 7
+  },
+  {
+   "term": "root mean square percentage error",
+   "type": "Quantity",
+   "quote": "A low RMSPE value signifies a high degree of accuracy.",
+   "page": 8
+  },
+  {
+   "term": "silicon carbide",
+   "type": "Material",
+   "quote": "This verification case consists of an enclosure containing a finite concentration of atoms, which thermally diffuse through a silicon carbide (SiC) layer over time.",
+   "page": 7
+  },
+  {
+   "term": "breakthrough time",
+   "type": "Quantity",
+   "quote": "The breakthrough time is defined as the intersection of the steepest tangent to the diffusion transient with the time axis",
+   "page": 10
+  },
+  {
+   "term": "effective diffusivity",
+   "type": "Quantity",
+   "quote": "to account for the fact that trapping leads to slower transport.",
+   "page": 11
+  },
+  {
+   "term": "trapping",
+   "type": "Phenomenon",
+   "quote": "In the deep-trapping limit, ζ≈Cf∕CT0, and no permeation occurs until essentially all the traps have been filled.",
+   "page": 11
+  },
+  {
+   "term": "permeation",
+   "type": "Phenomenon",
+   "quote": "This verification problem exercises TMAP8’s ability to accurately model permeation through a membrane with a constant source.",
+   "page": 10
+  },
+  {
+   "term": "primary candidate alloy",
+   "type": "Material",
+   "quote": "describes an ion implantation experiment on a modified 316 stainless steel called Primary Candidate Alloy (PCA).",
+   "page": 17
+  },
+  {
+   "term": "beryllium",
+   "type": "Material",
+   "quote": "R.G. Macaulay-Newcombe et al. conducted thermal absorption and desorption experiments, as well as implantation exper-iments, on wafers of polished beryllium [60].",
+   "page": 18
+  },
+  {
+   "term": "beryllium oxide",
+   "type": "Material",
+   "quote": "The first segment is the beryllium oxide (BeO) film, which is modeled using 18 elements, each 1 nm in length.",
+   "page": 19
+  },
+  {
+   "term": "thermal desorption",
+   "type": "Diagnostic",
+   "quote": "This problem is then restarted with different model parameters (see Table 6) to simulate thermal desorption in a 1 × 10−3 Pa environment that begins at 300 K and goes to 1073 K at 3 K/min.",
+   "page": 19
+  },
+  {
+   "term": "subset simulation",
+   "type": "Method",
+   "quote": "Subset simulation is a stochastic optimization algorithm that iteratively proposes Markov chain samples to maximize the objective function [67].",
+   "page": 20
+  },
+  {
+   "term": "tritiated water",
+   "type": "Material",
+   "quote": "Several phenomena are taking place and need to be captured in the model to determine the concentrations of elemental tritium (i.e., T2 and HT), tritiated water (i.e., HTO), and water (i.e., H2O).",
+   "page": 21
+  },
+  {
+   "term": "tritium fuel cycle",
+   "type": "System",
+   "quote": "TMAP8 has the capacity to model the tritium fuel cycle on a system level.",
+   "page": 22
+  },
+  {
+   "term": "tritium breeding ratio",
+   "type": "Quantity",
+   "quote": "the tritium breeding ratio Λis set to 1.9247 by trial-and-error.",
+   "page": 23
+  },
+  {
+   "term": "recombination",
+   "type": "Phenomenon",
+   "quote": "Second, the deuterium recombines into gas on both sides of the PCA sample.",
+   "page": 18
+  },
+  {
+   "term": "ion implantation",
+   "type": "Phenomenon",
+   "quote": "It is exposed to a deuterium ion beam on the left side (also called the upstream side of the sample).",
+   "page": 17
+  }
+ ],
+ "relations": [
+  {
+   "subject": "TMAP8",
+   "predicate": "BASED_ON",
+   "object": "MOOSE",
+   "quote": "INL is developing a new version of TMAP",
+   "page": 4
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "USES",
+   "object": "finite element method",
+   "quote": "TMAP8 uses the finite element method implemented in MOOSE to solve the partial different equations (PDEs) governing tritium trans-port.",
+   "page": 7
+  },
+  {
+   "subject": "TMAP7",
+   "predicate": "EXTENDS",
+   "object": "TMAP4",
+   "quote": "TMAP7 expanded these capabilities by enabling three different trapping site populations to be modeled (instead of one)",
+   "page": 4
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "INTEGRATED_IN",
+   "object": "FENIX",
+   "quote": "Recently, TMAP8 was added to the MOOSE-based Fusion ENergy Integrated multiphys-X (FENIX) application",
+   "page": 5
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "INHERITS",
+   "object": "stochastic tools module",
+   "quote": "Beyond coupling with other physics modules and MOOSE-based applications, TMAP8 inherits the stochastic tools module (STM) from MOOSE [44].",
+   "page": 5
+  },
+  {
+   "subject": "trapping",
+   "predicate": "REDUCES",
+   "object": "effective diffusivity",
+   "quote": "to account for the fact that trapping leads to slower transport.",
+   "page": 11
+  },
+  {
+   "subject": "method of manufactured solutions",
+   "predicate": "VERIFIES",
+   "object": "TMAP8",
+   "quote": "This therefore verifies the proper implementation of the diffusion and multi-trapping capabilities.",
+   "page": 13
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "SIMULATES",
+   "object": "tritium fuel cycle",
+   "quote": "TMAP8 has the capacity to model the tritium fuel cycle on a system level.",
+   "page": 22
+  },
+  {
+   "subject": "subset simulation",
+   "predicate": "REDUCES",
+   "object": "root mean square percentage error",
+   "quote": "It is also shown in Fig. 22 that the RMSPE decreases to 8.85% after calibration, resulting in significantly improved agreement with the experimental data.",
+   "page": 20
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "SIMULATES",
+   "object": "ion implantation",
+   "quote": "In this case, TMAP8 simulates a 1D domain to represent the deuterium implantation, diffusion, and recombination.",
+   "page": 18
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "SIMULATES",
+   "object": "permeation",
+   "quote": "This verification problem exercises TMAP8’s ability to accurately model permeation through a membrane with a constant source.",
+   "page": 10
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "EVALUATED_ON",
+   "object": "thermal desorption",
+   "quote": "Fig. 22 compares the TMAP8 calculation with experimental data during the desorption process.",
+   "page": 20
+  },
+  {
+   "subject": "TMAP8",
+   "predicate": "EVALUATED_ON",
+   "object": "silicon carbide",
+   "quote": "Diffusion of tritium through a semi-infinite SiC layer is modeled with a constant source located on one boundary.",
+   "page": 9
+  }
+ ]
+}

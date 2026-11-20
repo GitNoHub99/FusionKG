@@ -1,0 +1,304 @@
+{
+ "label": "extract_Behavior of tungsten under irradiation and plasma interaction",
+ "request_sha256": "6d9de16423920abe85d835aa05d46b330e1756b0a7141816c9b2bb705ed02afd",
+ "response_id": "msg_011ChDZtmatNjV6yb3K1szVf",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 108291,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 108291,
+    "model": null,
+    "output_tokens": 3268,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3268,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "tungsten",
+    "type": "Material",
+    "quote": "Tungsten is a body-centered cubic lattice structured transition\nmetal with unique properties.",
+    "page": 2
+   },
+   {
+    "term": "ITER",
+    "type": "Device",
+    "quote": "During this period the decision has been taken to use tungsten as the\narmor material for one of the main in-vessel components, the\nwater-cooled divertor",
+    "page": 6
+   },
+   {
+    "term": "neutron irradiation",
+    "type": "Phenomenon",
+    "quote": "Neutron irradiation of\ntungsten is well known to cause an increase in hardness and loss of\nductility (embrittlement) of the material [531].",
+    "page": 22
+   },
+   {
+    "term": "ductile-to-brittle transition temperature",
+    "type": "Quantity",
+    "quote": "One of the main draw-backs of tungsten for most structural, but\nalso many functional applications, is its severe brittleness with\nrather high ductile-to-brittle transition temperatures (DBTT).",
+    "page": 7
+   },
+   {
+    "term": "rhenium transmutation",
+    "type": "Phenomenon",
+    "quote": "Since the cross-section for Re\ntransmutation is much higher for low energy neutrons, the\nobserved hardening is significantly lower in specimens that were\nirradiated in a fast reactor.",
+    "page": 10
+   },
+   {
+    "term": "void swelling",
+    "type": "Phenomenon",
+    "quote": "For irradiation at higher temperatures, where\nvacancies are mobile and voids grow, an increase in volume by void\nformation can also occur. This is called void swelling.",
+    "page": 9
+   },
+   {
+    "term": "edge localized mode",
+    "type": "Event",
+    "quote": "ELMs (edge localized modes) are expected during normal\noperation and are so-called off-normal events.",
+    "page": 23
+   },
+   {
+    "term": "plasma disruption",
+    "type": "Event",
+    "quote": "Beside ELMs, several less frequent (103) off-normal events\nsuch as plasma disruptions (30 MJ m2 in 1e10 ms), vertical\ndisplacement events",
+    "page": 23
+   },
+   {
+    "term": "vertical displacement event",
+    "type": "Event",
+    "quote": "vertical\ndisplacement events (VDEs, 60 MJ m2 in 100e300 ms)",
+    "page": 23
+   },
+   {
+    "term": "runaway electrons",
+    "type": "Particle",
+    "quote": "runaway electrons (50 MJ m2 in <50 ms) might also occur",
+    "page": 23
+   },
+   {
+    "term": "nano-fiber",
+    "type": "Phenomenon",
+    "quote": "Formation of nano-fibers is a universal phenomenon observed\nin any linear plasma device.",
+    "page": 15
+   },
+   {
+    "term": "helium bubbles",
+    "type": "Phenomenon",
+    "quote": "Surface morphology changes start from this He\ncluster formation in tungsten.",
+    "page": 13
+   },
+   {
+    "term": "unipolar arcing",
+    "type": "Phenomenon",
+    "quote": "Kajita et al. pointed out that unipolar arcing can be easily initiated\non nano-fibers [577,583].",
+    "page": 16
+   },
+   {
+    "term": "hydrogen isotope retention",
+    "type": "Phenomenon",
+    "quote": "Hydrogen isotope retention in tungsten is an important safety\nissue in the design of future fusion reactors.",
+    "page": 26
+   },
+   {
+    "term": "blister formation",
+    "type": "Phenomenon",
+    "quote": "The peak in retention is correlated to the empirical observation\nof blister formation in the tungsten surface.",
+    "page": 19
+   },
+   {
+    "term": "sputtering",
+    "type": "Phenomenon",
+    "quote": "indi-\ncating presence of sputtering thresholds at normal incidence of 230\neV for D and 120 eV for He for the case of tungsten",
+    "page": 12
+   },
+   {
+    "term": "recrystallization",
+    "type": "Phenomenon",
+    "quote": "Recrystallization is a time and temperature\ndependent process that strongly modifies the microstructure and\nmechanical properties of the material.",
+    "page": 25
+   },
+   {
+    "term": "thermal conductivity",
+    "type": "Quantity",
+    "quote": "The thermal conductivity of helium plasma\nexposed tungsten, where the thin layer of helium nano-bubbles\nform within the top ~20 nm of the surface, showed a factor of\n10e20 drop [638]",
+    "page": 22
+   },
+   {
+    "term": "divertor",
+    "type": "Component",
+    "quote": "Based on current tokamak designs, the most se-\nvere environmental conditions a PFM has to withstand during\nnormal operation are in the divertor region.",
+    "page": 22
+   },
+   {
+    "term": "heat flux factor",
+    "type": "Quantity",
+    "quote": "FHF is directly proportional to\nthe temperature increase at the surface during the transient event.",
+    "page": 23
+   },
+   {
+    "term": "fatigue cracks",
+    "type": "Phenomenon",
+    "quote": "Fatigue cracks are caused by the weakening of a material by\nrepeatedly applied loads and by the accumulation of defects like\ndislocations.",
+    "page": 24
+   },
+   {
+    "term": "PISCES",
+    "type": "Device",
+    "quote": "The nature of the growth of nano-fibers at a He flux of\n(4e6)  1022 m2 s1 at 1120 K in PISCES is revealed by the SEM\nimages",
+    "page": 14
+   },
+   {
+    "term": "Alcator C-Mod",
+    "type": "Device",
+    "quote": "The Alcator C-Mod group tried to produce He induced structures\non wall materials [557,570].",
+    "page": 15
+   },
+   {
+    "term": "HFIR",
+    "type": "Device",
+    "quote": "Neutron irradiation experiments using HFIR were con-\nducted\nin\nORNL",
+    "page": 11
+   },
+   {
+    "term": "transmission electron microscopy",
+    "type": "Diagnostic",
+    "quote": "Since the 1960s, transmission electron microscopes (TEM)\nwere used to characterize defect clusters",
+    "page": 9
+   },
+   {
+    "term": "field ion microscopy",
+    "type": "Diagnostic",
+    "quote": "The point defect and defect cluster images in metals could be\ndirectly observed using field ion microscopy (FIM).",
+    "page": 9
+   },
+   {
+    "term": "irradiation hardening",
+    "type": "Phenomenon",
+    "quote": "It can be clearly\nseen that the hardening depends not only on the neutron fluence,\nbut also on the neutron spectrum.",
+    "page": 10
+   }
+  ],
+  "relations": [
+   {
+    "subject": "neutron irradiation",
+    "predicate": "CAUSES",
+    "object": "irradiation hardening",
+    "quote": "Neutron irradiation of\ntungsten is well known to cause an increase in hardness and loss of\nductility (embrittlement) of the material [531].",
+    "page": 22
+   },
+   {
+    "subject": "rhenium transmutation",
+    "predicate": "INCREASES",
+    "object": "irradiation hardening",
+    "quote": "Transmutation of tungsten into rhenium also\nincreases the hardness.",
+    "page": 22
+   },
+   {
+    "subject": "edge localized mode",
+    "predicate": "TRIGGERS",
+    "object": "unipolar arcing",
+    "quote": "This result\nsuggests that nano-fibers could significantly change the ignition\nproperty of arcing and that ELMs could become a trigger of unipolar\narcing",
+    "page": 17
+   },
+   {
+    "subject": "helium bubbles",
+    "predicate": "REDUCES",
+    "object": "hydrogen isotope retention",
+    "quote": "Recent experiments in a\nplasma device determined that the primary mechanism respon-\nsible for the retention reduction was altered diffusion of deuterium\nin tungsten in the presence of helium-filled bubbles [620].",
+    "page": 20
+   },
+   {
+    "subject": "blister formation",
+    "predicate": "CORRELATES_WITH",
+    "object": "hydrogen isotope retention",
+    "quote": "The peak in retention is correlated to the empirical observation\nof blister formation in the tungsten surface.",
+    "page": 19
+   },
+   {
+    "subject": "helium bubbles",
+    "predicate": "REDUCES",
+    "object": "thermal conductivity",
+    "quote": "He-induced\nbubble formation directly below the surface reduces the thermal\nconductivity and can result in higher surface temperatures.",
+    "page": 25
+   },
+   {
+    "subject": "recrystallization",
+    "predicate": "REDUCES",
+    "object": "thermal conductivity",
+    "quote": "The reduction of mechanical\nstrength and softening due to recrystallization deplete the thermal\nfatigue resistance of the material",
+    "page": 25
+   },
+   {
+    "subject": "neutron irradiation",
+    "predicate": "INCREASES",
+    "object": "ductile-to-brittle transition temperature",
+    "quote": "Steichen observed an increase in the W yield stress, a decrease in\nthe elongation, and an increase in DBTT after neutron irradiation",
+    "page": 10
+   },
+   {
+    "subject": "rhenium transmutation",
+    "predicate": "REDUCES",
+    "object": "void swelling",
+    "quote": "demonstrated that size and number densities of\nthe formed voids decreased owing to the addition of Re",
+    "page": 10
+   },
+   {
+    "subject": "Alcator C-Mod",
+    "predicate": "PRODUCES",
+    "object": "nano-fiber",
+    "quote": "Nano-fibers were fully formed on the tungsten probe surface\nexposed to heat fluxes of 30e40 MW/m2, see Fig. 17.",
+    "page": 15
+   },
+   {
+    "subject": "nano-fiber",
+    "predicate": "REDUCES",
+    "object": "sputtering",
+    "quote": "The ion energy dependence is similar for Ysmooth and Yfuzzy with the\nratio, Yfuzzy/Ysmooth, of 0.15e0.2.",
+    "page": 16
+   },
+   {
+    "subject": "edge localized mode",
+    "predicate": "CAUSES",
+    "object": "recrystallization",
+    "quote": "recrystallization and grain growth of a large near surface zone oc-\ncurs during transient heating due to the high repetition rates and\nlarge number of events",
+    "page": 25
+   },
+   {
+    "subject": "helium bubbles",
+    "predicate": "PRECEDES",
+    "object": "nano-fiber",
+    "quote": "Initially, many nanometer sized helium bubbles are\nformed on the surface.",
+    "page": 14
+   },
+   {
+    "subject": "transmission electron microscopy",
+    "predicate": "MEASURES",
+    "object": "helium bubbles",
+    "quote": "Subsequent measurements, utilizing TEM analysis of the surface\ncross-section, revealed the near surface contained a dense array of\nnanometer scale bubbles",
+    "page": 20
+   }
+  ]
+ }
+}

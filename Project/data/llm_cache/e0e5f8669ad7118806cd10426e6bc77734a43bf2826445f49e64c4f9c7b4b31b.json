@@ -1,0 +1,286 @@
+{
+ "label": "extract_Spangher_2025_DisruptionBench",
+ "request_sha256": "e0e5f8669ad7118806cd10426e6bc77734a43bf2826445f49e64c4f9c7b4b31b",
+ "response_id": "msg_011ChDa6MhYaA5eEF8cb6wGo",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 49269,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 49269,
+    "model": null,
+    "output_tokens": 2898,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 2898,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "plasma disruption",
+    "type": "Event",
+    "quote": "Disruptions are sudden events that lead to a complete loss of plasma confinement, posing a serious threat to the integrity of the reactor due to forces and heat loads on the tokamak components.",
+    "page": 1
+   },
+   {
+    "term": "DisruptionBench",
+    "type": "Software",
+    "quote": "we present DisruptionBench, a new benchmarking platform designed to standardize how ML-driven disruption prediction systems are trained and evaluated on multi-machine data.",
+    "page": 1
+   },
+   {
+    "term": "Alcator C-Mod",
+    "type": "Device",
+    "quote": "Alcator C-Mod is considered the hardest machine in our dataset to test on.",
+    "page": 5
+   },
+   {
+    "term": "DIII-D",
+    "type": "Device",
+    "quote": "DIII-D as a machine is structurally similar to EAST: it has similar size, magnetic fields, wall composition and currents.",
+    "page": 4
+   },
+   {
+    "term": "EAST",
+    "type": "Device",
+    "quote": "EAST is a superconducting machine, meaning that it is composed of superconducting magnets [54].",
+    "page": 4
+   },
+   {
+    "term": "random forest",
+    "type": "Model",
+    "quote": "The main limitation of the RF is that the model can only consider a single instant at a time.",
+    "page": 16
+   },
+   {
+    "term": "hybrid deep learner",
+    "type": "Model",
+    "quote": "The Hybrid Deep Learning (HDL) architecture described in ref. [2] was used as a starting point (here HDL(1) ), and some improvements were made to boost its performance.",
+    "page": 11
+   },
+   {
+    "term": "GPT-2",
+    "type": "Model",
+    "quote": "a transformer-based model inspired by GPT-2, capable of learning long-range temporal dependencies through self-attention",
+    "page": 1
+   },
+   {
+    "term": "continuous convolutional neural network",
+    "type": "Model",
+    "quote": "Continuous CNNs are a variation of the CNN that learns the parameters of a continuous function in order to create a continuous filter space which it then discretizes to use in the conventional CNN machinery.",
+    "page": 12
+   },
+   {
+    "term": "disruption mitigation system",
+    "type": "System",
+    "quote": "40 ms is the minimum amount of time for a dis- ruption mitigation system to activate as required by ITER [45] and is used in other disruption studies [2].",
+    "page": 8
+   },
+   {
+    "term": "disruptivity",
+    "type": "Quantity",
+    "quote": "Disruptivity is defined as the probability of the discharge ending in a disruption sometime in the future",
+    "page": 6
+   },
+   {
+    "term": "impurity injection",
+    "type": "Phenomenon",
+    "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds [56].",
+    "page": 5
+   },
+   {
+    "term": "zero-shot transfer",
+    "type": "Method",
+    "quote": "In the zero-shot case, no amount of data from the “new machine” is included in the training set, and the models are only trained on data from the two other tokamaks.",
+    "page": 5
+   },
+   {
+    "term": "area under the roc curve",
+    "type": "Quantity",
+    "quote": "the CCNN demonstrates consistently strong performance and achieves the highest overall Area Under the ROC Curve (AUC) in intra-machine tests (up to 0.97 on C-Mod).",
+    "page": 1
+   },
+   {
+    "term": "efit",
+    "type": "Software",
+    "quote": "a number of features are obtained by running an equilibrium reconstruction code, i.e. EFIT [77].",
+    "page": 18
+   },
+   {
+    "term": "loop voltage",
+    "type": "Signal",
+    "quote": "We hypothesize thus that feature f0 refers to the loop voltage feature, which becomes increasingly chaotic near disruptions but is stable for non-disruptions.",
+    "page": 24
+   },
+   {
+    "term": "q95",
+    "type": "Quantity",
+    "quote": "Safety factor at 95% of normalized flux surfaces",
+    "page": 8
+   },
+   {
+    "term": "greenwald density fraction",
+    "type": "Quantity",
+    "quote": "Electron density normalized by Greenwald density limit [61]",
+    "page": 8
+   },
+   {
+    "term": "uneven sampling",
+    "type": "Phenomenon",
+    "quote": "Here, we caution the casual user of this data to process the effect, as it appears to artificially boost a classifier’s ability to predict disruptions vs. non-disruptions.",
+    "page": 21
+   },
+   {
+    "term": "plasma memory",
+    "type": "Phenomenon",
+    "quote": "The GPT-2 shows a decrease in performance when",
+    "page": 18
+   },
+   {
+    "term": "warning time",
+    "type": "Quantity",
+    "quote": "the GPT-2 had the longest warning time, with discharges detected 110-350 ms before the end of a discharge on average",
+    "page": 18
+   },
+   {
+    "term": "noble gas injection",
+    "type": "Method",
+    "quote": "one common mitigation approach is to inject noble gases like Neon or Argon [55], which reduce thermal loads and induce a “safer” disruption.",
+    "page": 19
+   },
+   {
+    "term": "forward-fill",
+    "type": "Method",
+    "quote": "In forward-fill interpolation, missing values are filled by carrying for- ward the most recently observed non-missing value",
+    "page": 7
+   },
+   {
+    "term": "curriculum learning",
+    "type": "Method",
+    "quote": "Using curriculum learning [66], we sequentially train the model on easier tasks: predicting within training datasets with cutoffs from 0 ms to 30 ms, in 10 ms increments, for 50k steps each.",
+    "page": 12
+   }
+  ],
+  "relations": [
+   {
+    "subject": "impurity injection",
+    "predicate": "CAUSES",
+    "object": "plasma disruption",
+    "quote": "around 30% of the disruptions are caused by impurity injection, which results in fast instabilities on the order of milliseconds [56].",
+    "page": 5
+   },
+   {
+    "subject": "DisruptionBench",
+    "predicate": "EVALUATED_ON",
+    "object": "Alcator C-Mod",
+    "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST - and includes tasks of varying difficulty",
+    "page": 1
+   },
+   {
+    "subject": "DisruptionBench",
+    "predicate": "EVALUATED_ON",
+    "object": "DIII-D",
+    "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST - and includes tasks of varying difficulty",
+    "page": 1
+   },
+   {
+    "subject": "DisruptionBench",
+    "predicate": "EVALUATED_ON",
+    "object": "EAST",
+    "quote": "DisruptionBench spans three devices - Alcator C-Mod, DIII-D, and EAST - and includes tasks of varying difficulty",
+    "page": 1
+   },
+   {
+    "subject": "DisruptionBench",
+    "predicate": "SIMULATES",
+    "object": "disruption mitigation system",
+    "quote": "In temporal order, we now describe exactly how the algorithm simulates a DMS.",
+    "page": 6
+   },
+   {
+    "subject": "continuous convolutional neural network",
+    "predicate": "OUTPERFORMS",
+    "object": "random forest",
+    "quote": "Overall, the CCNN is the most competitive model across a range of metrics and cases.",
+    "page": 15
+   },
+   {
+    "subject": "GPT-2",
+    "predicate": "PREDICTS",
+    "object": "plasma disruption",
+    "quote": "the GPT-2 had the longest warning time, with discharges detected 110-350 ms before the end of a discharge on average",
+    "page": 18
+   },
+   {
+    "subject": "uneven sampling",
+    "predicate": "INCREASES",
+    "object": "area under the roc curve",
+    "quote": "we ran a test in order to confirm that the data artifact significantly and artificially increased evalua- tion metrics.",
+    "page": 21
+   },
+   {
+    "subject": "noble gas injection",
+    "predicate": "MITIGATES",
+    "object": "plasma disruption",
+    "quote": "one common mitigation approach is to inject noble gases like Neon or Argon [55], which reduce thermal loads and induce a “safer” disruption.",
+    "page": 19
+   },
+   {
+    "subject": "plasma disruption",
+    "predicate": "DAMAGES",
+    "object": "plasma facing components",
+    "quote": "disruptions deposit large amounts of heat and stress loads on the plasma facing components [20], substantially reducing the lifespan of the device.",
+    "page": 19
+   },
+   {
+    "subject": "efit",
+    "predicate": "PRODUCES",
+    "object": "missing data",
+    "quote": "EFIT features are available in real-time tokamak operation, but are more prone to generate missing data (represented as white noise) as they rely on more input diagnostics",
+    "page": 18
+   },
+   {
+    "subject": "GPT-2",
+    "predicate": "EXPLOITS",
+    "object": "plasma memory",
+    "quote": "suggesting that plasma may indeed have a memory that the GPT-2 may exploit.",
+    "page": 19
+   },
+   {
+    "subject": "continuous convolutional neural network",
+    "predicate": "USES",
+    "object": "q95",
+    "quote": "Interestingly, this helps us determine that q95 , 휅 , and 훽p are the most important features used by the model",
+    "page": 26
+   },
+   {
+    "subject": "hybrid deep learner",
+    "predicate": "OUTPERFORMS",
+    "object": "continuous convolutional neural network",
+    "quote": "the GPT-2-based approach and HDL can outperform CCNN in specific transfer scenarios, particularly when the test machine is underrepresented in training data.",
+    "page": 1
+   }
+  ]
+ }
+}

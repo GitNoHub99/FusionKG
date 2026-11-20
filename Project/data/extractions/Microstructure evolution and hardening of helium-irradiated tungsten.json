@@ -1,0 +1,237 @@
+{
+ "paper": "Microstructure evolution and hardening of helium-irradiated tungsten.pdf",
+ "entities": [
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "Tungsten is a promising candidate material for plasma-facing components in future fusion reactors.",
+   "page": 1
+  },
+  {
+   "term": "plasma-facing components",
+   "type": "Component",
+   "quote": "Tungsten (W) stands out as a prime candidate for the plasma-facing materials (PFMs) and plasma-facing components (PFCs) in future fusion reactors",
+   "page": 1
+  },
+  {
+   "term": "helium bubbles",
+   "type": "Phenomenon",
+   "quote": "Helium bubbles were detected in the damage peak zone across all the irradiation temperatures examined",
+   "page": 3
+  },
+  {
+   "term": "dislocation loops",
+   "type": "Phenomenon",
+   "quote": "In addition to helium bubbles, dislocation loops are another typical microscopic defect in helium irradiated metals.",
+   "page": 3
+  },
+  {
+   "term": "<100> loops",
+   "type": "Phenomenon",
+   "quote": "This suggests that elevated irradiation temperatures promote the formation of <100> loops, which is similar with",
+   "page": 6
+  },
+  {
+   "term": "1/2<111> loops",
+   "type": "Phenomenon",
+   "quote": "In a separate investigation, it was found that pure-edge 1\u20442 <111> configurations were the most thermally stable",
+   "page": 6
+  },
+  {
+   "term": "rafting",
+   "type": "Phenomenon",
+   "quote": "One of the most intriguing phenomena observed is dislocation rafting in neutron and heavy ion irradiated materials",
+   "page": 6
+  },
+  {
+   "term": "irradiation hardening",
+   "type": "Phenomenon",
+   "quote": "Irradiation-induced hardening of metallic materials is closely related to the obstruction of sliding dislocations by defect clusters",
+   "page": 6
+  },
+  {
+   "term": "transmission electron microscopy",
+   "type": "Diagnostic",
+   "quote": "The evolution behavior of these bubbles and defects in irradiated samples was examined using transmission electron microscopy (TEM).",
+   "page": 2
+  },
+  {
+   "term": "nanoindentation",
+   "type": "Diagnostic",
+   "quote": "Nanoindentation was used to assess the nanohardness of the irradiated layer due to the relatively shallow depth of the damaged layer",
+   "page": 2
+  },
+  {
+   "term": "SRIM",
+   "type": "Software",
+   "quote": "The displacement damage (displacements per atom, dpa) of W material was obtained by SRIM [25] simulations",
+   "page": 2
+  },
+  {
+   "term": "focused ion beam",
+   "type": "Method",
+   "quote": "Thin foils for the TEM analysis were prepared by focused ion beam (FIB, Helios SCX)",
+   "page": 2
+  },
+  {
+   "term": "indentation size effect",
+   "type": "Phenomenon",
+   "quote": "The ISE reflects the dependence of indentation hardness on indenter size, i.e. hardness at shallow depths is greater than at deeper depths.",
+   "page": 2
+  },
+  {
+   "term": "damage-gradient effect",
+   "type": "Phenomenon",
+   "quote": "The DGE arises from the non-uniform distribution of irradiation-induced defects throughout the depth of the specimen.",
+   "page": 2
+  },
+  {
+   "term": "nix-gao model",
+   "type": "Model",
+   "quote": "Nix and Gao developed a model based on the concept of geometrically necessary",
+   "page": 2
+  },
+  {
+   "term": "dispersed barrier hardening model",
+   "type": "Model",
+   "quote": "The \u0394\u03c3y caused by irradiation-induced defects can be expressed by the following equation based on the dispersed barrier hardening (DBH) model",
+   "page": 7
+  },
+  {
+   "term": "loop punching",
+   "type": "Phenomenon",
+   "quote": "The loop punching process can be described as the aggregation of helium atoms into small helium clusters, generating stress fields around them.",
+   "page": 6
+  },
+  {
+   "term": "displacement damage",
+   "type": "Quantity",
+   "quote": "The observed increase in relative hardening (60\u2013110 nm) is mainly due to the increase in displacement damage with depth.",
+   "page": 4
+  },
+  {
+   "term": "yield stress",
+   "type": "Quantity",
+   "quote": "Dislocation loops and bubbles can act as obstacles to dislocation movement,",
+   "page": 6
+  },
+  {
+   "term": "helium-vacancy clusters",
+   "type": "Phenomenon",
+   "quote": "helium atoms can diffuse rapidly and combine with vacancies to form stable helium-vacancy clusters",
+   "page": 1
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "The 0.7 dpa damage level was chosen based on the neutron dose accumulated by the divertor PFCs in ITER",
+   "page": 2
+  },
+  {
+   "term": "kinetic monte carlo",
+   "type": "Method",
+   "quote": "Wen et al. [52] using Kinetic Monte Carlo (KMC) simulations, proposed that rafting could occur",
+   "page": 6
+  }
+ ],
+ "relations": [
+  {
+   "subject": "helium bubbles",
+   "predicate": "CAUSES",
+   "object": "irradiation hardening",
+   "quote": "The synergistic interaction between He bubbles and dislocation loops results in irradiation hardening",
+   "page": 1
+  },
+  {
+   "subject": "dislocation loops",
+   "predicate": "CAUSES",
+   "object": "irradiation hardening",
+   "quote": "The calculation results also show that the contribution of dislocation loop to irradiation hardening is higher than that of He bubble.",
+   "page": 7
+  },
+  {
+   "subject": "1/2<111> loops",
+   "predicate": "TRANSFORMS_INTO",
+   "object": "<100> loops",
+   "quote": "1\u20442 <111> loops will gradually transform into <100> loops as the temperature rises",
+   "page": 1
+  },
+  {
+   "subject": "<100> loops",
+   "predicate": "INCREASES",
+   "object": "irradiation hardening",
+   "quote": "The increase of <100> loops at high temperatures leads to additional hardening increments.",
+   "page": 8
+  },
+  {
+   "subject": "transmission electron microscopy",
+   "predicate": "MEASURES",
+   "object": "helium bubbles",
+   "quote": "The evolution behavior of these bubbles and defects in irradiated samples was examined using transmission electron microscopy (TEM).",
+   "page": 2
+  },
+  {
+   "subject": "nanoindentation",
+   "predicate": "MEASURES",
+   "object": "irradiation hardening",
+   "quote": "Nanoindentation was used to assess the nanohardness of the irradiated layer due to the relatively shallow depth of the damaged layer",
+   "page": 2
+  },
+  {
+   "subject": "SRIM",
+   "predicate": "SIMULATES",
+   "object": "displacement damage",
+   "quote": "The displacement damage (displacements per atom, dpa) of W material was obtained by SRIM [25] simulations",
+   "page": 2
+  },
+  {
+   "subject": "nix-gao model",
+   "predicate": "DESCRIBES",
+   "object": "indentation size effect",
+   "quote": "dislocations (GNDs) [34] to describe the ISE:",
+   "page": 3
+  },
+  {
+   "subject": "displacement damage",
+   "predicate": "INCREASES",
+   "object": "irradiation hardening",
+   "quote": "The observed increase in relative hardening (60\u2013110 nm) is mainly due to the increase in displacement damage with depth.",
+   "page": 4
+  },
+  {
+   "subject": "loop punching",
+   "predicate": "CAUSES",
+   "object": "dislocation loops",
+   "quote": "the loop punching mechanism [40] is considered to be one of the significant factors for the formation of dislocation loops under He ion irradiation in this study",
+   "page": 6
+  },
+  {
+   "subject": "dislocation loops",
+   "predicate": "INCREASES",
+   "object": "yield stress",
+   "quote": "resulting in an increase in the yield stress (\u0394\u03c3y).",
+   "page": 7
+  },
+  {
+   "subject": "focused ion beam",
+   "predicate": "PREPARES_SAMPLES_FOR",
+   "object": "transmission electron microscopy",
+   "quote": "Thin foils for the TEM analysis were prepared by focused ion beam (FIB, Helios SCX)",
+   "page": 2
+  },
+  {
+   "subject": "dispersed barrier hardening model",
+   "predicate": "PREDICTS",
+   "object": "irradiation hardening",
+   "quote": "Hardening predicted from the DBH model contributed by He bubbles and dislocation loops of 7.5 \u00d7 1016 ions/cm^2 He+ irradiated sample.",
+   "page": 7
+  },
+  {
+   "subject": "helium bubbles",
+   "predicate": "CAUSES",
+   "object": "intergranular embrittlement",
+   "quote": "At elevated temperatures, the accumulation of helium bubbles along GBs and within the grain interior can further lead to intergranular embrittlement and surface blistering",
+   "page": 1
+  }
+ ]
+}

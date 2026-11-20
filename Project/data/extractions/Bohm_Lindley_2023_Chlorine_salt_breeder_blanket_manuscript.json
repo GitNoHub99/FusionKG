@@ -1,0 +1,250 @@
+{
+ "paper": "Bohm_Lindley_2023_Chlorine_salt_breeder_blanket_manuscript.pdf",
+ "entities": [
+  {
+   "term": "tritium breeding ratio",
+   "type": "Quantity",
+   "quote": "typically require neutron multiplier materials to achieve a tritium breeding ratio (TBR) consistent with self-sustaining operation",
+   "page": 2
+  },
+  {
+   "term": "chloride salt",
+   "type": "Material",
+   "quote": "It is found that chloride salts (LiCl mixed with BeCl2 and/or PbCl2) can potentially achieve a ~3-5% higher TBR than fluoride molten salts, notably flibe, in the absence of a solid multiplier.",
+   "page": 2
+  },
+  {
+   "term": "flibe",
+   "type": "Material",
+   "quote": "The leading private sector concept in the U.S., the Commonwealth Fusion Systems (CFS) ARC-100 uses a flibe, 2(LiF)-BeF2, molten salt coolant blanket.",
+   "page": 4
+  },
+  {
+   "term": "cl-37",
+   "type": "Material",
+   "quote": "Additionally, Cl-37 has a significant (n,2n) cross section, for which the threshold energy is reachable in D-T fusion reactors.",
+   "page": 5
+  },
+  {
+   "term": "cl-35",
+   "type": "Material",
+   "quote": "Cl-35 has a substantial absorption cross-section which inhibits neutron multiplication in chloride salts.",
+   "page": 5
+  },
+  {
+   "term": "cl-36",
+   "type": "Material",
+   "quote": "Further, capture of a neutron by Cl-35 leads to Cl-36 which has radioactive waste disposal implications due to it\u2019s long half-life (301,000 y)",
+   "page": 5
+  },
+  {
+   "term": "pbli",
+   "type": "Material",
+   "quote": "For liquid breeding blankets, the leading designs have typically used PbLi (Ref. 8) which has a low melting point (T=235\u00b0C) and low chemical reactivity.",
+   "page": 3
+  },
+  {
+   "term": "magneto-hydrodynamic effects",
+   "type": "Phenomenon",
+   "quote": "Liquid salts have reduced magneto-hydrodynamic (MHD)effects as compared to liquid metals but typically have a lower TBR.",
+   "page": 2
+  },
+  {
+   "term": "be multiplier",
+   "type": "Component",
+   "quote": "Including a solid multiplier does however narrow this advantage, with TBRs estimated within ~1% of flibe with a 2 cm Be multiplier.",
+   "page": 2
+  },
+  {
+   "term": "rafm steel",
+   "type": "Material",
+   "quote": "Further, the use of Generation I reduced activation ferritic-martensitic (RAFM) steels is typically limited to 550\u00b0C in fusion reactors.",
+   "page": 4
+  },
+  {
+   "term": "MCNP-6.2",
+   "type": "Software",
+   "quote": "Transport calculations were performed with MCNP-6.235 using the FENDL-3.1d neutron cross section library36",
+   "page": 9
+  },
+  {
+   "term": "ALARA",
+   "type": "Software",
+   "quote": "For activation calculations in this work, the open source ALARA activation code38 was used with the FENDL-2.0 activation library.",
+   "page": 11
+  },
+  {
+   "term": "FENDL-3.1d",
+   "type": "Software",
+   "quote": "Plot of neutron absorption cross section for Cl-35 (black line) and Cl-37 (blue dashed line) using FENDL-3.1d cross section library.",
+   "page": 6
+  },
+  {
+   "term": "1-d cylindrical model",
+   "type": "Model",
+   "quote": "A cylindrical 1-D model based on the Fusion Nuclear Science Facility (FNSF) 3-D model34 (shown in Figure 3) was created and modified to form a simple blanket",
+   "page": 9
+  },
+  {
+   "term": "FNSF",
+   "type": "Device",
+   "quote": "Slice through the 3-D neutronics model of the FNSF PbLi reactor.",
+   "page": 10
+  },
+  {
+   "term": "waste disposal rating",
+   "type": "Quantity",
+   "quote": "Specific activity limits used for determining the waste disposal rating (WDR) were those from Fetter et al.40 since the NRC 10CFR61 does not cover all radionuclides encountered in fusion.",
+   "page": 11
+  },
+  {
+   "term": "fast neutron flux",
+   "type": "Quantity",
+   "quote": "it is important to assess the fast neutron flux behind the blanket to determine its impact on the vacuum vessel and components further behind like the TF magnets",
+   "page": 16
+  },
+  {
+   "term": "decay heat",
+   "type": "Quantity",
+   "quote": "Decay heat was also assessed for these materials in order to provide indications of cooling problems during accidents such as loss of coolant or loss of flow accidents.",
+   "page": 18
+  },
+  {
+   "term": "neutron wall loading",
+   "type": "Quantity",
+   "quote": "the source strength is normalized so the peak OB neutron wall loading (NWL) is 1.61 MW/m2 which is the NWL in the 3-D FNSF model",
+   "page": 9
+  },
+  {
+   "term": "eutectic melting point",
+   "type": "Quantity",
+   "quote": "The estimated melting points are 325\u00b0C and 395\u00b0C for LiCl-BeCl2 and LiCl-PbCl2 respectively.",
+   "page": 8
+  },
+  {
+   "term": "ARC",
+   "type": "Device",
+   "quote": "Flibe with a 1 cm Be multiplier (as considered for the CFS ARC design13) outperforms LiCl-BeCl2 with no multiplier (shown in Figure 5) by 2-3%",
+   "page": 14
+  },
+  {
+   "term": "vacuum vessel",
+   "type": "Component",
+   "quote": "The CFS design considers either Inconel or tungsten for the vacuum vessel (VV) structural material.",
+   "page": 4
+  },
+  {
+   "term": "li4sio4 ceramic breeder",
+   "type": "Material",
+   "quote": "In a 1-D study comparing against a Li4SiO4+Be blanket (similar to the EU-DEMO), the TBR for a PbLi blanket was 5% lower.",
+   "page": 3
+  }
+ ],
+ "relations": [
+  {
+   "subject": "cl-35",
+   "predicate": "PRODUCES",
+   "object": "cl-36",
+   "quote": "Further, capture of a neutron by Cl-35 leads to Cl-36 which has radioactive waste disposal implications",
+   "page": 5
+  },
+  {
+   "subject": "cl-35",
+   "predicate": "INHIBITS",
+   "object": "neutron multiplication",
+   "quote": "Cl-35 has a substantial absorption cross-section which inhibits neutron multiplication in chloride salts.",
+   "page": 5
+  },
+  {
+   "subject": "cl-37 enrichment",
+   "predicate": "INCREASES",
+   "object": "tritium breeding ratio",
+   "quote": "For the three chloride salts, the TBR increases substantially with Cl-37 enrichment, and net tritium breeding is possible at enrichments above ~50%.",
+   "page": 12
+  },
+  {
+   "subject": "cl-37 enrichment",
+   "predicate": "INCREASES",
+   "object": "waste disposal rating",
+   "quote": "Also, in Figure 8, one can see that the WDR gradually increases with Cl-37 enrichment.",
+   "page": 17
+  },
+  {
+   "subject": "cl-36",
+   "predicate": "DOMINATES",
+   "object": "waste disposal rating",
+   "quote": "In these calculated values, the WDR is dominated by Cl-36.",
+   "page": 17
+  },
+  {
+   "subject": "cl-37",
+   "predicate": "PRODUCES",
+   "object": "cl-36",
+   "quote": "Using reaction rate tallies in MCNP to determine the production of Cl-36 from these two reactions shows that the Cl-37(n,2n)Cl-36 reaction dominates the Cl-36 production over the range of enrichments investigated.",
+   "page": 18
+  },
+  {
+   "subject": "chloride salt",
+   "predicate": "OUTPERFORMS",
+   "object": "flibe",
+   "quote": "With no multiplier, the Cl-based salts outperform flibe by 3-5%.",
+   "page": 13
+  },
+  {
+   "subject": "be multiplier",
+   "predicate": "REDUCES",
+   "object": "cl-37 (n,2n) neutron supply",
+   "quote": "Inclusion of a multiplier therefore reduces the supply of these (n,2n) neutrons, which offsets the beneficial effect of the added Be (n,2n).",
+   "page": 13
+  },
+  {
+   "subject": "chloride salt",
+   "predicate": "INCREASES",
+   "object": "fast neutron flux",
+   "quote": "Chloride blankets lead to a higher fast flux than flibe due to lower moderation of Cl compared to F.",
+   "page": 16
+  },
+  {
+   "subject": "molten salt",
+   "predicate": "REDUCES",
+   "object": "magneto-hydrodynamic effects",
+   "quote": "The use of molten salts instead of molten metals significantly reduces the MHD effects due to lower electrical conductivity.",
+   "page": 4
+  },
+  {
+   "subject": "MCNP-6.2",
+   "predicate": "SIMULATES",
+   "object": "1-d cylindrical model",
+   "quote": "Transport calculations were performed with MCNP-6.235 using the FENDL-3.1d neutron cross section library36",
+   "page": 9
+  },
+  {
+   "subject": "ALARA",
+   "predicate": "CALCULATES",
+   "object": "waste disposal rating",
+   "quote": "For activation calculations in this work, the open source ALARA activation code38 was used with the FENDL-2.0 activation library.",
+   "page": 11
+  },
+  {
+   "subject": "1-d cylindrical model",
+   "predicate": "BASED_ON",
+   "object": "FNSF",
+   "quote": "A cylindrical 1-D model based on the Fusion Nuclear Science Facility (FNSF) 3-D model34 (shown in Figure 3) was created",
+   "page": 9
+  },
+  {
+   "subject": "chloride salt",
+   "predicate": "HAS_LOWER",
+   "object": "decay heat",
+   "quote": "Looking at Table II shows that the decay heat levels with these chloride salts were substantially less than that of the PbLi and flibe blankets at shutdown.",
+   "page": 18
+  },
+  {
+   "subject": "pbli",
+   "predicate": "SUSCEPTIBLE_TO",
+   "object": "magneto-hydrodynamic effects",
+   "quote": "However, the liquid metals are susceptible to strong magneto-hydrodynamic (MHD) effects in the large magnetic",
+   "page": 3
+  }
+ ]
+}

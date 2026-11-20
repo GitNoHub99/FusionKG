@@ -1,18 +1,281 @@
-{"paper":"P.B._Snyder_2004_Nucl._Fusion_44_320.pdf",
-"entities":[
-{"term":"edge localized mode","type":"Phenomenon","quote":"ELMs are repetitive magnetic perturbations in the pedestal vicinity, which transport bursts of particles, and usually also heat, across the separatrix and to the divertor plates","page":3},
-{"term":"pedestal","type":"Region","quote":"The term ‘pedestal’ is used here to describe the resulting sharp pressure gradient region just inside the magnetic separatrix in H-mode operation.","page":2},
-{"term":"H-mode","type":"Regime","quote":"High performance (‘H-mode’) operation in tokamaks is characterized by the spontaneous formation of a transport barrier near the edge of the closed flux surface region.","page":2},
-{"term":"peeling-ballooning mode","type":"Phenomenon","quote":"These intermediate-n peeling–ballooning modes impose constraints on the pedestal height","page":3},
-{"term":"ELITE","type":"Software","quote":"A highly efficient MHD stability code, ELITE, is used to calculate quantitative stability constraints on the pedestal","page":2},
-{"term":"bootstrap current","type":"Phenomenon","quote":"The sharp pressure gradients, and consequent large bootstrap currents in the pedestal region, can destabilize peeling (i.e. edge localized external kink) and ballooning modes","page":3},
-{"term":"plasma current","type":"Quantity","quote":"This technique is used to successfully compare the expected pedestal height as a function of density, triangularity and plasma current with experimental data.","page":2},
-{"term":"divertor","type":"Component","quote":"large ELMs potentially pose a significant divertor erosion risk in burning plasma scale devices","page":3}
-],
-"relations":[
-{"subject":"edge localized mode","predicate":"DRIVEN_BY","object":"peeling-ballooning mode","quote":"ELMs appear to be a manifestation of magnetohydrodynamic (MHD) instabilities driven by a combination of the strong pressure gradient and resulting bootstrap current in the pedestal region","page":3},
-{"subject":"peeling-ballooning mode","predicate":"LIMITS","object":"pedestal","quote":"These intermediate-n peeling–ballooning modes impose constraints on the pedestal height","page":3},
-{"subject":"edge localized mode","predicate":"TRANSPORTS_PARTICLES_TO","object":"divertor","quote":"which transport bursts of particles, and usually also heat, across the separatrix and to the divertor plates","page":3},
-{"subject":"edge localized mode","predicate":"THREATENS","object":"divertor","quote":"large ELMs potentially pose a significant divertor erosion risk in burning plasma scale devices","page":3},
-{"subject":"bootstrap current","predicate":"DESTABILIZES","object":"peeling-ballooning mode","quote":"The sharp pressure gradients, and consequent large bootstrap currents in the pedestal region, can destabilize peeling (i.e. edge localized external kink) and ballooning modes","page":3}
-]}
+{
+ "paper": "P.B._Snyder_2004_Nucl._Fusion_44_320.pdf",
+ "entities": [
+  {
+   "term": "edge localized mode",
+   "type": "Phenomenon",
+   "quote": "ELMs are repetitive magnetic perturbations in the pedestal vicinity, which transport bursts of particles, and usually also heat, across the separatrix and to the divertor plates",
+   "page": 3
+  },
+  {
+   "term": "pedestal",
+   "type": "Region",
+   "quote": "The term ‘pedestal’ is used here to describe the resulting sharp pressure gradient region just inside the magnetic separatrix in H-mode operation.",
+   "page": 2
+  },
+  {
+   "term": "H-mode",
+   "type": "Regime",
+   "quote": "High performance (‘H-mode’) operation in tokamaks is characterized by the spontaneous formation of a transport barrier near the edge of the closed flux surface region.",
+   "page": 2
+  },
+  {
+   "term": "peeling–ballooning mode",
+   "type": "Phenomenon",
+   "quote": "These dominant modes are referred to here as coupled ‘peeling–ballooning’ modes and are driven by both parallel current (Jped) and the pressure gradient (p′ ped)",
+   "page": 3
+  },
+  {
+   "term": "peeling–ballooning model",
+   "type": "Model",
+   "quote": "We review and test the peeling–ballooning model for edge localized modes (ELMs) and pedestal constraints",
+   "page": 2
+  },
+  {
+   "term": "ELITE",
+   "type": "Software",
+   "quote": "A highly efficient MHD stability code, ELITE, is used to calculate quantitative stability constraints on the pedestal, including constraints on the pedestal height.",
+   "page": 2
+  },
+  {
+   "term": "GATO",
+   "type": "Software",
+   "quote": "growth rates from ELITE are compared at lower n’s with growth rates from the GATO [13] code",
+   "page": 3
+  },
+  {
+   "term": "DCON",
+   "type": "Software",
+   "quote": "the DCON code is used to confirm stability at low-n",
+   "page": 7
+  },
+  {
+   "term": "BOUT",
+   "type": "Software",
+   "quote": "simulations have been carried out with the nonlinear Braginskii-based BOUT code, with current added [21] to allow more physically complete understanding",
+   "page": 9
+  },
+  {
+   "term": "bootstrap current",
+   "type": "Quantity",
+   "quote": "The bootstrap current plays a complex dual role in the stability physics, on one hand driving peeling modes, while on the other hand lowering edge shear and opening second stability access to high-n ballooning modes.",
+   "page": 3
+  },
+  {
+   "term": "pedestal height",
+   "type": "Quantity",
+   "quote": "of core confinement on the pressure at the top of the pedestal (or ‘pedestal height’)",
+   "page": 2
+  },
+  {
+   "term": "pedestal width",
+   "type": "Quantity",
+   "quote": "while the maximum stable pressure increases with pedestal width, the dependence is sub-linear",
+   "page": 8
+  },
+  {
+   "term": "triangularity",
+   "type": "Quantity",
+   "quote": "Improving shaping, for example by increasing triangularity, decouples peeling and ballooning modes, opening up second stability access for high-n modes",
+   "page": 4
+  },
+  {
+   "term": "collisionality",
+   "type": "Quantity",
+   "quote": "Because of the impact of collisionality on the bootstrap current, these pedestal constraints are dependent on the density and temperature separately",
+   "page": 2
+  },
+  {
+   "term": "second stability access",
+   "type": "Phenomenon",
+   "quote": "Physically, the stability limit increases due to increasing second stability access to high-n modes as shown schematically in figure 2(b)",
+   "page": 7
+  },
+  {
+   "term": "type i elm",
+   "type": "Phenomenon",
+   "quote": "an intermediate-n peeling–ballooning mode is triggered when the stability boundary is reached at the upper right of the dia- gram, resulting in a Type I ELM",
+   "page": 4
+  },
+  {
+   "term": "type iii elm",
+   "type": "Phenomenon",
+   "quote": "At low power and low density, the small ELM cycle labelled ‘III’ occurs, associated with striking the pure peeling limit",
+   "page": 4
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "a recent case study [11] of DIII-D H-mode shot 97887 found that the observed onset time of the ELMs is consistent with the time at which ELITE stability calculations find that peeling– ballooning modes become unstable",
+   "page": 4
+  },
+  {
+   "term": "Alcator C-Mod",
+   "type": "Device",
+   "quote": "Analysis of Alcator C-Mod",
+   "page": 4
+  },
+  {
+   "term": "JT-60U",
+   "type": "Device",
+   "quote": "JT-60U discharges have also been studied, and ‘giant’ ELMs are found to correlate with broad peeling–ballooning instabilities",
+   "page": 5
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "especially important to the successful operation of planned burning plasma experiments such as ITER and FIRE",
+   "page": 8
+  },
+  {
+   "term": "FIRE",
+   "type": "Device",
+   "quote": "In both cases, high-n modes become second stable for wide pedestals.",
+   "page": 9
+  },
+  {
+   "term": "model equilibria",
+   "type": "Method",
+   "quote": "we construct series of model equilibria, varying important pedestal stability parameters, and calculating MHD stability with ELITE",
+   "page": 6
+  },
+  {
+   "term": "thomson scattering",
+   "type": "Diagnostic",
+   "quote": "which contains information on pedestal temperature, density and width from fits of high resolution Thomson data to a hyperbolic tangent function",
+   "page": 7
+  },
+  {
+   "term": "sauter collisional model",
+   "type": "Model",
+   "quote": "the parallel current is taken to be equal to the bootstrap current, as calculated using the Sauter collisional model [19]",
+   "page": 6
+  },
+  {
+   "term": "plasma current",
+   "type": "Quantity",
+   "quote": "Note that a roughly linear increase in the maximum stable pedestal pressure with current is seen over the studied range.",
+   "page": 7
+  },
+  {
+   "term": "divertor erosion",
+   "type": "Phenomenon",
+   "quote": "large ELMs potentially pose a significant divertor erosion risk in burning plasma scale devices",
+   "page": 3
+  }
+ ],
+ "relations": [
+  {
+   "subject": "peeling–ballooning mode",
+   "predicate": "LIMITS",
+   "object": "pedestal height",
+   "quote": "These intermediate-n peeling–ballooning modes impose constraints on the pedestal height",
+   "page": 3
+  },
+  {
+   "subject": "bootstrap current",
+   "predicate": "DRIVES",
+   "object": "peeling–ballooning mode",
+   "quote": "The bootstrap current plays a complex dual role in the stability physics, on one hand driving peeling modes",
+   "page": 3
+  },
+  {
+   "subject": "peeling–ballooning mode",
+   "predicate": "TRIGGERS",
+   "object": "type i elm",
+   "quote": "an intermediate-n peeling–ballooning mode is triggered when the stability boundary is reached at the upper right of the dia- gram, resulting in a Type I ELM",
+   "page": 4
+  },
+  {
+   "subject": "triangularity",
+   "predicate": "INCREASES",
+   "object": "second stability access",
+   "quote": "Improving shaping, for example by increasing triangularity, decouples peeling and ballooning modes, opening up second stability access for high-n modes",
+   "page": 4
+  },
+  {
+   "subject": "collisionality",
+   "predicate": "AFFECTS",
+   "object": "bootstrap current",
+   "quote": "Because of the impact of collisionality on the bootstrap current, these pedestal constraints are dependent on the density and temperature separately",
+   "page": 2
+  },
+  {
+   "subject": "ELITE",
+   "predicate": "EVALUATED_ON",
+   "object": "DIII-D",
+   "quote": "experimental DIII-D equilibria are reconstructed at times shortly before an observed ELM for low (shot 105999, neped ∼2 × 1019 m−3), medium",
+   "page": 5
+  },
+  {
+   "subject": "ELITE",
+   "predicate": "BENCHMARKED_AGAINST",
+   "object": "GATO",
+   "quote": "growth rates from ELITE are compared at lower n’s with growth rates from the GATO [13] code",
+   "page": 3
+  },
+  {
+   "subject": "edge localized mode",
+   "predicate": "CAUSES",
+   "object": "divertor erosion",
+   "quote": "large ELMs potentially pose a significant divertor erosion risk in burning plasma scale devices",
+   "page": 3
+  },
+  {
+   "subject": "triangularity",
+   "predicate": "INCREASES",
+   "object": "pedestal height",
+   "quote": "The observed strong increase in pedestal pressure with triangularity is consistent with the stability calculations.",
+   "page": 7
+  },
+  {
+   "subject": "plasma current",
+   "predicate": "INCREASES",
+   "object": "pedestal height",
+   "quote": "Note that a roughly linear increase in the maximum stable pedestal pressure with current is seen over the studied range.",
+   "page": 7
+  },
+  {
+   "subject": "model equilibria",
+   "predicate": "PREDICTS",
+   "object": "pedestal height",
+   "quote": "This technique is used to successfully compare the expected pedestal height as a function of density, triangularity and plasma current with experimental data.",
+   "page": 2
+  },
+  {
+   "subject": "type iii elm",
+   "predicate": "ASSOCIATED_WITH",
+   "object": "peeling–ballooning mode",
+   "quote": "At low power and low density, the small ELM cycle labelled ‘III’ occurs, associated with striking the pure peeling limit",
+   "page": 4
+  },
+  {
+   "subject": "thomson scattering",
+   "predicate": "MEASURES",
+   "object": "pedestal width",
+   "quote": "which contains information on pedestal temperature, density and width from fits of high resolution Thomson data to a hyperbolic tangent function",
+   "page": 7
+  },
+  {
+   "subject": "sauter collisional model",
+   "predicate": "CALCULATES",
+   "object": "bootstrap current",
+   "quote": "the parallel current is taken to be equal to the bootstrap current, as calculated using the Sauter collisional model [19]",
+   "page": 6
+  },
+  {
+   "subject": "H-mode",
+   "predicate": "HAS_REGION",
+   "object": "pedestal",
+   "quote": "The term ‘pedestal’ is used here to describe the resulting sharp pressure gradient region just inside the magnetic separatrix in H-mode operation.",
+   "page": 2
+  },
+  {
+   "subject": "pedestal width",
+   "predicate": "INCREASES",
+   "object": "pedestal height",
+   "quote": "while the maximum stable pressure increases with pedestal width, the dependence is sub-linear",
+   "page": 8
+  }
+ ]
+}

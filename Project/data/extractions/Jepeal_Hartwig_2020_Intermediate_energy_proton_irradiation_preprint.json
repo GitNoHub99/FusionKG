@@ -1,0 +1,261 @@
+{
+ "paper": "Jepeal_Hartwig_2020_Intermediate_energy_proton_irradiation_preprint.pdf",
+ "entities": [
+  {
+   "term": "intermediate energy proton irradiation",
+   "type": "Method",
+   "quote": "The short- comings of existing methods could be addressed by a new technique - intermediate energy proton irradiation (IEPI) - using beams of 10 - 30 MeV protons",
+   "page": 4
+  },
+  {
+   "term": "neutron irradiation",
+   "type": "Method",
+   "quote": "Radiation damage in materials has long been studied with neutron irradiation in fission test reactors.",
+   "page": 5
+  },
+  {
+   "term": "micro-scale ion irradiation",
+   "type": "Method",
+   "quote": "The use of most ion irradiation techniques for rapid the design of nuclear systems is limited by the microscopic thick- ness of the induced damaged.",
+   "page": 6
+  },
+  {
+   "term": "self-ion irradiation",
+   "type": "Method",
+   "quote": "Likewise, 10 MeV tungsten self-ions drasti- cally over-produce very high energy recoils (up to MeVs) which are not expected from fusion or fission reactors.",
+   "page": 7
+  },
+  {
+   "term": "primary knock-on atom",
+   "type": "Particle",
+   "quote": "In a collision between an irradiating particle and a pri- mary knock-on atom (pka), the amount of energy transferred can vary over many orders of magnitude",
+   "page": 6
+  },
+  {
+   "term": "recoil energy spectrum",
+   "type": "Quantity",
+   "quote": "The recoil energy spectrum for a given ion species de- pends strongly on its incident kinetic energy",
+   "page": 7
+  },
+  {
+   "term": "DART",
+   "type": "Software",
+   "quote": "Ion-induced recoil energy spectra were produced from the code DART, which is informed by binary collision approximations [32].",
+   "page": 7
+  },
+  {
+   "term": "FISPACT",
+   "type": "Software",
+   "quote": "The proton-induced transmutation was calculated using the inventory and activation code FISPACT [34].",
+   "page": 9
+  },
+  {
+   "term": "SRIM",
+   "type": "Software",
+   "quote": "Range vs. Energy data was extracted from SRIM tables [12] to model the pro- ton\u2019s energy loss through the sample",
+   "page": 10
+  },
+  {
+   "term": "TRIM",
+   "type": "Software",
+   "quote": "Using TRIM simulations, the maximum allowable flux values were converted to maximum allowable dose-rates.",
+   "page": 10
+  },
+  {
+   "term": "NRT formula",
+   "type": "Model",
+   "quote": "Spectra are weighted according to the NRT for- mula [33], which predicts the number of defects created by each recoil based on the recoil energy.",
+   "page": 7
+  },
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "a case study of recoil energies was performed using tungsten as an example of a fusion-relevant material.",
+   "page": 6
+  },
+  {
+   "term": "helium transmutation",
+   "type": "Phenomenon",
+   "quote": "Appm con- centrations of helium are well known to exacerbate radia- tion damage effects, promoting the formation of voids",
+   "page": 8
+  },
+  {
+   "term": "transmutation",
+   "type": "Phenomenon",
+   "quote": "Neutrons are ca- pable of generating nuclear reactions, including (\ud45b, \ud6fc) and (\ud45b, \ud45d) reactions, which transmute the original atoms into new atoms",
+   "page": 8
+  },
+  {
+   "term": "dose rate",
+   "type": "Quantity",
+   "quote": "This anal- ysis demonstrates that the range of 0.1 \u2013 1 DPA/day with samples thicknesses of 100 \u2013 300 \u03bcm is readily accessible to proton irradiation",
+   "page": 11
+  },
+  {
+   "term": "beam heating",
+   "type": "Phenomenon",
+   "quote": "Because protons directly heat their samples during ir- radiation, the dose-rate, sample thickness, and temperature uniformity are inherently coupled",
+   "page": 9
+  },
+  {
+   "term": "induced radioactivity",
+   "type": "Phenomenon",
+   "quote": "Both neutron and intermediate-energy proton irradiation experiments can cause radioactivity in irradiated materials and risk to personal and environmental safety.",
+   "page": 12
+  },
+  {
+   "term": "alloy 718",
+   "type": "Material",
+   "quote": "The experiment comprises the irradiation of Alloy 718, a high strength nickel, with 12 MeV protons followed by ten- sile testing.",
+   "page": 15
+  },
+  {
+   "term": "ionetix ion-12sc cyclotron",
+   "type": "Device",
+   "quote": "Proton irradiation was performed with 12 MeV protons produced an Ionetix ION-12SC cyclotron [28].",
+   "page": 15
+  },
+  {
+   "term": "tensile test",
+   "type": "Diagnostic",
+   "quote": "These tensile tests allow the extraction of a full stress-strain curve, which includes information such as the yield strength, ultimate tensile strength, ductility, and toughness.",
+   "page": 15
+  },
+  {
+   "term": "yield strength",
+   "type": "Quantity",
+   "quote": "the yield strength of the material increased by 20 percent, from 424 MPa in the pris- tine case to 511 MPa in the irradiated case",
+   "page": 15
+  },
+  {
+   "term": "irradiation hardening",
+   "type": "Phenomenon",
+   "quote": "Solution annealed alloy 718 shows substantial hardening at doses as low as 6\u00d710\u22124 DPA with yield strength increases of 100s of MPa [55].",
+   "page": 15
+  },
+  {
+   "term": "high flux isotope reactor",
+   "type": "Device",
+   "quote": "This experiment is compared to neutron irradiations per- formed in the High Flux Isotope Reactor (HFIR) at Oak Ridge",
+   "page": 15
+  },
+  {
+   "term": "fast breeder reactor",
+   "type": "Device",
+   "quote": "FBRs allow a significant acceleration relative to HFRs, but still require weeks of irradiation to reach 1 DPA",
+   "page": 14
+  },
+  {
+   "term": "displacements per atom",
+   "type": "Quantity",
+   "quote": "expected to receive total neutron fluxes of 1014-1015 cm\u22122 s\u22121, equivalent to up to 15 displacements/atom (DPA) per year [4].",
+   "page": 4
+  },
+  {
+   "term": "cool-down time",
+   "type": "Quantity",
+   "quote": "Protons further reduce the irradiation time to days, and reduced sample volumes shorten the cooldown times across all four materials.",
+   "page": 14
+  }
+ ],
+ "relations": [
+  {
+   "subject": "helium transmutation",
+   "predicate": "PROMOTES",
+   "object": "void formation",
+   "quote": "Appm con- centrations of helium are well known to exacerbate radia- tion damage effects, promoting the formation of voids",
+   "page": 8
+  },
+  {
+   "subject": "ionetix ion-12sc cyclotron",
+   "predicate": "PRODUCES",
+   "object": "intermediate energy proton irradiation",
+   "quote": "Proton irradiation was performed with 12 MeV protons produced an Ionetix ION-12SC cyclotron [28].",
+   "page": 15
+  },
+  {
+   "subject": "intermediate energy proton irradiation",
+   "predicate": "CAUSES",
+   "object": "irradiation hardening",
+   "quote": "An important final result from this experiment is how closely the hardening of this sample induced by 12 MeV protons qualitatively and quantitatively matches the hard- ening induced by reactor spectrum neutrons [55].",
+   "page": 16
+  },
+  {
+   "subject": "tensile test",
+   "predicate": "MEASURES",
+   "object": "yield strength",
+   "quote": "These tensile tests allow the extraction of a full stress-strain curve, which includes information such as the yield strength, ultimate tensile strength, ductility, and toughness.",
+   "page": 15
+  },
+  {
+   "subject": "intermediate energy proton irradiation",
+   "predicate": "EVALUATED_ON",
+   "object": "alloy 718",
+   "quote": "The experiment comprises the irradiation of Alloy 718, a high strength nickel, with 12 MeV protons followed by ten- sile testing.",
+   "page": 15
+  },
+  {
+   "subject": "DART",
+   "predicate": "SIMULATES",
+   "object": "recoil energy spectrum",
+   "quote": "Ion-induced recoil energy spectra were produced from the code DART, which is informed by binary collision approximations [32].",
+   "page": 7
+  },
+  {
+   "subject": "FISPACT",
+   "predicate": "SIMULATES",
+   "object": "transmutation",
+   "quote": "The proton-induced transmutation was calculated using the inventory and activation code FISPACT [34].",
+   "page": 9
+  },
+  {
+   "subject": "self-ion irradiation",
+   "predicate": "OVERPRODUCES",
+   "object": "recoil energy spectrum",
+   "quote": "Likewise, 10 MeV tungsten self-ions drasti- cally over-produce very high energy recoils (up to MeVs) which are not expected from fusion or fission reactors.",
+   "page": 7
+  },
+  {
+   "subject": "beam heating",
+   "predicate": "LIMITS",
+   "object": "dose rate",
+   "quote": "While this beam-heating phenomena is well known, there is a lack information about the inherent dose- rate limits set by heating.",
+   "page": 9
+  },
+  {
+   "subject": "intermediate energy proton irradiation",
+   "predicate": "REDUCES",
+   "object": "cool-down time",
+   "quote": "Protons further reduce the irradiation time to days, and reduced sample volumes shorten the cooldown times across all four materials.",
+   "page": 14
+  },
+  {
+   "subject": "micro-scale ion irradiation",
+   "predicate": "LIMITED_BY",
+   "object": "damage thickness",
+   "quote": "The use of most ion irradiation techniques for rapid the design of nuclear systems is limited by the microscopic thick- ness of the induced damaged.",
+   "page": 6
+  },
+  {
+   "subject": "NRT formula",
+   "predicate": "PREDICTS",
+   "object": "defect production",
+   "quote": "Spectra are weighted according to the NRT for- mula [33], which predicts the number of defects created by each recoil based on the recoil energy.",
+   "page": 7
+  },
+  {
+   "subject": "TRIM",
+   "predicate": "SIMULATES",
+   "object": "dose rate",
+   "quote": "Using TRIM simulations, the maximum allowable flux values were converted to maximum allowable dose-rates.",
+   "page": 10
+  },
+  {
+   "subject": "intermediate energy proton irradiation",
+   "predicate": "GENERATES",
+   "object": "helium transmutation",
+   "quote": "Intermediate energy protons also possess the ability to generate transmutation products including helium and hy- drogen simultaneously with displacement.",
+   "page": 9
+  }
+ ]
+}

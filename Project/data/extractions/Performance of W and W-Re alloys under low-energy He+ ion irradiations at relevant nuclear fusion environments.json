@@ -1,0 +1,247 @@
+{
+ "paper": "Performance of W and W-Re alloys under low-energy He+ ion irradiations at relevant nuclear fusion environments.pdf",
+ "entities": [
+  {
+   "term": "tungsten",
+   "type": "Material",
+   "quote": "Tungsten (W) is the current choice of plasma facing material (PFM) in ITER due to its high melting point, high thermal conductivity [1], low sputtering yield [2], and low tritium (T) retention [3\u20135].",
+   "page": 1
+  },
+  {
+   "term": "tungsten-rhenium alloy",
+   "type": "Material",
+   "quote": "Pure W and W-Re alloys (1, 3, 5 wt. % Re) were irradiated with 100 eV He+ ions (fluence ~1.08 \u00d7 1024 ions m\u22122) from 900 to 1300 K.",
+   "page": 1
+  },
+  {
+   "term": "tungsten fuzz",
+   "type": "Phenomenon",
+   "quote": "The nano-tendrils, typically called W-fuzz, have a much lower thermal conductivity and are fragile, thus under normal reactor operations, they may break off and contaminate the fusion plasma [7,8].",
+   "page": 1
+  },
+  {
+   "term": "helium bubble",
+   "type": "Phenomenon",
+   "quote": "When bombarded by low-energy helium (He) ions it is found that surface nano-tendrils grow on the surface due to He bubbles coalescing below the surface [6].",
+   "page": 1
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "Fusion-relevant tungsten (W) and tungsten-rhenium (W-Re) alloys were exposed to low-energy helium (He) ions at divertor base temperatures relevant to ITER/DEMO conditions.",
+   "page": 1
+  },
+  {
+   "term": "neutron transmutation",
+   "type": "Phenomenon",
+   "quote": "Neutron transmutation and embrittlement of PFMs (along with structure materials) are a significant concern for future DEMO reactors that are intended to operate for decades.",
+   "page": 1
+  },
+  {
+   "term": "FISPACT",
+   "type": "Software",
+   "quote": "Previous studies have estimated W transmutation products inside a fusion power plant using the FISPACT code [12].",
+   "page": 1
+  },
+  {
+   "term": "UHFI-II",
+   "type": "Device",
+   "quote": "Irradiation with 100 eV He+ ions was performed in the CMUXE ultra- high flux irradiation (UHFI-II) vacuum chamber at an operating pressure of ~10\u22123 torr, see Fig. 1.",
+   "page": 2
+  },
+  {
+   "term": "scanning electron microscopy",
+   "type": "Diagnostic",
+   "quote": "The high-resolution micrographs were taken at an accelerating voltage of 500 V and the cross sections at an accelerating voltage of 5 kV, to investigate normal fuzz growth and fuzz depth respectively.",
+   "page": 2
+  },
+  {
+   "term": "atomic force microscopy",
+   "type": "Diagnostic",
+   "quote": "Atomic force microscopy (AFM) (Bruker Innova) was used to analyze specific samples in three dimensions to give precise surface morphology to better understand the early-stages and annealing stages of fuzz.",
+   "page": 2
+  },
+  {
+   "term": "optical reflectivity",
+   "type": "Diagnostic",
+   "quote": "Optical reflectivity is used to better understand the surface roughening caused by the fuzz growth.",
+   "page": 2
+  },
+  {
+   "term": "x-ray diffraction",
+   "type": "Diagnostic",
+   "quote": "XRD data provides information on any preferential crystallographic orientation in fuzz growth alongside lattice parameters, crystallite size, and lattice strain which is common in irradiated materials [25,26].",
+   "page": 3
+  },
+  {
+   "term": "x-ray photoelectron spectroscopy",
+   "type": "Diagnostic",
+   "quote": "XPS is used to investigate the oxidation of fuzz features to better understand structural changes.",
+   "page": 3
+  },
+  {
+   "term": "ImageJ",
+   "type": "Software",
+   "quote": "ImageJ, an open-source software, was used for post-analysis of SEM micrographs to adjust the contrast and brightness of images and measure features accurately [20,21].",
+   "page": 2
+  },
+  {
+   "term": "Gwyddion",
+   "type": "Software",
+   "quote": "Gwyddion, an open source scanning probe analysis software, was used for 1D flattening of collected AFM data and to analyze the 3D morphology [22].",
+   "page": 2
+  },
+  {
+   "term": "CasaXPS",
+   "type": "Software",
+   "quote": "Data analysis was performed with CasaXPS, using Shirley background subtraction, and the curves were fit using a convolution of Gaussian and Lorentzian peaks",
+   "page": 3
+  },
+  {
+   "term": "fuzz annealing",
+   "type": "Phenomenon",
+   "quote": "This phenomenon of reduced fuzz formation is attributed to annealing and has been observed to occur between 1200 K \u2013 1400 K in previous He irradiation of W studies [37\u201339].",
+   "page": 4
+  },
+  {
+   "term": "adatom diffusion",
+   "type": "Phenomenon",
+   "quote": "Adatom diffusion is also affected by the material composition, and it has been observed experimentally that Re slightly inhibits adatom diffusion in W-Re substitutional alloys for the (110) orientation",
+   "page": 3
+  },
+  {
+   "term": "shear modulus",
+   "type": "Quantity",
+   "quote": "Another possibility for increased bubble size with increasing Re concentration is that the shear modulus of W-Re alloys is reduced at all temperatures, providing its increased ductility [35].",
+   "page": 3
+  },
+  {
+   "term": "fuzz depth",
+   "type": "Quantity",
+   "quote": "The depth of the pure W and W-5Re samples irradiated at 1100 K was 610 \u00b1 80 nm and 625 \u00b1 60 nm respectively.",
+   "page": 6
+  },
+  {
+   "term": "lattice microstrain",
+   "type": "Quantity",
+   "quote": "A threefold increased gain in microstrain is thus observed in the W-0Re over W-5Re.",
+   "page": 7
+  },
+  {
+   "term": "Williamson-Hall method",
+   "type": "Method",
+   "quote": "The microstrain can be calculated using the Williamson-Hall approach such that [26]:",
+   "page": 7
+  },
+  {
+   "term": "focused ion beam cross-sectioning",
+   "type": "Diagnostic",
+   "quote": "FIB platinum deposition and subsequent milling was conducted on samples that experienced dense fuzz growth, yet at a low enough temperature such that annealing/healing of the fuzz is not expected.",
+   "page": 5
+  },
+  {
+   "term": "thermal desorption spectroscopy",
+   "type": "Diagnostic",
+   "quote": "This was observed via thermal desorption spectroscopy (TDS) analysis in previous studies, although irradiated at a much higher incident helium energy of 30 keV [40].",
+   "page": 4
+  },
+  {
+   "term": "surface oxide",
+   "type": "Material",
+   "quote": "Notably, oxidation increases between 900 and 1100 K, likely due to enhanced surface modifications and increased fuzz growth.",
+   "page": 8
+  },
+  {
+   "term": "divertor",
+   "type": "Component",
+   "quote": "These findings along with the increased ductility and DBTT operating window of W-Re motivate future studies of W-alloy divertor materials.",
+   "page": 9
+  }
+ ],
+ "relations": [
+  {
+   "subject": "helium bubble",
+   "predicate": "CAUSES",
+   "object": "tungsten fuzz",
+   "quote": "When bombarded by low-energy helium (He) ions it is found that surface nano-tendrils grow on the surface due to He bubbles coalescing below the surface [6].",
+   "page": 1
+  },
+  {
+   "subject": "rhenium",
+   "predicate": "INHIBITS",
+   "object": "adatom diffusion",
+   "quote": "it has been observed experimentally that Re slightly inhibits adatom diffusion in W-Re substitutional alloys for the (110) orientation",
+   "page": 3
+  },
+  {
+   "subject": "tungsten-rhenium alloy",
+   "predicate": "HAS_REDUCED",
+   "object": "shear modulus",
+   "quote": "the shear modulus of W-Re alloys is reduced at all temperatures, providing its increased ductility [35].",
+   "page": 3
+  },
+  {
+   "subject": "fuzz annealing",
+   "predicate": "REDUCES",
+   "object": "tungsten fuzz",
+   "quote": "This phenomenon of reduced fuzz formation is attributed to annealing and has been observed to occur between 1200 K \u2013 1400 K in previous He irradiation of W studies [37\u201339].",
+   "page": 4
+  },
+  {
+   "subject": "tungsten fuzz",
+   "predicate": "REDUCES",
+   "object": "optical reflectivity",
+   "quote": "The dense fuzz region formed between 1000 K to 1200 K for all samples has significantly less reflectivity, where the lowest value is ~4 % for all samples.",
+   "page": 5
+  },
+  {
+   "subject": "ImageJ",
+   "predicate": "MEASURES",
+   "object": "fuzz depth",
+   "quote": "Using ImageJ the depth of the fuzz was measured for each sample, where the start of the fuzz in relation to the deposited",
+   "page": 5
+  },
+  {
+   "subject": "Williamson-Hall method",
+   "predicate": "MEASURES",
+   "object": "lattice microstrain",
+   "quote": "The microstrain can be calculated using the Williamson-Hall approach such that [26]:",
+   "page": 7
+  },
+  {
+   "subject": "tungsten fuzz",
+   "predicate": "INCREASES",
+   "object": "surface oxide",
+   "quote": "Notably, oxidation increases between 900 and 1100 K, likely due to enhanced surface modifications and increased fuzz growth.",
+   "page": 8
+  },
+  {
+   "subject": "Gwyddion",
+   "predicate": "ANALYZES",
+   "object": "atomic force microscopy",
+   "quote": "Gwyddion, an open source scanning probe analysis software, was used for 1D flattening of collected AFM data and to analyze the 3D morphology [22].",
+   "page": 2
+  },
+  {
+   "subject": "FISPACT",
+   "predicate": "SIMULATES",
+   "object": "neutron transmutation",
+   "quote": "Previous studies have estimated W transmutation products inside a fusion power plant using the FISPACT code [12].",
+   "page": 1
+  },
+  {
+   "subject": "tungsten fuzz",
+   "predicate": "CONTAMINATES",
+   "object": "fusion plasma",
+   "quote": "The nano-tendrils, typically called W-fuzz, have a much lower thermal conductivity and are fragile, thus under normal reactor operations, they may break off and contaminate the fusion plasma [7,8].",
+   "page": 1
+  },
+  {
+   "subject": "x-ray photoelectron spectroscopy",
+   "predicate": "MEASURES",
+   "object": "surface oxide",
+   "quote": "XPS is used to investigate the oxidation of fuzz features to better understand structural changes.",
+   "page": 3
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "paper": "Calderoni_2011_Tritium_Permeability_report.pdf",
+ "entities": [
+  {
+   "term": "tritium permeability",
+   "type": "Quantity",
+   "quote": "The tritium permeability of Incoloy 800H and Inconel 617 was measured in the range 650 to 950\u00b0C at concentrations varying from 1.5 to 6 ppmv tritium in helium.",
+   "page": 16
+  },
+  {
+   "term": "Incoloy 800H",
+   "type": "Material",
+   "quote": "Presently, alloys that are candidates for high-temperature structural components are Incoloy 800H, Inconel 617, and Haynes 230.",
+   "page": 13
+  },
+  {
+   "term": "Inconel 617",
+   "type": "Material",
+   "quote": "Hydrogen permeability data have been published for Inconel 617, but only in two literature reports and for partial pressures of hydrogen greater than one atmosphere",
+   "page": 7
+  },
+  {
+   "term": "Haynes 230",
+   "type": "Material",
+   "quote": "No permeability data for Haynes 230 have been found.",
+   "page": 13
+  },
+  {
+   "term": "Next Generation Nuclear Plant",
+   "type": "Device",
+   "quote": "The U.S. Department of Energy (DOE) has selected the very high temperature reactor (VHTR) concept for the Next Generation Nuclear Plant (NGNP).",
+   "page": 13
+  },
+  {
+   "term": "tritium",
+   "type": "Particle",
+   "quote": "Tritium is a radioactive isotope of hydrogen.",
+   "page": 13
+  },
+  {
+   "term": "permeation measurement system",
+   "type": "System",
+   "quote": "consists of two counter-flowing gas flow loops separated by the heated tubular test sample.",
+   "page": 17
+  },
+  {
+   "term": "ion chamber",
+   "type": "Diagnostic",
+   "quote": "Detection of tritium diffusing into the secondary chamber is done using a Tyne Engineering Model 7000-TC-002-C ion chamber system that is designed explicitly for detection of tritium.",
+   "page": 21
+  },
+  {
+   "term": "quadrupole mass spectrometer",
+   "type": "Diagnostic",
+   "quote": "The concentration of the permeated hydrogen gas in the helium of the secondary gas loop is measured by a quadrupole mass spectrometer and, in tritium measurements, by an ion chamber.",
+   "page": 17
+  },
+  {
+   "term": "infrared thermal imaging system",
+   "type": "Diagnostic",
+   "quote": "The temperature of the heated area of the test sample is monitored by an infrared thermal imaging system mounted external to the glove box.",
+   "page": 22
+  },
+  {
+   "term": "induction heater",
+   "type": "Heating",
+   "quote": "The test sample is heated by a radio frequency induction heater, the copper coils external to the quartz chamber, as shown in Figure 4.",
+   "page": 22
+  },
+  {
+   "term": "labview",
+   "type": "Software",
+   "quote": "The pressure and mass flow controllers are controlled through a LabVIEW process control software interface.",
+   "page": 21
+  },
+  {
+   "term": "sieverts' law",
+   "type": "Model",
+   "quote": "The well-known equilibrium relation between T2 partial pressure in the gas PT2and the T atom concentration CT at the interface is Sieverts\u2019 law,15",
+   "page": 31
+  },
+  {
+   "term": "fick's law",
+   "type": "Model",
+   "quote": "The T atoms in the metal diffuse through it according to Fick\u2019s law, which gives the constant flux J",
+   "page": 31
+  },
+  {
+   "term": "arrhenius law",
+   "type": "Model",
+   "quote": "The permeability K is temperature dependent, and follows an Arrhenius law,",
+   "page": 32
+  },
+  {
+   "term": "activation energy",
+   "type": "Quantity",
+   "quote": "Q is the activation energy of permeation, R is the universal gas constant, and T is absolute temperature.",
+   "page": 32
+  },
+  {
+   "term": "permeability constant",
+   "type": "Quantity",
+   "quote": "where: K0 is the temperature-independent permeability constant, Q is the activation energy of permeation",
+   "page": 32
+  },
+  {
+   "term": "hydrogen background",
+   "type": "Quantity",
+   "quote": "In reality, prior measurements11 found a persistent H2 background of around 16 ppm.",
+   "page": 37
+  },
+  {
+   "term": "tritium storage and assay system",
+   "type": "System",
+   "quote": "The first step utilizes the Tritium Storage and Assay System (SAS) to fill an 11 cc cylinder with a known quantity of tritium.",
+   "page": 27
+  },
+  {
+   "term": "depleted uranium bed",
+   "type": "Component",
+   "quote": "At room temperature, a DU bed acts as a vacuum pump that getters all of the hydrogen isotopes.",
+   "page": 27
+  },
+  {
+   "term": "temperature distribution",
+   "type": "Quantity",
+   "quote": "The analytical solution for 1D heat conduction with fixed end temperatures and constant heat generation is quadratic; the data were well fit with this form.",
+   "page": 23
+  },
+  {
+   "term": "non-linear least-squares fit",
+   "type": "Method",
+   "quote": "The parameters K0 and Q are determined by fitting a discretized form of the above integral equation to the measured permeation data with an iterative, non-linear least-squares procedure.",
+   "page": 33
+  },
+  {
+   "term": "scanning electron microscopy",
+   "type": "Diagnostic",
+   "quote": "The actual wall thickness was determined by scanning electron microscopy (SEM) of radially sectioned and polished samples.",
+   "page": 25
+  },
+  {
+   "term": "oxidation state",
+   "type": "Quantity",
+   "quote": "Permeability is affected by the oxidation state of the metal surface.",
+   "page": 29
+  }
+ ],
+ "relations": [
+  {
+   "subject": "ion chamber",
+   "predicate": "MEASURES",
+   "object": "tritium",
+   "quote": "Detection of tritium diffusing into the secondary chamber is done using a Tyne Engineering Model 7000-TC-002-C ion chamber system that is designed explicitly for detection of tritium.",
+   "page": 21
+  },
+  {
+   "subject": "quadrupole mass spectrometer",
+   "predicate": "MEASURES",
+   "object": "hydrogen background",
+   "quote": "The concentration of the permeated hydrogen gas in the helium of the secondary gas loop is measured by a quadrupole mass spectrometer and, in tritium measurements, by an ion chamber.",
+   "page": 17
+  },
+  {
+   "subject": "infrared thermal imaging system",
+   "predicate": "MEASURES",
+   "object": "temperature distribution",
+   "quote": "an infrared thermal imaging system for measuring the temperature distribution in the heated sample.",
+   "page": 44
+  },
+  {
+   "subject": "induction heater",
+   "predicate": "HEATS",
+   "object": "permeation measurement system",
+   "quote": "The test sample is heated by a radio frequency induction heater, the copper coils external to the quartz chamber, as shown in Figure 4.",
+   "page": 22
+  },
+  {
+   "subject": "labview",
+   "predicate": "CONTROLS",
+   "object": "induction heater",
+   "quote": "The induction heater is controlled by the National Instruments LabVIEW process control software interface",
+   "page": 22
+  },
+  {
+   "subject": "permeation measurement system",
+   "predicate": "MEASURES",
+   "object": "tritium permeability",
+   "quote": "the tritium permeability of Inconel 617 and Incoloy 800H was determined using a measurement system designed and fabricated at Idaho National Laboratory (INL).",
+   "page": 7
+  },
+  {
+   "subject": "tritium permeability",
+   "predicate": "EVALUATED_ON",
+   "object": "Incoloy 800H",
+   "quote": "The tritium permeability of Incoloy 800H and Inconel 617 was measured in the temperature range 650 to 950\u00b0C",
+   "page": 7
+  },
+  {
+   "subject": "tritium permeability",
+   "predicate": "EVALUATED_ON",
+   "object": "Inconel 617",
+   "quote": "The tritium permeability of Incoloy 800H and Inconel 617 was measured in the temperature range 650 to 950\u00b0C",
+   "page": 7
+  },
+  {
+   "subject": "oxidation state",
+   "predicate": "AFFECTS",
+   "object": "tritium permeability",
+   "quote": "Permeability is affected by the oxidation state of the metal surface.",
+   "page": 29
+  },
+  {
+   "subject": "hydrogen background",
+   "predicate": "INFLUENCES",
+   "object": "tritium permeability",
+   "quote": "made different assumptions about the measured primary tritium concentration and the background hydrogen concentration, both of which influence tritium permeability.",
+   "page": 44
+  },
+  {
+   "subject": "tritium storage and assay system",
+   "predicate": "SUPPLIES",
+   "object": "tritium",
+   "quote": "The Tritium SAS provided tritium for these experiments.",
+   "page": 27
+  },
+  {
+   "subject": "depleted uranium bed",
+   "predicate": "STORES",
+   "object": "tritium",
+   "quote": "Tritium is stored in the SAS on two 47 g depleted uranium (DU) beds, each capable of holding 17000 Ci of tritium.",
+   "page": 27
+  },
+  {
+   "subject": "non-linear least-squares fit",
+   "predicate": "DETERMINES",
+   "object": "activation energy",
+   "quote": "The parameters K0 and Q are determined by fitting a discretized form of the above integral equation to the measured permeation data with an iterative, non-linear least-squares procedure.",
+   "page": 33
+  },
+  {
+   "subject": "tritium permeability",
+   "predicate": "FOLLOWS",
+   "object": "arrhenius law",
+   "quote": "The permeability K is temperature dependent, and follows an Arrhenius law,",
+   "page": 32
+  }
+ ]
+}

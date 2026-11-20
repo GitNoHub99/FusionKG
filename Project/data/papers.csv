@@ -1,34 +1,34 @@
 file,title,authors,year,topic,use_first
-Baldwin_Doerner_2017_Hydrogen_isotope_transport.pdf,Baldwin Doerner 2017 Hydrogen isotope transport,,,other,0
-Banerjee_2024_Nucl._Fusion_64_086010.pdf,Decoupling of peeling and ballooning thresholds for pedestal stability and reduction in ELM frequency via enhanced turbulence with edge electron cyclotron heating in DIII-D,Banerjee; Barada; Chrystal; Groebner; et al.,2024.0,ELM,1
-Behavior of tungsten under irradiation and plasma interaction.pdf,Behavior of tungsten under irradiation and plasma interaction,,,other,0
-Bohm_Lindley_2023_Chlorine_salt_breeder_blanket_manuscript.pdf,Bohm Lindley 2023 Chlorine salt breeder blanket manuscript,,,other,0
-Calderoni_2011_Tritium_Permeability_report.pdf,Calderoni 2011 Tritium Permeability report,,,other,0
-Designing tungsten armoured plasma facing components to pulsed heat loads in magnetic fusion machines.pdf,Designing tungsten armoured plasma facing components to pulsed heat loads in magnetic fusion machines,,,other,0
-Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite.pdf,Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite,,,other,0
-Dominguez-Palacios_2025_Energetic_ions_ELMs.pdf,Effect of energetic ions on edge-localized modes in tokamak plasmas,Dominguez-Palacios; Futatani; Garcia-Munoz; Viezzer; et al.,2025.0,ELM,1
-Ernst_2024_Divertor_heat_flux_broadening_manuscript.pdf,Ernst 2024 Divertor heat flux broadening manuscript,,,other,0
-Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript.pdf,3D Two-Temperature MHD Modeling of Fast Thermal Quenches Due To Injected Impurities in Tokamaks,Ferraro; Lyons; Kim; Liu; Jardin,2019.0,disruption,1
-Gong_2025_Multiscale_fusion_steel.pdf,Gong 2025 Multiscale fusion steel,,,other,0
-Guillemaut_2015_Ion_target_impact_energy_JET_manuscript.pdf,Ion target impact energy during Type I ELMs in JET ITER-like Wall,Guillemaut; et al.,2015.0,ELM,1
-Howard_2025_Triple_ion_beam_neutron_irradiation.pdf,Howard 2025 Triple ion beam neutron irradiation,,,other,0
-Imada_2024_Nucl._Fusion_64_086002.pdf,Observation of a new pedestal stability regime in MAST Upgrade H-mode plasmas,Imada; et al.,2024.0,ELM,1
-Irradiation hardening and mechanical behavior of K-RAFM steels subjected to Fe ion irradiation at doses up to 20 dpa.pdf,Irradiation hardening and mechanical behavior of K-RAFM steels subjected to Fe ion irradiation at doses up to 20 dpa,,,other,0
-Jepeal_Hartwig_2020_Intermediate_energy_proton_irradiation_preprint.pdf,Jepeal Hartwig 2020 Intermediate energy proton irradiation preprint,,,other,0
-Kleiner_Ferraro_2025_Disruption_mitigation_SPARC.pdf,Extended-MHD simulations of disruption mitigation via massive gas injection in SPARC,Kleiner; Ferraro; et al.,2025.0,disruption,1
-Leide_2025_Deuterium_retention_SiC.pdf,Leide 2025 Deuterium retention SiC,,,other,0
-Microstructure evolution and hardening of helium-irradiated tungsten.pdf,Microstructure evolution and hardening of helium-irradiated tungsten,,,other,0
-Modeling and simulation for surface helium effect on hydrogen isotopes diffusion and trapping-detrapping behavior in plasma facing materials.pdf,Modeling and simulation for surface helium effect on hydrogen isotopes diffusion and trapping-detrapping behavior in plasma facing materials,,,other,0
-Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge.pdf,Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge,Li; Diamond; Chen; et al.,2025.0,ELM,1
-Murari_2024_Control_oriented_disruption_prediction.pdf,A control oriented strategy of disruption prediction to avoid the configuration collapse of tokamak reactors,Murari; Rossi; Craciunescu; Vega; Gelfusa,2024.0,disruption,1
-Nelson_2024_ELM_free_negative_triangularity_DIII-D_arxiv.pdf,Characterization of the ELM-free Negative Triangularity Edge on DIII-D,Nelson; Schmitz; Cote; Paz-Soldan; et al.,2024.0,ELM,1
-P.B._Snyder_2004_Nucl._Fusion_44_320.pdf,ELMs and constraints on the H-mode pedestal: peeling-ballooning stability calculation and comparison with experiment,Snyder; et al.,2004.0,ELM,1
-Paidpilli_Selvamanickam_2024_REBCO_tapes.pdf,Paidpilli Selvamanickam 2024 REBCO tapes,,,other,0
-Performance of W and W-Re alloys under low-energy He+ ion irradiations at relevant nuclear fusion environments.pdf,Performance of W and W-Re alloys under low-energy He+ ion irradiations at relevant nuclear fusion environments,,,other,0
-Plasma heat load in the toroidal gaps of the ITER-like plasma facing units in WEST tokamak.pdf,Plasma heat load in the toroidal gaps of the ITER-like plasma facing units in WEST tokamak,,,other,0
-Review of the tungsten thermal conductivity in a fusion power reactor.pdf,Review of the tungsten thermal conductivity in a fusion power reactor,,,other,0
-Simon_2025_TMAP8_manuscript.pdf,Simon 2025 TMAP8 manuscript,,,other,0
-Spangher_2025_DisruptionBench.pdf,DisruptionBench and Complimentary New Models: Two Advancements in Machine Learning Driven Disruption Prediction,Spangher; Bonotto; Arnold; et al.,2025.0,disruption,1
-Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions.pdf,Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions,Aduloju; Smolentsev; Humrickhouse,2025.0,disruption,1
-Trevisan_2026_DisruptionPy.pdf,DisruptionPy: An open-source physics-based scientific framework for disruption analysis of fusion plasmas,Trevisan; Wei; Decker; Rea; Granetz,2026.0,disruption,1
-Ziegler_2010_SRIM_manuscript.pdf,Ziegler 2010 SRIM manuscript,,,other,0
+Baldwin_Doerner_2017_Hydrogen_isotope_transport.pdf,Hydrogen isotope transport across tungsten surfaces exposed to a fusion relevant He ion fluence,Baldwin; Doerner,2017,materials,1
+Banerjee_2024_Nucl._Fusion_64_086010.pdf,Decoupling of peeling and ballooning thresholds for pedestal stability and reduction in ELM frequency via enhanced turbulence with edge electron cyclotron heating in DIII-D,Banerjee; Barada; Chrystal; Groebner; et al.,2024,ELM,1
+Behavior of tungsten under irradiation and plasma interaction.pdf,Behavior of tungsten under irradiation and plasma interaction,Rieth; Doerner; Hasegawa; Ueda; Wirtz,2019,materials,1
+Bohm_Lindley_2023_Chlorine_salt_breeder_blanket_manuscript.pdf,Initial Neutronics Investigation of a Chlorine Salt Based Breeder Blanket,Bohm; Lindley,2023,blanket,1
+Calderoni_2011_Tritium_Permeability_report.pdf,Tritium Permeability of Incoloy 800H and Inconel 617,Calderoni; Humrickhouse; Pawelko; Shimada; Winston,2011,tritium,1
+Designing tungsten armoured plasma facing components to pulsed heat loads in magnetic fusion machines.pdf,Designing tungsten armoured plasma facing components to pulsed heat loads in magnetic fusion machines,Mitteau; Diez; Firdaouss,2024,heat load,1
+Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite.pdf,Deuterium plasma-driven permeation in chemical vapor deposition tungsten-copper composite,Sun; et al.,2025,tritium,1
+Dominguez-Palacios_2025_Energetic_ions_ELMs.pdf,Effect of energetic ions on edge-localized modes in tokamak plasmas,Dominguez-Palacios; Futatani; Garcia-Munoz; Viezzer; et al.,2025,ELM,1
+Ernst_2024_Divertor_heat_flux_broadening_manuscript.pdf,Broadening of the Divertor Heat Flux Profile in High Confinement Tokamak Fusion Plasmas with Edge Pedestals Limited by Turbulence in DIII-D,Ernst; Bortolon; Chang; Ku; Scotti; et al.,2024,heat load,1
+Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript.pdf,3D Two-Temperature MHD Modeling of Fast Thermal Quenches Due To Injected Impurities in Tokamaks,Ferraro; Lyons; Kim; Liu; Jardin,2019,disruption,1
+Gong_2025_Multiscale_fusion_steel.pdf,A multi-scale microstructure to address the strength-ductility trade off in high strength steel for fusion reactors,Gong; Kwok; Wang; Dawson; Goodall; Dye; Rainforth,2025,materials,1
+Guillemaut_2015_Ion_target_impact_energy_JET_manuscript.pdf,Ion target impact energy during Type I ELMs in JET ITER-like Wall,Guillemaut; et al.,2015,ELM,1
+Howard_2025_Triple_ion_beam_neutron_irradiation.pdf,Comparative Mechanical Properties Analysis of Triple Ion-Beam Irradiated and Neutron Irradiated Potential Plasma Facing Components,Howard; Frazer; Choi; Lupinacci; Parker; et al.,2025,materials,1
+Imada_2024_Nucl._Fusion_64_086002.pdf,Observation of a new pedestal stability regime in MAST Upgrade H-mode plasmas,Imada; et al.,2024,ELM,1
+Irradiation hardening and mechanical behavior of K-RAFM steels subjected to Fe ion irradiation at doses up to 20 dpa.pdf,Irradiation hardening and mechanical behavior of K-RAFM steels subjected to Fe ion irradiation at doses up to 20 dpa,Kim; Park; Lee; Kwon; Jin; et al.,2025,materials,1
+Jepeal_Hartwig_2020_Intermediate_energy_proton_irradiation_preprint.pdf,"Intermediate energy proton irradiation: rapid, high-fidelity materials testing for fusion and fission energy systems",Jepeal; Snead; Hartwig,2020,materials,1
+Kleiner_Ferraro_2025_Disruption_mitigation_SPARC.pdf,Extended-MHD simulations of disruption mitigation via massive gas injection in SPARC,Kleiner; Ferraro; et al.,2025,disruption,1
+Leide_2025_Deuterium_retention_SiC.pdf,Effect of microstructure and neutron irradiation defects on deuterium retention in SiC,Leide; Zhong; Fernandez-Victorio; Nguyen-Manh; Koyanagi,2025,tritium,1
+Microstructure evolution and hardening of helium-irradiated tungsten.pdf,Microstructure evolution and hardening of helium ion irradiated tungsten,Chai; Zhu; Guo; Wang; Yan; et al.,2025,materials,1
+Modeling and simulation for surface helium effect on hydrogen isotopes diffusion and trapping-detrapping behavior in plasma facing materials.pdf,Modeling and simulation for surface helium effect on hydrogen isotopes diffusion and trapping/detrapping behavior in plasma facing materials,Sun; Li; Zhang; Nakata; Zhao; et al.,2020,tritium,1
+Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge.pdf,Multi-scale Interaction Mechanism for Edge-Localized-Mode Suppression in the Tokamak Edge,Li; Diamond; Chen; et al.,2025,ELM,1
+Murari_2024_Control_oriented_disruption_prediction.pdf,A control oriented strategy of disruption prediction to avoid the configuration collapse of tokamak reactors,Murari; Rossi; Craciunescu; Vega; Gelfusa,2024,disruption,1
+Nelson_2024_ELM_free_negative_triangularity_DIII-D_arxiv.pdf,Characterization of the ELM-free Negative Triangularity Edge on DIII-D,Nelson; Schmitz; Cote; Paz-Soldan; et al.,2024,ELM,1
+P.B._Snyder_2004_Nucl._Fusion_44_320.pdf,ELMs and constraints on the H-mode pedestal: peeling-ballooning stability calculation and comparison with experiment,Snyder; et al.,2004,ELM,1
+Paidpilli_Selvamanickam_2024_REBCO_tapes.pdf,"40-meter-long REBCO tapes with critical current over 4,000 A/12 mm at 4.2 K and 13 T by advanced MOCVD",Paidpilli; Goel; Sarangi; Chen; Galstyan; et al.,2024,magnets,1
+Performance of W and W-Re alloys under low-energy He+ ion irradiations at relevant nuclear fusion environments.pdf,Performance of W and W-Re alloys under low-energy He+ ion irradiations at relevant nuclear fusion environments,Ray; Tripathi; Johnson; Hassanein,2026,materials,1
+Plasma heat load in the toroidal gaps of the ITER-like plasma facing units in WEST tokamak.pdf,Plasma heat load in the toroidal gaps of the ITER-like plasma facing units in WEST tokamak,Tichit; Aumeunier; Corre; Dejarnac; et al.,2025,heat load,1
+Review of the tungsten thermal conductivity in a fusion power reactor.pdf,Review of the tungsten thermal conductivity in a fusion power reactor,Moller; Terra,2026,materials,1
+Simon_2025_TMAP8_manuscript.pdf,"MOOSE-based Tritium Migration Analysis Program, Version 8 (TMAP8) for advanced open-source tritium transport and fuel cycle modeling",Simon; Icenhour; Singh; Lindsay; et al.,2025,tritium,1
+Spangher_2025_DisruptionBench.pdf,DisruptionBench and Complimentary New Models: Two Advancements in Machine Learning Driven Disruption Prediction,Spangher; Bonotto; Arnold; et al.,2025,disruption,1
+Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions.pdf,Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions,Aduloju; Smolentsev; Humrickhouse,2025,disruption,1
+Trevisan_2026_DisruptionPy.pdf,DisruptionPy: An open-source physics-based scientific framework for disruption analysis of fusion plasmas,Trevisan; Wei; Decker; Rea; Granetz,2026,disruption,1
+Ziegler_2010_SRIM_manuscript.pdf,SRIM - The Stopping and Range of Ions in Matter (2010),Ziegler; Ziegler; Biersack,2010,software,1

@@ -2,193 +2,212 @@
  "paper": "Kleiner_Ferraro_2025_Disruption_mitigation_SPARC.pdf",
  "entities": [
   {
-   "term": "disruption",
-   "type": "Phenomenon",
-   "quote": "Disruptions are a sudden loss of thermal energy and plasma current.",
-   "page": 3
-  },
-  {
-   "term": "massive gas injection",
-   "type": "Method",
-   "quote": "We present extended-magnetohydrodynamic (MHD) simulations of disruption mitigation via massive gas injection (MGI) in SPARC.",
-   "page": 2
-  },
-  {
-   "term": "disruption mitigation system",
-   "type": "System",
-   "quote": "the machine needs to be equipped with an effective disruption mitigation system (DMS)",
-   "page": 3
-  },
-  {
-   "term": "thermal quench",
-   "type": "Phase",
-   "quote": "the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)",
-   "page": 4
-  },
-  {
-   "term": "current quench",
-   "type": "Phase",
-   "quote": "the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)",
-   "page": 4
-  },
-  {
-   "term": "sawtooth",
-   "type": "Phenomenon",
-   "quote": "As a result of the q = 1 surface in the SPARC baseline case a sawtooth is observed early in the simulations.",
-   "page": 2
-  },
-  {
-   "term": "plasma current",
-   "type": "Quantity",
-   "quote": "The initial plasma current is Ip = 8.8 MA at an on-axis magnetic field of B0 = 12.2 T",
-   "page": 4
-  },
-  {
-   "term": "magnetic field",
-   "type": "Quantity",
-   "quote": "The initial plasma current is Ip = 8.8 MA at an on-axis magnetic field of B0 = 12.2 T",
-   "page": 4
-  },
-  {
-   "term": "safety factor",
-   "type": "Quantity",
-   "quote": "The central safety factor value is below one, and thus the plasma is prone to developing a sawtooth instability.",
+   "term": "M3D-C1",
+   "type": "Software",
+   "quote": "Nonlinear 3D simulations are performed with the initial value code M3D-C1, which implements an extended-MHD model derived from the Braginskii equations [25].",
    "page": 4
   },
   {
    "term": "SPARC",
    "type": "Device",
-   "quote": "is currently under construction by Commonwealth Fusion Systems in Devens, Massachusetts",
+   "quote": "SPARC is a modern tokamak that follows the high-field path [3] to achieve a net fusion energy gain using high-temperature superconducting magnets [4]",
    "page": 3
   },
   {
-   "term": "M3D-C1",
+   "term": "massive gas injection",
+   "type": "Method",
+   "quote": "Besides (shattered) pellet injection [12, 13], MGI has been shown to be effective in the rapid shutdown of plasmas [14] by radiating part of the stored energy.",
+   "page": 3
+  },
+  {
+   "term": "disruption",
+   "type": "Event",
+   "quote": "Disruptions are a sudden loss of thermal energy and plasma current.",
+   "page": 3
+  },
+  {
+   "term": "KPRAD",
    "type": "Software",
-   "quote": "Recent developments to the M3D-C1 code enable higher fidelity modeling of disruptions",
-   "page": 2
+   "quote": "Atomic processes such as ionization, recombination and radiation are included via the KPRAD module [22], which has been coupled with M3D-C1 [15].",
+   "page": 4
   },
   {
-   "term": "tungsten",
-   "type": "Material",
-   "quote": "disruptions in SPARC can result in heat flux high enough to melt the surface of the tungsten plasma-facing components",
+   "term": "disruption mitigation system",
+   "type": "System",
+   "quote": "dis- ruptions are likely to occur in SPARC and the machine needs to be equipped with an effective disruption mitigation system (DMS).",
    "page": 3
   },
   {
-   "term": "heat load",
-   "type": "Quantity",
-   "quote": "Strong heat loads, especially in the divertor region as well as forces on the vessel occur as a result of disruptions",
-   "page": 3
-  },
-  {
-   "term": "neon",
-   "type": "Material",
-   "quote": "the projection was for SPARC to use a mixture of neutral Ne and ionized D in a ratio of 1:10",
-   "page": 7
-  },
-  {
-   "term": "safety factor",
-   "type": "Quantity",
-   "quote": "The SPARC PRD equilibrium exhibits an on-axis safety factor below unity with a rational q = 1 surface",
-   "page": 7
-  },
-  {
-   "term": "stochastic magnetic field",
-   "type": "Phenomenon",
-   "quote": "In the late TQ the plasma becomes stochastic",
+   "term": "thermal quench",
+   "type": "Phase",
+   "quote": "In the late TQ the plasma becomes stochastic, which coin- cides with the onset of a broad spectrum of toroidal modes seen in figure 4(b).",
    "page": 8
-  },
-  {
-   "term": "eddy current",
-   "type": "Phenomenon",
-   "quote": "toroidal eddy currents are formed in the inner vacuum vessel in between the port regions",
-   "page": 8
-  },
-  {
-   "term": "radiated power",
-   "type": "Quantity",
-   "quote": "In both cases more than 95% of the energy are radiated, while only about 2.1 MJ are conducted through the wall.",
-   "page": 9
-  },
-  {
-   "term": "vertical displacement",
-   "type": "Phenomenon",
-   "quote": "With six injectors this code diagnostic indicates a maximum vertical displacement of about 10 cm",
-   "page": 10
   },
   {
    "term": "current quench",
    "type": "Phase",
-   "quote": "In both scenarios the CQ is very fast with a duration of only about 2.2 ms in the case of two injectors and 2 ms with six injectors",
+   "quote": "In both scenarios the CQ is very fast with a dur- ation of only about 2.2 ms in the case of two injectors and 2 ms with six injectors, respectively.",
    "page": 9
   },
   {
-   "term": "plasma current",
+   "term": "sawtooth instability",
+   "type": "Phenomenon",
+   "quote": "The central safety factor value is below one, and thus the plasma is prone to developing a saw- tooth instability.",
+   "page": 4
+  },
+  {
+   "term": "toroidal peaking factor",
    "type": "Quantity",
-   "quote": "Towards the end of the TQ an increase in plasma current is observed between 3 ms and 4 ms just before the start of the CQ.",
+   "quote": "To estimate the toroidal spread of radiation and to get an estim- ate on peak radiative heat loads on the first wall we calculate the TPF for radiated power.",
+   "page": 12
+  },
+  {
+   "term": "radiated power",
+   "type": "Quantity",
+   "quote": "The radiated power, associated with charge state k is calculated as Prad,k = nkneLk",
+   "page": 4
+  },
+  {
+   "term": "neon",
+   "type": "Material",
+   "quote": "At the time when these simulations were carried out the projection was for SPARC to use a mixture of neutral Ne and ionized D in a ratio of 1:10.",
+   "page": 7
+  },
+  {
+   "term": "wall forces",
+   "type": "Quantity",
+   "quote": "The strongest force is the axisymmetric radial force, which peaks at 40 MN during and after the CQ and points inwards in both injector cases.",
+   "page": 11
+  },
+  {
+   "term": "vertical displacement event",
+   "type": "Event",
+   "quote": "There is no substantial vertical movement of the plasma during the rapid shutdown, i.e. we observe neither a hot or cold ver- tical displacement event (VDE).",
    "page": 9
   },
   {
-   "term": "electron temperature",
-   "type": "Quantity",
-   "quote": "Te drops rapidly with the onset of the CQ",
+   "term": "eddy currents",
+   "type": "Phenomenon",
+   "quote": "In these phases toroidal eddy currents are formed in the inner vacuum vessel in between the port regions, where such currents are suppressed due to anisotropic resistiv- ity.",
+   "page": 8
+  },
+  {
+   "term": "anisotropic resistivity",
+   "type": "Model",
+   "quote": "These ports are represented in the model in terms of axisymmet- ric regions of anisotropic resistivity",
+   "page": 5
+  },
+  {
+   "term": "runaway electrons",
+   "type": "Particle",
+   "quote": "The magnetic topology during a rapid shutdown can affect the formation of runaway electrons [33, 34].",
+   "page": 13
+  },
+  {
+   "term": "magnetic stochasticity",
+   "type": "Phenomenon",
+   "quote": "At 3 ms the magnetic field is fully stochastic (figure 11(e)) before the magnetic surfaces start to reform during the CQ.",
+   "page": 14
+  },
+  {
+   "term": "1/1 magnetic island",
+   "type": "Phenomenon",
+   "quote": "The formation of this island coin- cides with sawtooth onset as seen from figure 4.",
+   "page": 14
+  },
+  {
+   "term": "SPARC primary reference discharge",
+   "type": "Configuration",
+   "quote": "the SPARC PRD, which is a projected double-null diverted equilibrium with DT fueling in H-mode, maximizing fusion gain [24].",
+   "page": 4
+  },
+  {
+   "term": "Spitzer resistivity",
+   "type": "Model",
+   "quote": "Plasma resistivity is calculated according to the well known Spitzer resistivity model.",
+   "page": 4
+  },
+  {
+   "term": "ITPA scaling",
+   "type": "Model",
+   "quote": "The observed CQ is faster than the prediction of the ITPA scaling [29], which yields a minimum CQ duration of 3 ms for the given SPARC equilib- rium.",
    "page": 9
+  },
+  {
+   "term": "thermal conductivity",
+   "type": "Quantity",
+   "quote": "The amount of energy that is lost via con- duction strongly depends on the value of thermal conduct- ivity \u03ba that is imposed on the plasma.",
+   "page": 8
+  },
+  {
+   "term": "ADPAK",
+   "type": "Software",
+   "quote": "Lk is the radiation rate, which is taken from the ADPAK database [28].",
+   "page": 4
   }
  ],
  "relations": [
   {
-   "subject": "massive gas injection",
-   "predicate": "MITIGATES",
-   "object": "disruption",
-   "quote": "MGI has been shown to be effective in the rapid shutdown of plasmas",
-   "page": 3
-  },
-  {
-   "subject": "disruption",
-   "predicate": "CAUSES",
-   "object": "heat load",
-   "quote": "Strong heat loads, especially in the divertor region as well as forces on the vessel occur as a result of disruptions",
-   "page": 3
-  },
-  {
-   "subject": "disruption",
-   "predicate": "DAMAGES",
-   "object": "tungsten",
-   "quote": "disruptions in SPARC can result in heat flux high enough to melt the surface of the tungsten plasma-facing components",
-   "page": 3
-  },
-  {
-   "subject": "disruption",
-   "predicate": "HAS_PHASE",
-   "object": "thermal quench",
-   "quote": "the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)",
-   "page": 4
-  },
-  {
-   "subject": "disruption",
-   "predicate": "HAS_PHASE",
-   "object": "current quench",
-   "quote": "the evolution of flux surfaces and formation of stochasticity throughout the thermal quench (TQ) and current quench (CQ)",
-   "page": 4
-  },
-  {
-   "subject": "safety factor",
-   "predicate": "CAUSES",
-   "object": "sawtooth",
-   "quote": "The central safety factor value is below one, and thus the plasma is prone to developing a sawtooth instability.",
-   "page": 4
-  },
-  {
    "subject": "M3D-C1",
    "predicate": "SIMULATES",
    "object": "massive gas injection",
-   "quote": "We demonstrate that M3D-C1 can model a rapid shutdown via MGI using narrow and more realistic gas plumes than in previous simulations.",
-   "page": 2
+   "quote": "Extended-MHD simulations of rapid plasma shutdowns via MGI in SPARC were performed with the M3D-C1 code.",
+   "page": 14
+  },
+  {
+   "subject": "KPRAD",
+   "predicate": "COUPLED_WITH",
+   "object": "M3D-C1",
+   "quote": "Atomic processes such as ionization, recombination and radiation are included via the KPRAD module [22], which has been coupled with M3D-C1 [15].",
+   "page": 4
   },
   {
    "subject": "massive gas injection",
+   "predicate": "MITIGATES",
+   "object": "disruption",
+   "quote": "Following the successful deployment of massive gas injection (MGI) to mitigate disruptions [8, 9] on many exist- ing tokamaks including Alcator C-MOD [10, 11]",
+   "page": 3
+  },
+  {
+   "subject": "disruption mitigation system",
+   "predicate": "BASED_ON",
+   "object": "massive gas injection",
+   "quote": "the SPARC DMS will be based on the same method.",
+   "page": 3
+  },
+  {
+   "subject": "SPARC primary reference discharge",
    "predicate": "CAUSES",
-   "object": "thermal quench",
-   "quote": "These difficulties were not seen in the two and six injector simulations, where a radiative TQ is observed.",
+   "object": "sawtooth instability",
+   "quote": "The SPARC PRD equilibrium exhibits an on-axis safety factor below unity with a rational q = 1 surface at \u03c8N = 0.25, as seen in figure 1(b). This leads to the onset of a sawtooth instabil- ity early in the simulations.",
+   "page": 7
+  },
+  {
+   "subject": "anisotropic resistivity",
+   "predicate": "SUPPRESSES",
+   "object": "eddy currents",
+   "quote": "In these phases toroidal eddy currents are formed in the inner vacuum vessel in between the port regions, where such currents are suppressed due to anisotropic resistiv- ity.",
+   "page": 8
+  },
+  {
+   "subject": "massive gas injection",
+   "predicate": "REDUCES",
+   "object": "toroidal peaking factor",
+   "quote": "Hence, using the six injector configur- ation leads to more equally distributed heat loads than using only two injectors.",
+   "page": 12
+  },
+  {
+   "subject": "sawtooth instability",
+   "predicate": "DOES_NOT_AFFECT",
+   "object": "radiated power",
+   "quote": "Due to a lack of impurity mixing into the core the saw- tooth instability has no effect on radiation.",
+   "page": 14
+  },
+  {
+   "subject": "current quench",
+   "predicate": "FASTER_THAN",
+   "object": "ITPA scaling",
+   "quote": "The observed CQ is faster than the prediction of the ITPA scaling [29], which yields a minimum CQ duration of 3 ms for the given SPARC equilib- rium.",
    "page": 9
   },
   {
@@ -199,39 +218,32 @@
    "page": 9
   },
   {
-   "subject": "thermal quench",
+   "subject": "1/1 magnetic island",
+   "predicate": "COINCIDES_WITH",
+   "object": "sawtooth instability",
+   "quote": "The formation of this island coin- cides with sawtooth onset as seen from figure 4.",
+   "page": 14
+  },
+  {
+   "subject": "magnetic stochasticity",
    "predicate": "CAUSES",
-   "object": "stochastic magnetic field",
-   "quote": "In the late TQ the plasma becomes stochastic",
-   "page": 8
+   "object": "runaway electrons loss",
+   "quote": "It was pre- viously observed that stochastic field lines in the outer part of the plasma can lead to the loss of REs to the wall [36].",
+   "page": 14
   },
   {
-   "subject": "sawtooth",
-   "predicate": "IS_CAUSED_BY",
-   "object": "safety factor",
-   "quote": "This leads to the onset of a sawtooth instability early in the simulations.",
-   "page": 7
+   "subject": "Spitzer resistivity",
+   "predicate": "COMPUTES",
+   "object": "plasma resistivity",
+   "quote": "Plasma resistivity is calculated according to the well known Spitzer resistivity model.",
+   "page": 4
   },
   {
-   "subject": "thermal quench",
-   "predicate": "RADIATES",
-   "object": "thermal energy",
-   "quote": "In both cases more than 95% of the energy are radiated, while only about 2.1 MJ are conducted through the wall.",
-   "page": 9
-  },
-  {
-   "subject": "electron temperature",
-   "predicate": "AFFECTS",
-   "object": "current quench",
-   "quote": "The rapid drop of Te observed in the simulation together with the low value of Te towards the end of the CQ would lead to increased plasma resistivity according to the Spitzer resistivity model and could explain the fast CQ.",
-   "page": 9
-  },
-  {
-   "subject": "current quench",
-   "predicate": "IS_FASTER_THAN",
-   "object": "ITPA scaling",
-   "quote": "The observed CQ is faster than the prediction of the ITPA scaling",
-   "page": 9
+   "subject": "ADPAK",
+   "predicate": "PROVIDES",
+   "object": "radiated power",
+   "quote": "Lk is the radiation rate, which is taken from the ADPAK database [28].",
+   "page": 4
   }
  ]
 }

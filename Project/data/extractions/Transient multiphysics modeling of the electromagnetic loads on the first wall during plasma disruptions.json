@@ -2,8 +2,8 @@
  "paper": "Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions.pdf",
  "entities": [
   {
-   "term": "disruption",
-   "type": "Phenomenon",
+   "term": "plasma disruption",
+   "type": "Event",
    "quote": "Plasma disruptions are occasional sudden losses of thermal energy and particle confinement during the operation of tokamak reactor.",
    "page": 1
   },
@@ -20,68 +20,158 @@
    "page": 1
   },
   {
-   "term": "eddy current",
+   "term": "eddy currents",
    "type": "Phenomenon",
    "quote": "Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.",
    "page": 1
   },
   {
+   "term": "j \u00d7 b forces",
+   "type": "Quantity",
+   "quote": "The induced currents are combined with the nearby strong magnetic field to produce J \u00d7 B forces.",
+   "page": 1
+  },
+  {
    "term": "vertical displacement event",
-   "type": "Phenomenon",
+   "type": "Event",
    "quote": "An upward vertical displacement event (VDE) followed by a TQ and later by a linear current quench (LCQ) is possible.",
    "page": 1
   },
   {
-   "term": "first wall",
-   "type": "Component",
-   "quote": "Both walls will withstand the EM loads without failure, but the continuous blanket FW has higher structural integrity for the EM loads.",
+   "term": "exponential current quench",
+   "type": "Phase",
+   "quote": "A downward VDE could also occur instead of the Upward VDE and an exponential current quench (ECQ) could occur instead of the LCQ.",
    "page": 1
   },
   {
-   "term": "electromagnetic load",
-   "type": "Phenomenon",
-   "quote": "A large amount of transient electromagnetic loads is also deposited on the in-vessel components during current quench (CQ).",
-   "page": 1
+   "term": "FNSF",
+   "type": "Device",
+   "quote": "The Fusion Nuclear Science Facility (FNSF) is a 518 MW deuterium- tritium tokamak based fusion pilot plant with a fusion gain factor Q = 4",
+   "page": 2
+  },
+  {
+   "term": "first wall",
+   "type": "Component",
+   "quote": "The first wall is a 4 mm thick vertical sheet that is about 7 m tall and is connected to another sheet in the front of the blanket by 4 mm thick perpendicular ribs to form helium cooled channels.",
+   "page": 2
+  },
+  {
+   "term": "tungsten armor",
+   "type": "Component",
+   "quote": "The first wall is coated with tungsten armor to handle heat fluxes from the plasma as shown in Fig. 2(c).",
+   "page": 2
+  },
+  {
+   "term": "RAFM steel",
+   "type": "Material",
+   "quote": "RAFM steels are 9Cr1Mo steels that are produced by replacing high activation elements with low activation elements [14\u201316].",
+   "page": 2
+  },
+  {
+   "term": "F82H steel",
+   "type": "Material",
+   "quote": "The F82H reduced activation ferritic martensitic steel is adopted for all the structural elements including the FW within the model.",
+   "page": 5
+  },
+  {
+   "term": "Ansys Workbench",
+   "type": "Software",
+   "quote": "A multiphysics coupling of transient electromagnetic and transient solid mechanics (structural) physics for the model are developed within Ansys Workbench 2022 R2.",
+   "page": 2
+  },
+  {
+   "term": "T-\u03a9 formulation",
+   "type": "Method",
+   "quote": "This is because the T-\u03a9 formulation has better accuracy for calculating the magnetic field (when compared to A-\u03c6 formulation) [20,21].",
+   "page": 4
+  },
+  {
+   "term": "Newmark method",
+   "type": "Method",
+   "quote": "The Newmark method is adopted to discretize the time continuum momentum balance eqn (7).",
+   "page": 4
+  },
+  {
+   "term": "continuous first wall",
+   "type": "Configuration",
+   "quote": "The first assembly allows a toroidally symmetric first wall known as a continuous first wall while the second assembly allows for gaps between B/FW sectors.",
+   "page": 2
+  },
+  {
+   "term": "non-continuous first wall",
+   "type": "Configuration",
+   "quote": "The B/FW in the second assembly is described as non-continuous B/FW herein.",
+   "page": 2
   },
   {
    "term": "plasma current",
    "type": "Quantity",
-   "quote": "A current of 7.87 MA in the plasma is held steady for 10 ms and the current quench is simulated by allowing the plasma current to undergo a linear decay to zero within 18ms.",
-   "page": 4
+   "quote": "The FNSF plasma current is 7.87 MA and has a central toroidal field of 7.5T.",
+   "page": 2
   },
   {
-   "term": "runaway electrons",
-   "type": "Phenomenon",
-   "quote": "we assume that there is enough run away electron suppression within the FNSF to reduce the runaway electron population to nearly zero",
-   "page": 4
-  },
-  {
-   "term": "Lorentz force",
+   "term": "lorentz force",
    "type": "Quantity",
    "quote": "The major electromagnetic Lorentz forces appear due to interaction of toroidal eddy currents with the poloidal magnetic field.",
    "page": 10
+  },
+  {
+   "term": "von-mises stress",
+   "type": "Quantity",
+   "quote": "The maximum stress on the non-continuous FW at 15 ms, 17 ms and 28 ms are 21 MPa, 32 MPa, and 93 MPa respectively.",
+   "page": 11
+  },
+  {
+   "term": "factor of safety",
+   "type": "Quantity",
+   "quote": "The FOS calculated for the continuous FW under the EM loads is about 10 indicating that the continuous wall can also withstand the load without failure.",
+   "page": 12
+  },
+  {
+   "term": "halo currents",
+   "type": "Phenomenon",
+   "quote": "The midplane plasma location assumptions allow us to neglect the effect of halo currents",
+   "page": 4
+  },
+  {
+   "term": "stress waves",
+   "type": "Phenomenon",
+   "quote": "Stress waves are initially generated at the center of the continuous first wall and travel outward to the sides while stress waves are initially generated at several locations on the non-continuous FW.",
+   "page": 15
+  },
+  {
+   "term": "inboard blanket",
+   "type": "Component",
+   "quote": "The effect of the current quench during plasma disruption on the blanket is performed using a crude blanket model of the FNSF.",
+   "page": 13
+  },
+  {
+   "term": "castellated tiles",
+   "type": "Component",
+   "quote": "These induced eddy current in the tungsten could be reduced using castellated tiles designs for the armor [22].",
+   "page": 7
   }
  ],
  "relations": [
   {
-   "subject": "thermal quench",
-   "predicate": "DEPOSITS_ENERGY_ON",
-   "object": "first wall",
+   "subject": "plasma disruption",
+   "predicate": "CAUSES",
+   "object": "thermal quench",
    "quote": "It is known to cause large plasma thermal energy deposits on the plasma facing surfaces (PFS) and first wall of the blanket during a thermal quench (TQ).",
    "page": 1
   },
   {
    "subject": "current quench",
    "predicate": "CAUSES",
-   "object": "electromagnetic load",
-   "quote": "A large amount of transient electromagnetic loads is also deposited on the in-vessel components during current quench (CQ).",
+   "object": "eddy currents",
+   "quote": "Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.",
    "page": 1
   },
   {
-   "subject": "current quench",
-   "predicate": "INDUCES",
-   "object": "eddy current",
-   "quote": "Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.",
+   "subject": "eddy currents",
+   "predicate": "PRODUCES",
+   "object": "j \u00d7 b forces",
+   "quote": "The induced currents are combined with the nearby strong magnetic field to produce J \u00d7 B forces.",
    "page": 1
   },
   {
@@ -92,18 +182,74 @@
    "page": 1
   },
   {
-   "subject": "eddy current",
+   "subject": "current quench",
+   "predicate": "PUSHES",
+   "object": "continuous first wall",
+   "quote": "the current quench causes the continuous FW to be pushed towards the plasma only.",
+   "page": 1
+  },
+  {
+   "subject": "j \u00d7 b forces",
+   "predicate": "PUSHES",
+   "object": "continuous first wall",
+   "quote": "It was found that the J \u00d7 B forces push the continuous first wall towards the plasma with the maximum forces at the midplane.",
+   "page": 15
+  },
+  {
+   "subject": "T-\u03a9 formulation",
+   "predicate": "SIMULATES",
+   "object": "eddy currents",
+   "quote": "The electromagnetics model is developed based on T-\u03a9 formulation to calculate the induced eddy currents and J \u00d7 B forces",
+   "page": 15
+  },
+  {
+   "subject": "eddy currents",
    "predicate": "CAUSES",
-   "object": "Lorentz force",
+   "object": "lorentz force",
    "quote": "The major electromagnetic Lorentz forces appear due to interaction of toroidal eddy currents with the poloidal magnetic field.",
    "page": 10
   },
   {
-   "subject": "plasma current",
-   "predicate": "DECREASE_INCREASES",
-   "object": "Lorentz force",
-   "quote": "There is a consistent linear increase of the maximum force with decrease in the plasma current up until 28 ms.",
-   "page": 10
+   "subject": "castellated tiles",
+   "predicate": "REDUCES",
+   "object": "eddy currents",
+   "quote": "These induced eddy current in the tungsten could be reduced using castellated tiles designs for the armor [22].",
+   "page": 7
+  },
+  {
+   "subject": "continuous first wall",
+   "predicate": "HAS_HIGHER",
+   "object": "factor of safety",
+   "quote": "The calculated FOS based on EM loads for the continuous FW is greater than the non-continuous FW, meaning that the design assembly using the continuous B/FW has higher structural integrity than the one using non-continuous FW.",
+   "page": 15
+  },
+  {
+   "subject": "FNSF",
+   "predicate": "HAS_PARAMETER",
+   "object": "plasma current",
+   "quote": "The FNSF plasma current is 7.87 MA and has a central toroidal field of 7.5T.",
+   "page": 2
+  },
+  {
+   "subject": "F82H steel",
+   "predicate": "USED_IN",
+   "object": "first wall",
+   "quote": "The F82H reduced activation ferritic martensitic steel is adopted for all the structural elements including the FW within the model.",
+   "page": 5
+  },
+  {
+   "subject": "non-continuous first wall",
+   "predicate": "CAUSES",
+   "object": "eddy currents",
+   "quote": "Denser current lines at the edges are caused by the lack of toroidal connection between adjacent FW/structures where the gaps serve as the barrier to current from flowing to the B/FW of the adjacent sector.",
+   "page": 8
+  },
+  {
+   "subject": "Ansys Workbench",
+   "predicate": "SIMULATES",
+   "object": "current quench",
+   "quote": "The multiphysics model requires coupling the transient electromagnetic module with the transient solid mechanics module within ANSYS Workbench 2022.",
+   "page": 2
   }
  ]
 }

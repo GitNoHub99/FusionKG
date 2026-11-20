@@ -1,0 +1,236 @@
+{
+ "paper": "Ziegler_2010_SRIM_manuscript.pdf",
+ "entities": [
+  {
+   "term": "SRIM",
+   "type": "Software",
+   "quote": "SRIM is a software package concerning the Stopping and Range of Ions in Matter.",
+   "page": 1
+  },
+  {
+   "term": "stopping power",
+   "type": "Quantity",
+   "quote": "About 2,800 new experimental stopping powers were added to the database, increasing it to over 28,000 stopping values.",
+   "page": 1
+  },
+  {
+   "term": "bragg's rule",
+   "type": "Model",
+   "quote": "The concept that the stopping power of a compound may be estimated by the linear combination of the stopping powers of its individual elements has come to be known as Bragg's Rule.",
+   "page": 3
+  },
+  {
+   "term": "core and bond approach",
+   "type": "Model",
+   "quote": "The Core and Bond (CAB) approach suggested that stopping powers in compounds can be predicted using the superposition of stopping by atomic \"cores\" and then adding the stopping corresponding to the bonding electrons.",
+   "page": 4
+  },
+  {
+   "term": "compound dictionary",
+   "type": "Component",
+   "quote": "you have the option to use the Compound Dictionary which contains the chemical bonding information for about 150 common compounds.",
+   "page": 4
+  },
+  {
+   "term": "phase correction",
+   "type": "Quantity",
+   "quote": "With the H2O phase correction, which reduces the stopping by 9% at the peak, SRIM shows good agreement between predicted stopping and the data from the ten experimental reports.",
+   "page": 4
+  },
+  {
+   "term": "band gap",
+   "type": "Quantity",
+   "quote": "The most important limitation might be that of the target band-gap.",
+   "page": 4
+  },
+  {
+   "term": "brandt-kitagawa theory",
+   "type": "Model",
+   "quote": "First is the charge state of these ions, which is traditionally addressed by using the Brandt-Kitagawa approximation",
+   "page": 5
+  },
+  {
+   "term": "bethe-bloch theory",
+   "type": "Model",
+   "quote": "then the many high velocity effects are combined into modern Bethe-Bloch theory.",
+   "page": 5
+  },
+  {
+   "term": "bohr theory",
+   "type": "Model",
+   "quote": "Bohr suggested the simple picture that the energetic heavy ion would lose any of its electrons whose classical velocity was slower than the ion’s velocity.",
+   "page": 5
+  },
+  {
+   "term": "charge state",
+   "type": "Quantity",
+   "quote": "This lowered the charge state of heavy ions since the relative velocity of the ion was always lower than its absolute velocity.",
+   "page": 5
+  },
+  {
+   "term": "mean ionization energy",
+   "type": "Quantity",
+   "quote": "the mean ionization energy of the target, commonly symbolized using <I>",
+   "page": 6
+  },
+  {
+   "term": "shell correction",
+   "type": "Quantity",
+   "quote": "The C/Z2 term corrects for the Bethe-Bloch assumption that the ion velocity is much larger than the target electron velocities.",
+   "page": 6
+  },
+  {
+   "term": "nuclear reaction losses",
+   "type": "Phenomenon",
+   "quote": "This is of the order of the estimated nuclear reaction losses, and is always a problem with very high energy ions (> 10 MeV/u).",
+   "page": 6
+  },
+  {
+   "term": "lss theory",
+   "type": "Model",
+   "quote": "Also, calculations are made from fundamental theories like the Brandt-Kitagawa theory and LSS theory.",
+   "page": 6
+  },
+  {
+   "term": "inverted doppler shift attenuation",
+   "type": "Diagnostic",
+   "quote": "All of the deviant experimental stopping values were determined by a technique called “Inverted Doppler Shift Attenuation”, IDSA.",
+   "page": 6
+  },
+  {
+   "term": "srim module",
+   "type": "Software",
+   "quote": "A \"module\" has been made so that the stopping and ranges of SRIM may be run as a batch sub- program for other applications.",
+   "page": 7
+  },
+  {
+   "term": "ion range",
+   "type": "Quantity",
+   "quote": "Keywords: SRIM; ion stopping; stopping power; stopping force; ion range.",
+   "page": 1
+  },
+  {
+   "term": "interatomic potential",
+   "type": "Model",
+   "quote": "Individual interatomic potentials have been included for all ion/atom collisions, and these potentials are now included in the SRIM package.",
+   "page": 1
+  },
+  {
+   "term": "heavy ions",
+   "type": "Particle",
+   "quote": "The stopping powers of high energy (E > 1 MeV/u) heavy ions (Z > 3) have two separate components.",
+   "page": 5
+  },
+  {
+   "term": "barkas effect",
+   "type": "Phenomenon",
+   "quote": "In 1998, special attention was made to the Barkas Effect and the theoretical stopping of Li ions.",
+   "page": 1
+  },
+  {
+   "term": "van der waals forces",
+   "type": "Phenomenon",
+   "quote": "It appears that the van der Waals forces, which hold noble gases together in frozen form, are too weak to effect the energy loss of ions.",
+   "page": 5
+  },
+  {
+   "term": "chemical bonding",
+   "type": "Phenomenon",
+   "quote": "These results showed that atomic bonding had large effects on stopping powers in simple molecular targets",
+   "page": 3
+  }
+ ],
+ "relations": [
+  {
+   "subject": "SRIM",
+   "predicate": "USES",
+   "object": "core and bond approach",
+   "quote": "SRIM uses this CAB approach to generate corrections between Bragg's rule and compounds containing the common elements in compounds: H, C, N, O, F, S and Cl.",
+   "page": 4
+  },
+  {
+   "subject": "chemical bonding",
+   "predicate": "AFFECTS",
+   "object": "stopping power",
+   "quote": "These results showed that atomic bonding had large effects on stopping powers in simple molecular targets",
+   "page": 3
+  },
+  {
+   "subject": "chemical bonding",
+   "predicate": "LIMITS",
+   "object": "bragg's rule",
+   "quote": "any differences between bonding in elemental materials and in compounds will cause Bragg's rule to become inaccurate.",
+   "page": 3
+  },
+  {
+   "subject": "core and bond approach",
+   "predicate": "EXTENDS",
+   "object": "bragg's rule",
+   "quote": "The core stopping would simply follow Bragg's rule for the atoms of the compound, where we linearly add the stopping from each of the atoms in the compounds.",
+   "page": 4
+  },
+  {
+   "subject": "phase correction",
+   "predicate": "REDUCES",
+   "object": "stopping power",
+   "quote": "With the H2O phase correction, which reduces the stopping by 9% at the peak, SRIM shows good agreement between predicted stopping and the data from the ten experimental reports.",
+   "page": 4
+  },
+  {
+   "subject": "brandt-kitagawa theory",
+   "predicate": "IMPROVES",
+   "object": "bohr theory",
+   "quote": "The concept was then improved by the suggestion of BK that one should consider instead the loss of any electrons whose velocity was slower than the relative velocity of the ion to the target medium.",
+   "page": 5
+  },
+  {
+   "subject": "brandt-kitagawa theory",
+   "predicate": "REDUCES",
+   "object": "charge state",
+   "quote": "This lowered the charge state of heavy ions since the relative velocity of the ion was always lower than its absolute velocity.",
+   "page": 5
+  },
+  {
+   "subject": "shell correction",
+   "predicate": "CORRECTS",
+   "object": "bethe-bloch theory",
+   "quote": "The C/Z2 term corrects for the Bethe-Bloch assumption that the ion velocity is much larger than the target electron velocities.",
+   "page": 6
+  },
+  {
+   "subject": "inverted doppler shift attenuation",
+   "predicate": "MEASURES",
+   "object": "stopping power",
+   "quote": "The variation arises from the use of “Inverted Doppler Shift Attenuation”, IDSA, as a method to measure stopping powers.",
+   "page": 10
+  },
+  {
+   "subject": "srim module",
+   "predicate": "PART_OF",
+   "object": "SRIM",
+   "quote": "A self-contained SRIM module has been included to allow SRIM stopping and range values to be controlled and read by other software applications.",
+   "page": 1
+  },
+  {
+   "subject": "interatomic potential",
+   "predicate": "PART_OF",
+   "object": "SRIM",
+   "quote": "Individual interatomic potentials have been included for all ion/atom collisions, and these potentials are now included in the SRIM package.",
+   "page": 1
+  },
+  {
+   "subject": "SRIM",
+   "predicate": "USES",
+   "object": "compound dictionary",
+   "quote": "When you use SRIM, you have the option to use the Compound Dictionary which contains the chemical bonding information for about 150 common compounds.",
+   "page": 4
+  },
+  {
+   "subject": "SRIM",
+   "predicate": "USES",
+   "object": "brandt-kitagawa theory",
+   "quote": "Also, calculations are made from fundamental theories like the Brandt-Kitagawa theory and LSS theory.",
+   "page": 6
+  }
+ ]
+}

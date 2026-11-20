@@ -3,9 +3,15 @@
  "entities": [
   {
    "term": "disruption",
-   "type": "Phenomenon",
+   "type": "Event",
    "quote": "Disruptions are catastrophic collapses affecting all tokamak devices and one of the main potential showstoppers on the route to a commercial reactor.",
    "page": 1
+  },
+  {
+   "term": "JET",
+   "type": "Device",
+   "quote": "The Joint European Tokamak (JET) is one of the largest tokamaks ever operated in the world and it is also fitted with a metallic wall: Be in the main chamber and W in the divertor10.",
+   "page": 2
   },
   {
    "term": "thermal quench",
@@ -20,130 +26,142 @@
    "page": 2
   },
   {
-   "term": "plasma current",
-   "type": "Quantity",
-   "quote": "The plasma current decays on much longer time scales, during the so called current quench.",
-   "page": 2
-  },
-  {
-   "term": "disruption mitigation",
+   "term": "proximity detection",
    "type": "Method",
-   "quote": "mitigating its consequences with appropriate tools, suchasshattered pellets or massive gas injection, is the only remaining option",
+   "quote": "Determining how close the plasma is to the boundary between the safe and disruptive regions of the operational space is an essential task usually referred to as proximity detection.",
    "page": 2
-  },
-  {
-   "term": "locked mode",
-   "type": "Phenomenon",
-   "quote": "almost all disruptions on JET are preceded by an anomalous increase of this quantity",
-   "page": 4
-  },
-  {
-   "term": "safety factor",
-   "type": "Quantity",
-   "quote": "Other things being equal, plasmas at higher q95 are more stable.",
-   "page": 3
   },
   {
    "term": "internal inductance",
    "type": "Quantity",
-   "quote": "intuitively the internal inductance provides an indication about how peaked the current profile is.",
+   "quote": "However, intuitively the internal inductance provides an indication about how peaked the current profile is.",
    "page": 3
   },
   {
-   "term": "electron temperature",
-   "type": "Quantity",
-   "quote": "The hollowing of the electron temperature Te is a situation, in which the maximum temperature is not reached in the centre of the plasma but off-axis",
-   "page": 4
-  },
-  {
-   "term": "tearing mode",
-   "type": "Phenomenon",
-   "quote": "with consequent contraction of the current profile, leading to tearing mode destabilisation",
-   "page": 4
-  },
-  {
-   "term": "MARFE",
-   "type": "Phenomenon",
-   "quote": "Radiation instability of the MARFE (Multifaceted Asymmetric Radiation from the Edge)",
-   "page": 4
-  },
-  {
-   "term": "radiation",
-   "type": "Phenomenon",
-   "quote": "Most disruptions are indeed preceded or caused by anomalous radiation events",
-   "page": 3
-  },
-  {
-   "term": "JET",
-   "type": "Device",
-   "quote": "The Joint European Tokamak (JET) is one of the largest tokamaks ever operated in the world",
-   "page": 2
-  },
-  {
-   "term": "ITER",
-   "type": "Device",
-   "quote": "In ITER, the forces on the metallic structures surrounding the plasma could be higher than the weight of an Airbus A380 plane.",
-   "page": 2
-  },
-  {
-   "term": "electromagnetic load",
-   "type": "Phenomenon",
-   "quote": "Also this phase can be very dangerous though, due to the ensuing induced electromagnetic loads.",
-   "page": 2
-  },
-  {
-   "term": "tungsten",
-   "type": "Material",
-   "quote": "mostly a consequence of the accumulation of heavy impurities, mainly tungsten",
-   "page": 4
-  },
-  {
-   "term": "radiation positive feedback instability",
-   "type": "Phenomenon",
-   "quote": "All these emission events are cases of radiation positive feedback instabilities, because the impurities have a radiation function increasing with the inverse of the temperature.",
-   "page": 4
-  },
-  {
-   "term": "disruption avoidance",
-   "type": "Method",
-   "quote": "Avoidance consists of the remedial actions, allowing to recover a healthy plasma state to continue the experiments.",
-   "page": 2
-  },
-  {
-   "term": "disruption prevention",
-   "type": "Method",
-   "quote": "Prevention measures are meant to terminate the discharge quickly, before the actual occurrence of the disruption.",
-   "page": 2
-  },
-  {
-   "term": "safety factor",
+   "term": "q95",
    "type": "Quantity",
    "quote": "The indicator q95 is the value of the safety factor at 95% of the plasma radius, which has proved to be a very good indicator of the plasma stability.",
    "page": 9
   },
   {
    "term": "locked mode",
-   "type": "Phenomenon",
-   "quote": "the locked mode amplitude is the most important signal for mitigation on JET",
-   "page": 9
+   "type": "Signal",
+   "quote": "This so- called Locked Mode (LM) amplitude signal is important because almost all disruptions on JET are preceded by an anomalous increase of this quantity21.",
+   "page": 4
   },
   {
-   "term": "edge localized mode",
+   "term": "electron temperature hollowness",
    "type": "Phenomenon",
-   "quote": "Small ELMs regimes and negative triangularity configurations will require specific and detailed investigations as well.",
-   "page": 8
-  },
-  {
-   "term": "ASDEX Upgrade",
-   "type": "Device",
-   "quote": "the implementation of some of the proposed tools on ASDEX Upgrade",
-   "page": 8
+   "quote": "The hollowing of the electron temperature Te is a situation, in which the maximum temperature is not reached in the centre of the plasma but off-axis, resulting in a double bumped profile",
+   "page": 4
   },
   {
    "term": "edge cooling",
    "type": "Phenomenon",
-   "quote": "Radiation anomalies in the edge are detected earlier than edge cooling in about 80% of occurrences.",
-   "page": 6
+   "quote": "The so called electron temperature hollowness and edge cooling are the two most evident and potentially harmful tem- perature anomalies.",
+   "page": 4
+  },
+  {
+   "term": "tungsten accumulation",
+   "type": "Phenomenon",
+   "quote": "mostly a consequence of the accumulation of heavy impurities, mainly tungsten.",
+   "page": 4
+  },
+  {
+   "term": "tearing mode",
+   "type": "Phenomenon",
+   "quote": "induce a reduction in the peripheral temperature, with consequent contraction of the current profile, leading to tearing mode destabilisation14.",
+   "page": 4
+  },
+  {
+   "term": "radiation instability",
+   "type": "Phenomenon",
+   "quote": "All these emission events are cases of radiation positive feedback instabilities, because the impurities have a radiation function increasing with the inverse of the temperature.",
+   "page": 4
+  },
+  {
+   "term": "marfe",
+   "type": "Phenomenon",
+   "quote": "Radiation instability of the MARFE (Multifaceted Asymmetric Radiation from the Edge) type14,15, typically consequence of impurity seeding or excessive high density",
+   "page": 4
+  },
+  {
+   "term": "maximum likelihood tomography",
+   "type": "Method",
+   "quote": "This aspect has been addressed on JET with the combination of a sophisticated tomographic method, called the Maximum Likelihood (ML), and a fast high time resolution algorithm for deployment in real time",
+   "page": 5
+  },
+  {
+   "term": "bolometry",
+   "type": "Diagnostic",
+   "quote": "The accurate determination of the radiation losses on JET requires tomographic inversion of the bolometric signals, which is a very ill- posed problem.",
+   "page": 5
+  },
+  {
+   "term": "high resolution thomson scattering",
+   "type": "Diagnostic",
+   "quote": "The local plasma energy has been calculated employing the measurements of the High Resolution Thomson Scattering (HRTS) over the macro- pixels",
+   "page": 5
+  },
+  {
+   "term": "radiated power to thermal energy ratio",
+   "type": "Quantity",
+   "quote": "the most suitable indi- cator proves to be the ratio of the radiated power divided by the plasma thermal energy.",
+   "page": 5
+  },
+  {
+   "term": "gaussian fitted hollowness",
+   "type": "Quantity",
+   "quote": "An innovative indicator, called Gaussian Fitted Hollowness (GFH), has been recently devised, in the framework of the present work22.",
+   "page": 9
+  },
+  {
+   "term": "cumulative based cooling",
+   "type": "Quantity",
+   "quote": "the Cumulative Based Cooling (CBC) parameter CBC = 1=\u03c198 is calculated, to obtain a quantity increasing with the edge cooling",
+   "page": 9
+  },
+  {
+   "term": "visible camera",
+   "type": "Diagnostic",
+   "quote": "Most radiation problems in the high-field side (such as Multifaceted Asymmetric Radiation from the Edge or MARFEs) appear also very clearly in the frames of the visible cameras",
+   "page": 5
+  },
+  {
+   "term": "disruption mitigation",
+   "type": "Method",
+   "quote": "When a disrup- tion is unavoidable, because there is no time for avoidance or prevention, miti- gating its consequences with appropriate tools, suchasshattered pellets or massive gas injection, is the only remaining option7.",
+   "page": 2
+  },
+  {
+   "term": "feed-forward neural network",
+   "type": "Model",
+   "quote": "For each event to forecast, a predictor in the form of a feed-forward neural network is used.",
+   "page": 12
+  },
+  {
+   "term": "PETRA",
+   "type": "System",
+   "quote": "In PETRA a convolutional neural network, trained with JET traditional tomographic inversion method, is",
+   "page": 12
+  },
+  {
+   "term": "RTCC",
+   "type": "System",
+   "quote": "RTCC relies on two main indicators related to the radiation emission: the radiation fraction",
+   "page": 12
+  },
+  {
+   "term": "vertical displacement event",
+   "type": "Event",
+   "quote": "Unfortunately, vertical kicks are not compatible with high current because of the risk of vertical dis- placement events.",
+   "page": 12
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "In ITER, the forces on the metallic structures surrounding the plasma could be higher than the weight of an Airbus A380 plane.",
+   "page": 2
   }
  ],
  "relations": [
@@ -151,92 +169,106 @@
    "subject": "disruption",
    "predicate": "HAS_PHASE",
    "object": "thermal quench",
-   "quote": "The disruption proper start with a thermal quench, in which almost all the thermal energy of the plasma is lost to the wall on time scales of milliseconds.",
-   "page": 2
-  },
-  {
-   "subject": "disruption",
-   "predicate": "HAS_PHASE",
-   "object": "current quench",
-   "quote": "The plasma current decays on much longer time scales, during the so called current quench.",
+   "quote": "The disruption proper start with a thermal quench",
    "page": 2
   },
   {
    "subject": "locked mode",
    "predicate": "PRECEDES",
    "object": "disruption",
-   "quote": "almost all disruptions on JET are preceded by an anomalous increase of this quantity",
+   "quote": "almost all disruptions on JET are preceded by an anomalous increase of this quantity21.",
    "page": 4
   },
   {
-   "subject": "radiation",
-   "predicate": "PRECEDES",
-   "object": "disruption",
-   "quote": "Most disruptions are indeed preceded or caused by anomalous radiation events",
-   "page": 3
-  },
-  {
-   "subject": "tearing mode",
-   "predicate": "CAN_LEAD_TO",
-   "object": "disruption",
-   "quote": "Anomalies in the electron temperature profile can also play a fundamental role in destabilising various macroscopic instabilities, namely MHD modes, which then grow, lock to the wall and finally lead to disruptions",
+   "subject": "tungsten accumulation",
+   "predicate": "CAUSES",
+   "object": "electron temperature hollowness",
+   "quote": "such an unhealthy plasma condition is typically caused by an excessive emission of radiation in the core, mostly a consequence of the accumulation of heavy impurities, mainly tungsten.",
    "page": 4
   },
   {
-   "subject": "safety factor",
-   "predicate": "AFFECTS",
-   "object": "disruption",
-   "quote": "Other things being equal, plasmas at higher q95 are more stable.",
-   "page": 3
+   "subject": "edge cooling",
+   "predicate": "TRIGGERS",
+   "object": "tearing mode",
+   "quote": "induce a reduction in the peripheral temperature, with consequent contraction of the current profile, leading to tearing mode destabilisation14.",
+   "page": 4
   },
   {
-   "subject": "radiation",
+   "subject": "radiation instability",
    "predicate": "PRECEDES",
    "object": "electron temperature hollowness",
    "quote": "Excessive radiation alarms precede the temperature hollowness in about 90% of the cases.",
    "page": 6
   },
   {
-   "subject": "tungsten",
-   "predicate": "CAUSES",
-   "object": "electron temperature hollowness",
-   "quote": "In metallic devices, such an unhealthy plasma condition is typically caused by an excessive emission of radiation in the core, mostly a consequence of the accumulation of heavy impurities, mainly tungsten.",
-   "page": 4
-  },
-  {
-   "subject": "locked mode",
-   "predicate": "TRIGGERS",
-   "object": "disruption mitigation",
-   "quote": "the approach could consist of triggering mitigation actions immediately after a locked mode alarm",
+   "subject": "radiation instability",
+   "predicate": "PRECEDES",
+   "object": "edge cooling",
+   "quote": "Radiation anomalies in the edge are detected earlier than edge cooling in about 80% of occurrences.",
    "page": 6
   },
   {
-   "subject": "locked mode",
-   "predicate": "IS_LATE_WARNING_FOR",
+   "subject": "radiation instability",
+   "predicate": "PRECEDES",
    "object": "disruption",
-   "quote": "the anomaly in the locked mode amplitude typically manifests itself too late for prevention and avoidance and therefore this signal is useful only for mitigation",
+   "quote": "Most dis- ruptions are indeed preceded or caused by anomalous radiation events, which often constitute the earliest macroscopic precursors by a quite ample margin19.",
+   "page": 3
+  },
+  {
+   "subject": "high resolution thomson scattering",
+   "predicate": "MEASURES",
+   "object": "electron temperature hollowness",
+   "quote": "the HRTS is also the sys- tem used for the detection of hollowness and edge cooling.",
+   "page": 11
+  },
+  {
+   "subject": "visible camera",
+   "predicate": "MEASURES",
+   "object": "marfe",
+   "quote": "MARFE radiation observed by the visible camera (colour proportional to pixel intensity).",
+   "page": 4
+  },
+  {
+   "subject": "gaussian fitted hollowness",
+   "predicate": "MEASURES",
+   "object": "electron temperature hollowness",
+   "quote": "Consequently, detecting and quantifying bimodality is an alternative way to determine the degree of hollowness.",
    "page": 9
   },
   {
-   "subject": "current quench",
-   "predicate": "CAUSES",
-   "object": "electromagnetic load",
-   "quote": "Also this phase can be very dangerous though, due to the ensuing induced electromagnetic loads.",
-   "page": 2
+   "subject": "cumulative based cooling",
+   "predicate": "MEASURES",
+   "object": "edge cooling",
+   "quote": "the Cumulative Based Cooling (CBC) parameter CBC = 1=\u03c198 is calculated, to obtain a quantity increasing with the edge cooling",
+   "page": 9
   },
   {
-   "subject": "disruption",
-   "predicate": "VULNERABILITY_INCREASED_BY",
-   "object": "metallic wall",
-   "quote": "operation with metallic walls is proving particularly vulnerable to disruptions also in present-day devices",
-   "page": 2
+   "subject": "internal inductance",
+   "predicate": "MEASURES",
+   "object": "current profile peaking",
+   "quote": "However, intuitively the internal inductance provides an indication about how peaked the current profile is.",
+   "page": 3
   },
   {
-   "subject": "disruption avoidance",
-   "predicate": "AVOIDS",
-   "object": "disruption",
-   "quote": "more than 50% of the disruptions could be avoided and a quarter prevented",
-   "page": 7
+   "subject": "PETRA",
+   "predicate": "MONITORS",
+   "object": "radiation instability",
+   "quote": "The radiation emission is therefore monitored by JET both real-time control systems: the Real Time Central Controller (RTCC) and Plasma Event TRiggering for Alarm (PETRA)27.",
+   "page": 12
+  },
+  {
+   "subject": "maximum likelihood tomography",
+   "predicate": "EVALUATED_ON",
+   "object": "JET",
+   "quote": "This aspect has been addressed on JET with the combination of a sophisticated tomographic method, called the Maximum Likelihood (ML)",
+   "page": 5
+  },
+  {
+   "subject": "edge cooling",
+   "predicate": "PRECEDES",
+   "object": "locked mode",
+   "quote": "An edge cooling alarm is triggered at t = 16.083 s and a locked mode is detected at t = 16.187 s.",
+   "page": 13
   }
  ]
 }

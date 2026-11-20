@@ -1,0 +1,299 @@
+{
+ "label": "extract_Dominguez-Palacios_2025_Energetic_ions_ELMs",
+ "request_sha256": "e6baf37d2fcb68820397ff769a0f20ecc4e8b5dfa2c0f650f71b6b98aa9ffda1",
+ "response_id": "msg_011ChDZvdS4DiLubkJxfzMXw",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 35194,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 35194,
+    "model": null,
+    "output_tokens": 3343,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3343,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "edge-localized mode",
+    "type": "Phenomenon",
+    "quote": "H-modes are, however, characterized by steep edge pressure gradients that are accompanied by periodic edge plasma relaxations in the form of edge-localized modes (ELMs)2",
+    "page": 1
+   },
+   {
+    "term": "high-confinement mode",
+    "type": "Regime",
+    "quote": "In tokamaks, these conditions are typically achieved in the high-confinement regime (H-mode)1.",
+    "page": 1
+   },
+   {
+    "term": "ITER",
+    "type": "Device",
+    "quote": "The H-mode has been selected as the most efficient and promising operational regime for the International Thermonuclear Experimental Reactor (ITER)",
+    "page": 1
+   },
+   {
+    "term": "peeling–ballooning mode",
+    "type": "Phenomenon",
+    "quote": "Linear magnetohydrodynamic (MHD) stability analyses indicate that ELMs are coupled peeling–ballooning modes driven by the plasma edge current and pressure gradients11–14.",
+    "page": 1
+   },
+   {
+    "term": "MEGA",
+    "type": "Software",
+    "quote": "The three-dimensional nonlinear hybrid kinetic–MHD code MEGA has been used to self-consistently model an ELM crash in the presence of a realistic energetic ion distribution.",
+    "page": 2
+   },
+   {
+    "term": "fast-ion loss detector",
+    "type": "Diagnostic",
+    "quote": "In fact, ELM-induced fast-ion losses are routinely observed in several tokamaks28 with scintillator-based fast-ion loss detectors (FILDs)29.",
+    "page": 2
+   },
+   {
+    "term": "ASDEX Upgrade",
+    "type": "Device",
+    "quote": "Recent FILD observations of fast-ion acceleration during ELM crashes in the Axially Symmetric Divertor Experiment) Upgrade (AUG) tokamak highlight the strong interplay",
+    "page": 2
+   },
+   {
+    "term": "neutral beam injection",
+    "type": "Heating",
+    "quote": "5 MW of neutral beam injection (NBI) as the main heating and fast-particle source.",
+    "page": 2
+   },
+   {
+    "term": "Mirnov coil",
+    "type": "Diagnostic",
+    "quote": "Figure 1a shows an ELM-synchronized spectrogram of the radial magnetic field fluctuations (∂Br/∂t) measured with a Mirnov coil at the tokamak first wall",
+    "page": 2
+   },
+   {
+    "term": "fast-ion losses",
+    "type": "Phenomenon",
+    "quote": "Several fast-ion bursts (filaments) are commonly observed during each ELM.",
+    "page": 2
+   },
+   {
+    "term": "thermal particle losses",
+    "type": "Phenomenon",
+    "quote": "Finally, Fig. 1d shows the thermal particle losses measured by the thermo-currents flowing through the outer divertor during the ELMs.",
+    "page": 2
+   },
+   {
+    "term": "elm crash",
+    "type": "Event",
+    "quote": "The ELM crash itself (at t = 0 ms) appears with a substantially larger perturbation amplitude and broadband frequency up to ~300 kHz.",
+    "page": 2
+   },
+   {
+    "term": "energetic ions",
+    "type": "Particle",
+    "quote": "Energetic ions are an essential source of momentum and energy that must be kept well confined until they slow down to the bulk plasma through Coulomb collisions20–22.",
+    "page": 2
+   },
+   {
+    "term": "wave–particle resonance",
+    "type": "Phenomenon",
+    "quote": "The wave–particle resonances are responsible for the net energy exchange between fast ions and ELMs.",
+    "page": 2
+   },
+   {
+    "term": "linear growth rate",
+    "type": "Quantity",
+    "quote": "As shown in the inset, the linear growth rate of the mode decreases when Ebirth is increased, which delays the ELM crash.",
+    "page": 3
+   },
+   {
+    "term": "edge pressure gradient",
+    "type": "Quantity",
+    "quote": "Whereas the ELM is, as expected, triggered by the steep edge thermal plasma pressure gradient, the abrupt crash is dominated by a large energy exchange between the mode and fast ions.",
+    "page": 3
+   },
+   {
+    "term": "toroidal mode number",
+    "type": "Quantity",
+    "quote": "indicating that the most unstable mode number is shifted to a lower one in the presence of fast-ion kinetic effects.",
+    "page": 3
+   },
+   {
+    "term": "fast-ion redistribution",
+    "type": "Phenomenon",
+    "quote": "The radially extended ballooning structure causes a considerable fast-ion redistribution over a large plasma radius.",
+    "page": 4
+   },
+   {
+    "term": "alpha particles",
+    "type": "Particle",
+    "quote": "most fusion-born alpha particles are born on-axis, suggesting a weak interaction with edge perturbations.",
+    "page": 5
+   },
+   {
+    "term": "synthetic diagnostics",
+    "type": "Diagnostic",
+    "quote": "Figure 6 shows the synthetic signals of a magnetic pick-up coil, a FILD system and a thermal particle loss detector developed in MEGA for comparisons with the experimental observations shown in Fig. 1.",
+    "page": 4
+   },
+   {
+    "term": "cliste",
+    "type": "Software",
+    "quote": "The pressure-constrained pre-ELM equilibrium has been reconstructed with the CLISTE code55.",
+    "page": 10
+   },
+   {
+    "term": "TRANSP",
+    "type": "Software",
+    "quote": "Single-n hybrid simulations with a realistic fast-ion distribution in the region of interest (ρpol > 0.5) as calculated with the TRANSP code60,61 have been carried out",
+    "page": 10
+   },
+   {
+    "term": "elm synchronization method",
+    "type": "Method",
+    "quote": "The measured data from magnetic pick-up coils and FILD measurements are synchronized with respect to the ELM onset times.",
+    "page": 11
+   },
+   {
+    "term": "divertor shunt current",
+    "type": "Signal",
+    "quote": "To this end, the divertor shunt current measurements are first used to identify the onset times of individual ELM crashes within a given time window of a discharge.",
+    "page": 11
+   },
+   {
+    "term": "resistivity",
+    "type": "Quantity",
+    "quote": "This is in accordance with the resistivity value used for these simulations, η = 20 × ηSpitzer",
+    "page": 5
+   }
+  ],
+  "relations": [
+   {
+    "subject": "edge pressure gradient",
+    "predicate": "TRIGGERS",
+    "object": "edge-localized mode",
+    "quote": "Whereas the ELM is, as expected, triggered by the steep edge thermal plasma pressure gradient, the abrupt crash is dominated by a large energy exchange between the mode and fast ions.",
+    "page": 3
+   },
+   {
+    "subject": "wave–particle resonance",
+    "predicate": "CAUSES",
+    "object": "energetic ions",
+    "quote": "The wave–particle resonances are responsible for the net energy exchange between fast ions and ELMs.",
+    "page": 2
+   },
+   {
+    "subject": "MEGA",
+    "predicate": "SIMULATES",
+    "object": "elm crash",
+    "quote": "The three-dimensional nonlinear hybrid kinetic–MHD code MEGA has been used to self-consistently model an ELM crash in the presence of a realistic energetic ion distribution.",
+    "page": 2
+   },
+   {
+    "subject": "fast-ion loss detector",
+    "predicate": "MEASURES",
+    "object": "fast-ion losses",
+    "quote": "In fact, ELM-induced fast-ion losses are routinely observed in several tokamaks28 with scintillator-based fast-ion loss detectors (FILDs)29.",
+    "page": 2
+   },
+   {
+    "subject": "edge-localized mode",
+    "predicate": "CAUSES",
+    "object": "fast-ion losses",
+    "quote": "In fact, ELM-induced fast-ion losses are routinely observed in several tokamaks28 with scintillator-based fast-ion loss detectors (FILDs)29.",
+    "page": 2
+   },
+   {
+    "subject": "Mirnov coil",
+    "predicate": "MEASURES",
+    "object": "edge-localized mode",
+    "quote": "Figure 1a shows an ELM-synchronized spectrogram of the radial magnetic field fluctuations (∂Br/∂t) measured with a Mirnov coil at the tokamak first wall",
+    "page": 2
+   },
+   {
+    "subject": "energetic ions",
+    "predicate": "MODIFIES",
+    "object": "edge-localized mode",
+    "quote": "Energetic ions modify, for example, the amplitude, frequency spectrum and crash timing of edge-localized modes.",
+    "page": 1
+   },
+   {
+    "subject": "linear growth rate",
+    "predicate": "DELAYS",
+    "object": "elm crash",
+    "quote": "As shown in the inset, the linear growth rate of the mode decreases when Ebirth is increased, which delays the ELM crash.",
+    "page": 3
+   },
+   {
+    "subject": "energetic ions",
+    "predicate": "REDUCES",
+    "object": "toroidal mode number",
+    "quote": "indicating that the most unstable mode number is shifted to a lower one in the presence of fast-ion kinetic effects.",
+    "page": 3
+   },
+   {
+    "subject": "peeling–ballooning mode",
+    "predicate": "CAUSES",
+    "object": "fast-ion redistribution",
+    "quote": "The radially extended ballooning structure causes a considerable fast-ion redistribution over a large plasma radius.",
+    "page": 4
+   },
+   {
+    "subject": "edge-localized mode",
+    "predicate": "EXTRACTS_ENERGY_FROM",
+    "object": "energetic ions",
+    "quote": "Since Ph < 0 at t = 0.16 ms, the ELM is extracting energy from the fast ions.",
+    "page": 4
+   },
+   {
+    "subject": "cliste",
+    "predicate": "RECONSTRUCTS",
+    "object": "edge-localized mode",
+    "quote": "The pressure-constrained pre-ELM equilibrium has been reconstructed with the CLISTE code55.",
+    "page": 10
+   },
+   {
+    "subject": "divertor shunt current",
+    "predicate": "MEASURES",
+    "object": "elm crash",
+    "quote": "To this end, the divertor shunt current measurements are first used to identify the onset times of individual ELM crashes within a given time window of a discharge.",
+    "page": 11
+   },
+   {
+    "subject": "high-confinement mode",
+    "predicate": "HAS_PHENOMENON",
+    "object": "edge-localized mode",
+    "quote": "H-modes are, however, characterized by steep edge pressure gradients that are accompanied by periodic edge plasma relaxations in the form of edge-localized modes (ELMs)2",
+    "page": 1
+   },
+   {
+    "subject": "neutral beam injection",
+    "predicate": "PRODUCES",
+    "object": "energetic ions",
+    "quote": "5 MW of neutral beam injection (NBI) as the main heating and fast-particle source.",
+    "page": 2
+   }
+  ]
+ }
+}

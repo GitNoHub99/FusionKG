@@ -6,9 +6,9 @@ You ask a question in plain English and get an answer drawn from real MAST shot 
 
 - **It covers all 6 steps of our proposal.** Schema, extraction, linking, Neo4j, 8 query tools, and an LLM assistant all run. Our team repo stops at step 4.
 - **It uses real shot data.** 40 MAST shots from UKAEA FAIR-MAST (campaign M9), with phases and events (ELM, thermal quench, current quench, disruption) worked out from the signals.
-- **Every literature claim is checked.** 302 findings from 13 papers, each with a quote that must appear on its page. The assistant re-checks quotes and pages before it answers.
+- **Every literature claim is checked.** 1,258 findings from all 33 papers, extracted by a scripted Claude API step, each with a quote that must appear on its page (1,258 of 1,266 extracted findings passed). The assistant re-checks quotes and pages before it answers.
 - **It reuses our team work.** Phong's duplicate-merge table (`data/ontology_canonical_map.csv`) decides which ontology class a term means.
-- **It has been tested.** Notebook 08 asks 11 test questions with known answers: 9 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11 (one earlier run passed all 11). The two failures in the saved run are the ones seen before: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
+- **It has been tested.** Notebook 08 asks 11 test questions with known answers: all 11 pass in the saved run, and the model picks the expected tool for 9. The local model is small, so results vary between runs: expect 9–11 of 11. Failures seen in earlier runs: a reworded quote (the quote check caught it and marked it UNVERIFIED), and a toroidal-field question answered with event counts instead of the value.
 
 ## How it fits together
 
@@ -31,6 +31,7 @@ Shots and papers link through the same ontology concept. For example, a shot's T
    NEO4J_URI=bolt://localhost:7687
    NEO4J_USER=neo4j
    NEO4J_PASSWORD=YOUR_PASSWORD
+   ANTHROPIC_API_KEY=sk-ant-...   # optional: only needed to extract papers whose replies are not yet cached
    ```
 3. **Python packages** (tested on Python 3.13.7):
    ```bash
@@ -49,7 +50,7 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 |---|---|---|
 | `01_papers_csv` | Lists the 33 PDFs in `Publications/` with title, authors and year | `data/papers.csv` |
 | `02_load_ontology` | Checks the FEDER v7 ontology file is unchanged, then loads it into Neo4j with n10s (3,453 classes) | Neo4j `:Class` nodes |
-| `03_extract_verify` | Saves each PDF's page text, then keeps only findings whose quote really appears on the stated page | `data/pages/`, `data/extractions/` |
+| `03_extract_verify` | Saves each PDF's page text, extracts entities and relations with the Claude API (fixed prompt and schema; replies cached, so re-runs make no API calls), then keeps only findings whose quote really appears on the stated page | `data/pages/`, `prompts/`, `data/llm_cache/`, `data/extractions_raw/`, `data/extractions/` |
 | `04_papers_to_graph` | Matches paper terms to ontology classes (using the team's duplicate-merge table) and loads papers and findings into Neo4j | Neo4j `Paper`/`Finding` nodes, `data/term_matches.csv`, `data/match_review.csv` |
 | `05_shots` | Downloads 40 real MAST shots from FAIR-MAST, detects phases and events (ELM, thermal quench, current quench, disruption) and loads them into Neo4j | `data/shots/*.csv`, Neo4j `Shot` nodes |
 | `06_queries` | Runs the 8 graph queries from `queries.py` on real shots and checks their answers | nothing (read only) |
@@ -64,18 +65,20 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 | `queries.py` | The 8 Cypher queries as Python functions (the assistant's tools) |
 | `assistant.py` | The chat assistant: picks tools, answers, checks quotes |
 | `data/extractions/` | Verified findings per paper |
+| `prompts/`, `data/llm_cache/` | The exact extraction request per paper, and the cached reply it produced |
+| `data/extractions_raw_v1/` | The earlier hand-run extraction of 13 papers, kept for comparison |
 | `data/shots/` | The 40 MAST shots as 4 CSVs (raw downloads cached in `raw/`) |
 | `data/match_review.csv` | Suggested ontology matches, each with a recommendation (yes / no / unsure) and reason; rows marked `approve = yes` become aliases on the next run of notebook 04 |
 
 ## Known limits
 
 - **Events are our own rules, not MAST labels.** For example, a disruption is flagged when plasma current falls by 30% of its peak within 5 ms. 31 of the 40 shots are flagged. Check the plots in `data/shots/` before relying on them.
-- **The paper findings were extracted in a Claude Code session.** The saved files are in the repo and the quote check re-runs, but the extraction itself can't be re-run from a notebook yet.
-- **Only 13 of 33 papers are processed.** The rest are mostly materials papers with little on disruptions or ELMs.
-- **72 of 123 paper terms have no ontology match, so 84 of 302 findings link to no class.** Most are device or software names (MAST, DisruptionPy) or concepts the ontology lacks (disruption prediction). 8 reviewed matches are approved in `data/match_review.csv`; 4 marked "unsure" are left for review.
+- **549 of 689 paper terms have no ontology match, so 793 of 1,258 findings link to no class.** The 20 materials papers use many terms the FEDER slice lacks (irradiation hardening, void swelling), and device or software names (DIII-D, TMAP8) never match. Some are wording gaps: "plasma disruption" (8 uses) is not yet matched to `Disruption`.
+- **Fewer findings on the concepts shots link to than in the earlier hand-run extraction**, e.g. 15 findings about `Disruption` (31 before) and 4 about `PlasmaCurrent` (10 before). The scripted run is one pass per paper and spreads its findings over more specific terms.
+- **Most of the 20 materials papers rarely appear in answers about shots**, since shots reach papers only through disruption, ELM and plasma-signal concepts.
 
 ## Future work
 
-- **Script the extraction and run it on all 33 papers.** Add a cell in `03_extract_verify` that sends each paper's page text to an LLM with a fixed prompt and saves the result in the same format as `data/extractions_raw/`, so anyone can re-run it. Then run it on every paper, including the 20 not yet processed: first fill in their title, authors and year in `01_papers_csv` and set `use_first=1` on every row, and afterwards re-run notebooks 04, 06 and 08. The Claude API gives the best findings but costs credits, which is why we skipped this for now. A local Ollama model is free but finds less. The existing quote check verifies either one. Most of the 20 are fusion materials papers, so they would show up in paper-search answers but rarely in answers about shots.
+- **Review the new ontology-match suggestions.** `data/match_review.csv` has 1,067 suggestions for 431 terms; only the earlier 87 have a recommendation. Approving a few common ones (for example "plasma disruption" → `Disruption`) would link more findings to shots.
 
 Shot data: UKAEA FAIR-MAST, licence CC BY-SA 4.0. Cite it in the report.

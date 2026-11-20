@@ -1,73 +1,550 @@
 term,times_used
-peeling-ballooning mode,14
-DIII-D,7
-energetic ions,7
-ballooning mode,6
-negative triangularity,5
+irradiation hardening,16
+DIII-D,12
+TMAP8,11
+peeling-ballooning mode,10
+eddy currents,9
+plasma disruption,8
+electron drift wave,8
+peeling–ballooning mode,7
+pedestal collisionality,7
+tritium permeability,7
+ELITE,7
+deuterium retention,6
+void swelling,6
+energetic ions,6
+pedestal height,6
+intermediate energy proton irradiation,6
+"(ti,v)c carbides",5
+recrystallization,5
+electron temperature hollowness,5
+hydrogen retention,5
+Alcator C-Mod,5
+radiation instability,5
+HIDT,5
+edge cooling,5
+peeling-ballooning instability,5
+effective diffusivity,5
+w sputtering,5
+TRANSP,5
+massive gas injection,5
 DisruptionBench,5
-sawtooth,4
-massive gas injection,4
-electromagnetic load,4
-impurity injection,4
-disruption prediction,4
-eddy current,4
-Alcator C-Mod,3
-electron drift wave,3
-current channel contraction,3
+transmutation,5
+current channel contraction,4
+dose rate,4
+mx precipitates,4
+focused ion beam,4
+chloride salt,4
+waste disposal rating,4
+FISPACT,4
+FNSF,4
+cl-36,4
+silicon carbide,4
+ion target impact energy,4
+binding energy,4
+negative triangularity,4
+zr doping,4
+effective diffusion coefficient,4
+steady state permeation flux,4
+MDSplus,4
+DisruptionPy,4
+continuous first wall,4
+density functional theory,4
+continuous convolutional neural network,4
+grain boundaries,4
+pedestal turbulence,4
+KPRAD,4
+specular reflection,4
+trapped electron mode,4
+lift factor,4
+heat flux factor,4
+critical current,4
+nano-fiber,4
+BMO nanocolumns,4
+normalized pressure gradient,4
+heat flux width,3
+triple ion beam irradiation,3
+MAST,3
+NIMROD,3
 skin current,3
-current spike,3
-DisruptionPy,3
-radiation,3
-MDSplus,2
-loss of confinement,2
-MAST,2
-pedestal turbulence,2
-electron temperature hollowness,2
-disruption avoidance,2
-EAST,2
-CCNN,2
-stochastic magnetic field,2
-pedestal density,2
-limit cycle oscillation,2
+stopping peak region,3
+lift-out micro-pillar compression,3
+wide pedestal quiescent h-mode,3
+micro-pillar compression testing,3
+m23c6 carbides,3
+fast-ion losses,3
+MA957 ODS steel,3
+magnetic field stochastization,3
+eich scaling,3
+electron backscatter diffraction,3
+parallel electric field,3
+ferrite,3
+deuterium accumulation,3
+post-elm particle pulse,3
+thermal desorption mass spectrometry,3
+ideal ballooning mode,3
+ANSYS,3
+critical triangularity,3
+infinite-n ballooning mode,3
+(ba + dopant)/cu ratio,3
+surface oxide,3
+toroidal bevel,3
+PFCFlux,3
+defect annealing,3
+turbulent particle flux,3
+w-re precipitates,3
+w monoblock,3
+GPT-2,3
+j × b forces,3
+Xarray,3
+core and bond approach,3
+discharge #173707,3
+cross-phase,3
+second stability region,3
+helium transmutation,3
+micropillar compression test,3
+m23c6 precipitates,3
+titanium,3
+displacement per atom,3
+ImageJ,3
+recoil energy spectrum,3
+beam heating,3
+BOUT++,3
+thermal desorption spectroscopy,3
+silicon vacancy,3
+hydrogen isotope solution energy,3
+<100> loops,3
+diffusion barrier,3
+barrier factor,3
+cu-entry region,3
+chemical bonding,3
+WEST,3
+cl-35,3
+rhenium transmutation,3
+surface temperature increase,3
+induction heater,3
+VASP,3
+plasma-driven permeation,3
+hydrogen isotope retention,3
+conducto-convective heat load,3
+tritium breeding ratio,3
+magneto-hydrodynamic effects,3
+permeation measurement system,3
+transient heat load,3
+peeling-ballooning decoupling,3
+hydrogen background,3
+TMAP,3
+porosity and diffusion barrier model,3
+1-d cylindrical model,3
+loop punching,2
+yield stress,2
+tensile test,2
+dispersed barrier hardening model,2
+nix-gao model,2
+ALARA,2
+positron annihilation spectroscopy,2
+indentation size effect,2
+atom probe tomography,2
+object kinetic monte carlo,2
+backside desorption,2
+MCNP-6.2,2
+be multiplier,2
+wiedemann-franz law,2
+major desorption,2
+recombination coefficient,2
+Super-H mode,2
+MHIMS,2
+he bubble layer,2
+lattice distortion,2
+rate equations model,2
+wide-pedestal qh-mode,2
 resonant magnetic perturbation,2
-heat load,2
-D-alpha emission,2
-argon,2
-MAST-U shot 45270,2
-parallel electric field,2
-fast-ion losses,2
-divertor current,2
-neon,1
-tokamak components,1
-ELM-free regime,1
-KPRAD,1
-pressure gradient,1
-MEGA,1
-JT-60U,1
-ITER requirements,1
-HDL,1
-Alcator C-Mod disruptions,1
-TEM-like mode,1
-pedestal recovery,1
-EPED model,1
+pbli,2
+1/2<111> loops,2
+migration barrier,2
+McNabb and Foster formula,2
+magnetic stochasticity,2
+subset simulation,2
+alloy 718,2
+ionetix ion-12sc cyclotron,2
+Tmap-7,2
+displacements per atom,2
+cool-down time,2
+root mean square percentage error,2
+finite element method,2
+method of manufactured solutions,2
+toroidal peaking factor,2
+stochastic tools module,2
+FENIX,2
+cl-37 enrichment,2
+anisotropic resistivity,2
+1/1 magnetic island,2
+breeder blanket,2
+SPARC primary reference discharge,2
+ITPA scaling,2
+ADPAK,2
+TMAP4,2
+MOOSE,2
+EPED model,2
+High Flux Isotope Reactor,2
+low energy ion implantation,2
+nudged elastic band,2
+raman spectroscopy,2
+carbon vacancy,2
+Ansys2024,2
+fast neutron flux,2
+amorphisation,2
+bes velocimetry,2
+ion gyro radius,2
+cl-37,2
+REBCO,2
+scanning hall probe microscopy,2
+density pump-out,2
+Nb3Sn,2
+critical current density,2
+unipolar arcing,2
+A-MOCVD,2
+divertor erosion,2
+VARYPED,2
+sauter collisional model,2
+model equilibria,2
+Williamson-Hall method,2
+type iii elm,2
+second stability access,2
+collisionality,2
+vibrating sample magnetometer,2
+lattice microstrain,2
+ICP-MS,2
+ITG/TEM turbulence,2
+fuzz depth,2
+shear modulus,2
+pilot-scale A-MOCVD tool,2
+ohmic heating,2
+flux pinning,2
+adatom diffusion,2
+NHMFL,2
+tungsten-rhenium alloy,2
+neutron transmutation,2
+fuzz annealing,2
+atomic force microscopy,2
+optical reflectivity,2
+x-ray photoelectron spectroscopy,2
+GATO,2
+tungsten monoblock,2
+toroidal gap,2
+cumulative based cooling,2
+TORAY,2
+elm onset boundary,2
+Inconel 617,2
+VARYPED-ELITE,2
+leading edge,2
+flibe,2
+ion orbit model,2
+tungsten accumulation,2
+false hot spot,2
+marfe,2
+maximum likelihood tomography,2
+high resolution thomson scattering,2
+TEM-like mode,2
+gaussian fitted hollowness,2
+PETRA,2
+blister formation,2
+monte carlo ray tracing code,2
+optical hot spot,2
+dithering regime,2
+BALOO,2
+optical approximation,2
+magnetic shadowing,2
+dα filterscope,2
+EPED1 model,2
+cavity effect,2
+radial electric field well,2
+low field side magnetic fluctuations,2
+very high spatial resolution infrared camera,2
+inter-ELM pedestal recovery time,2
+normalized confinement h98y2,2
+Incoloy 800H,2
+Gwyddion,2
+NRT formula,2
+factor of safety,2
+eped scaling,2
+SasView,2
+goldston heuristic model,2
+T-Ω formulation,2
+ductility,2
+Ansys Workbench,2
+F82H steel,2
+compound dictionary,2
+SDC-IC,2
+phase correction,2
+coherent averaging,2
+#84782,2
+bohr theory,2
+ultimate damage curve,2
+XGC,2
+charge state,2
+copper interlayer,2
+design curve,2
+noble gas injection,2
+oxidation state,2
+divertor shunt current,2
+non-linear least-squares fit,2
+DEFUSE,2
+non-continuous first wall,2
+ashby-orowan model,2
+continuous stiffness measurement,2
+bimodal grain structure,2
+NSTX,2
+roof-shaped first wall component,2
+thermal cycling,2
+machine learning,2
+current spike,2
+line radiation,2
+parallel thermal transport,2
+ufo,2
+single temperature model,2
+loss of confinement,2
+boronization,2
+castellated tiles,2
+ODS-RAFM steel,2
+e × b shear,2
+modified thermomechanical process,2
+deformation induced ferrite transformation,2
+tempered martensite,2
+infrared viewing system,2
+small-angle neutron scattering,2
+edge setback,2
+total elongation,2
+neutral beam torque,2
+edge harmonic oscillation,2
+cliste,2
+shell correction,2
+energy dispersive spectrometer,2
+inverted doppler shift attenuation,2
+MEGA,2
+arrhenius law,2
+nano-oxide particles,2
+K-RAFM steel,2
+hybrid deep learner,2
+random forest,2
+EAST,2
+strain burst,2
+high-confinement mode,2
+labview,2
+tantalum,2
+size effect,2
+infrared thermal imaging system,2
+quadrupole mass spectrometer,2
+tritium fuel cycle,2
+irradiation temperature,2
+self-ion irradiation,2
+srim module,2
+modified analytical solution,2
+ion chamber,2
+micro-scale ion irradiation,2
+quadrupole mass-spectrometer,2
+EPED,2
+tritium storage and assay system,2
+impurity injection,2
+heavy ion displacement damage,2
+JANNUS facility,2
+FFTF-MOTA,2
+temperature distribution,2
+plasma memory,2
+macro-scale tensile testing,2
+uneven sampling,2
+depleted uranium bed,2
+MAST Upgrade,2
+fast-ion redistribution,2
+irradiation-induced amorphization,2
+toroidal mode number,2
+edge pressure gradient,2
+efit,2
+DART,2
+normalized pedestal current density,2
+activation energy,2
+pedestal top temperature,2
+wave–particle resonance,2
+area under the roc curve,2
+PREFACE,2
+van der waals forces,1
+barkas effect,1
+heavy ions,1
+nuclear reaction losses,1
+poloidal gap,1
+ion range,1
+implanted flux ratio,1
+rhenium,1
+energy loss per ELM,1
+focused ion beam cross-sectioning,1
+band gap,1
+FAIR principles,1
+d depth profile,1
+tungsten emissivity,1
+forward-fill,1
+bruggemann model,1
+defect balance equation,1
+percolation,1
+FISPACT-II,1
+TENDL-2025,1
+greenwald density fraction,1
+operational window,1
+zero-shot transfer,1
+HiperFer,1
+Eurofer,1
+disruptivity,1
+he removal,1
+kinetic ballooning mode,1
+preconditioned jfnk solver,1
+breakthrough time,1
+recombination,1
+primary candidate alloy,1
+CasaXPS,1
+beryllium oxide,1
+warning time,1
+curriculum learning,1
+plasma control system,1
+flat-tile,1
 feature extraction,1
-NSTX,1
-core performance,1
-small ELM,1
-ELITE,1
-vertical displacement,1
-ITPA scaling,1
-SPARC,1
+he implantation,1
+micro tearing mode,1
+edge harmonic oscillation-like fluctuations,1
+heat flux decay length,1
+fuel breeding efficiency,1
+bidirectional reflectivity distribution function,1
+inboard blanket,1
+stress waves,1
+halo currents,1
+particle-in-cell model,1
+outer strike point,1
+von-mises stress,1
+tritiated water,1
+Newmark method,1
+tungsten armor,1
+exponential current quench,1
+d permeability,1
+missing data,1
+surface recombination coefficient,1
+short circuit pathway,1
+UHFI-II,1
+planar slip,1
+ISIS Pulsed Neutron Source,1
+grain growth,1
+poor impact toughness,1
+creep performance,1
+JET-ILW,1
+dα spectroscopy,1
+elm filament,1
+outer target,1
+K3 ODS steel,1
+Eurofer 97,1
+fatigue usage factor,1
+small-scale mechanical testing,1
+Young's modulus,1
+fusion environment,1
+permeability constant,1
 peeling mode,1
-density profile steepening,1
-MARFE,1
-MAST-U,1
-ELM suppression,1
-disruption prevention,1
-edge cooling,1
-JET shot 84782,1
-metallic wall,1
-L-H power threshold,1
-BALOO,1
-DIII-D shot 193843,1
-experimental machines,1
+super h-mode,1
+EFIT++,1
+OMFIT,1
+sauter model,1
+fast ion profiles,1
+density accumulation,1
+reference steel,1
+fick's law,1
+fe ion irradiation,1
+sieverts' law,1
+thermal stability,1
+Mantidplot,1
+strain-free nanograins,1
+accommodation field,1
+hall-petch relationship,1
+rd-regime,1
+rolled tungsten,1
+tritium release into coolant,1
+time to steady state,1
+mechanical stress,1
+thermal particle losses,1
+synthetic diagnostics,1
+elm synchronization method,1
+divertor leg diffusive spreading,1
+radial interferometer-polarimeter,1
+CuCrZr,1
+quasi-continuous exhaust regime,1
+CVD-W/Cu composite,1
+homoclinic tangles,1
+electron thermal energy,1
+two-temperature model,1
+argon,1
+low cycle fatigue,1
+recrystallization temperature,1
+semi-infinite wall approximation,1
+dilution,1
+electron-ion equilibration time,1
+shell pellets,1
+Eurofer97,1
+irradiation-induced embrittlement,1
+strength-ductility trade-off,1
+transmission kikuchi diffraction,1
+Next Generation Nuclear Plant,1
+Haynes 230,1
+molten salt,1
+induced radioactivity,1
+discharge #169862,1
+proximity detection,1
+field ion microscopy,1
+HFIR,1
+radiated power to thermal energy ratio,1
+feed-forward neural network,1
+RTCC,1
+current profile peaking,1
+PISCES,1
+fatigue cracks,1
+l-h power threshold,1
+CAKE,1
+charge-exchange recombination spectroscopy,1
+EPED-CH,1
+n = −1 edge mode,1
+i-mode,1
+core transport stiffness,1
+edge electron temperature,1
+edge modes below 70 khz,1
+peeling–ballooning model,1
+DCON,1
+BOUT,1
+JT-60U,1
+FIRE,1
+four-probe method,1
+E × B shear,1
+n-value,1
+EFIT,1
+drift wave diffusion tensor,1
+edge bootstrap current,1
+gas charging,1
+high flux isotope reactor,1
+void formation,1
+damage thickness,1
+defect production,1
+SPARC,1
+"cl-37 (n,2n) neutron supply",1
+neon,1
+wall forces,1
+runaway electrons loss,1
+neutron multiplication,1
+li4sio4 ceramic breeder,1
+ARC,1
+eutectic melting point,1
+bicoherence,1
+neutron wall loading,1
+SiCf/SiC composite,1
+stacking faults,1
+rafting,1
+damage-gradient effect,1
+helium-vacancy clusters,1
+kinetic monte carlo,1
+intergranular embrittlement,1
+FENDL-3.1d,1
+surface desorption,1
+reflection rate,1
+trapping site,1
+fast breeder reactor,1

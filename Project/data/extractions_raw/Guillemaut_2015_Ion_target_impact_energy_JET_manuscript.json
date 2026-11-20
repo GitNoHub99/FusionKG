@@ -2,88 +2,254 @@
  "paper": "Guillemaut_2015_Ion_target_impact_energy_JET_manuscript.pdf",
  "entities": [
   {
-   "term": "Type I ELM",
+   "term": "type i elm",
    "type": "Phenomenon",
-   "quote": "The ITER baseline scenario, with 500 MW of DT fusion power and Q = 10, will rely on a Type I ELMy H-mode",
+   "quote": "This should allow precise description of Type I ELMs since they typically last for a period of ~ 1 ms.",
+   "page": 5
+  },
+  {
+   "term": "JET-ILW",
+   "type": "Device",
+   "quote": "The JET-ITER-Like-Wall (ILW) [3] comprises a W divertor and beryllium (Be) main chamber wall thus matching the material configuration planned for ITER.",
+   "page": 4
+  },
+  {
+   "term": "ITER",
+   "type": "Device",
+   "quote": "The ITER baseline scenario, with 500 MW of DT fusion power and Q = 10, will rely on a Type I ELMy H-mode, with ∆W = 0.7 MJ mitigated ELMs, see [1].",
    "page": 4
   },
   {
    "term": "tungsten",
    "type": "Material",
-   "quote": "W impurity concentration in the plasma core above 10-5 can degrade fusion performance and may lead to potentially damaging disruptions",
-   "page": 4
-  },
-  {
-   "term": "sputtering",
-   "type": "Phenomenon",
-   "quote": "W atoms sputtered from divertor targets during ELMs are expected to be the dominant source",
-   "page": 4
-  },
-  {
-   "term": "JET",
-   "type": "Device",
-   "quote": "The JET-ITER-Like-Wall (ILW) [3] comprises a W divertor and beryllium (Be) main chamber wall",
+   "quote": "Tungsten (W) is the material now decided for the divertor plasma-facing components from the start of plasma operations.",
    "page": 4
   },
   {
    "term": "beryllium",
    "type": "Material",
-   "quote": "the dominant Be ion species, Be2+, contributes to W sputtering in the divertor between ELMs",
+   "quote": "Due to the high energy threshold for physical sputtering of W by D ions (D+), the dominant Be ion species, Be2+, contributes to W sputtering in the divertor between ELMs (inter-ELM), see [4].",
    "page": 4
   },
   {
-   "term": "Langmuir probe",
-   "type": "Diagnostic",
-   "quote": "high time resolution Infrared thermography (IR), Langmuir Probes (LP) and Electron Cyclotron Emission (ECE) measurements",
+   "term": "w sputtering",
+   "type": "Phenomenon",
+   "quote": "This analysis gives an ion energy of several keV during ELMs, which makes D+ responsible for most of the W sputtering in unseeded H-mode discharges.",
+   "page": 3
+  },
+  {
+   "term": "ion target impact energy",
+   "type": "Quantity",
+   "quote": "Understanding the physics of plasma-wall interaction during ELMs is important and a primary input for this is the energy of incoming ions during an ELM event.",
    "page": 4
+  },
+  {
+   "term": "langmuir probe",
+   "type": "Diagnostic",
+   "quote": "LP are routinely used in high power H-Mode JET-ILW experiments like the ones listed in Table 1.",
+   "page": 5
   },
   {
    "term": "infrared thermography",
    "type": "Diagnostic",
-   "quote": "high time resolution Infrared thermography (IR), Langmuir Probes (LP) and Electron Cyclotron Emission (ECE) measurements",
+   "quote": "The present work has been focused on the use of high time resolution Infrared thermography (IR), Langmuir Probes (LP) and Electron Cyclotron Emission (ECE) measurements to study the conditions on the horizontal OT during ELMs and compared to the pedestal conditions.",
    "page": 4
   },
   {
-   "term": "JET shot 84782",
-   "type": "Shot",
-   "quote": "have been coherently averaged over the discharge #84782 to obtain the typical ELMy Ei signature",
+   "term": "electron cyclotron emission",
+   "type": "Diagnostic",
+   "quote": "As shown in Fig. 6, before the ELM, Te ped measured by ECE is of the order of ~ 1 keV",
+   "page": 7
+  },
+  {
+   "term": "dα spectroscopy",
+   "type": "Diagnostic",
+   "quote": "The filterscope used to measure the Dα is absolutely calibrated and the recycling coefficient is assumed to be R = 1.",
+   "page": 5
+  },
+  {
+   "term": "ion saturation current density",
+   "type": "Quantity",
+   "quote": "it was essential to confirm that ion saturation current densities (Jsat) measured by LP remain valid during ELMs",
+   "page": 5
+  },
+  {
+   "term": "pedestal electron temperature",
+   "type": "Quantity",
+   "quote": "This confirms that ,max ped eT is the only information required to have access to Ei,max during ELMs.",
    "page": 8
   },
   {
-   "term": "ion impact energy",
+   "term": "target electron temperature",
    "type": "Quantity",
-   "quote": "It can be deduced from Fig. 8 that Ei,max for D+ ranges from ~ 2 keV to ~ 6 keV during ELMs",
-   "page": 8
+   "quote": "The associated target Te is of the order of 20 – 30 eV, which is sufficiently low to allow the repulsion of the electrons and an accurate measurement of the target ion flux during ELMs",
+   "page": 7
+  },
+  {
+   "term": "free-streaming model",
+   "type": "Model",
+   "quote": "However, low target Te during ELMs – of the order of the inter-ELM value – are actually consistent with the “Free-Streaming” model for the description of parallel ELM transport, see [12-14].",
+   "page": 7
+  },
+  {
+   "term": "elm filament",
+   "type": "Phenomenon",
+   "quote": "Therefore, the quasi-neutral ELM filaments are expected to strike the targets with high parallel energy ions and low parallel energy electrons.",
+   "page": 7
+  },
+  {
+   "term": "coherent averaging",
+   "type": "Method",
+   "quote": "an ELM detection algorithm coupled with a coherent averaging method [10] has been applied to the integrated signals from LP and Dα spectroscopy to obtain a typical ELM ion flux signature for a given discharge.",
+   "page": 6
+  },
+  {
+   "term": "trim",
+   "type": "Software",
+   "quote": "According to TRIM calculations for perpendicular impact [5] shown on Fig. 1, if Be2+ and D+ both have a target impact energy (Ei) of ~ 1 keV",
+   "page": 4
+  },
+  {
+   "term": "disruption",
+   "type": "Event",
+   "quote": "W impurity concentration in the plasma core can dramatically degrade its performance and lead to potentially damaging disruptions.",
+   "page": 3
+  },
+  {
+   "term": "impurity seeding",
+   "type": "Method",
+   "quote": "Partial divertor detachment with nitrogen (N), neon (Ne) or argon (Ar) impurity seeding will also be required to maintain the inter-ELM power load at managable level.",
+   "page": 4
+  },
+  {
+   "term": "h-mode",
+   "type": "Regime",
+   "quote": "A series of high power unseeded H-Mode discharges performed in JET-ILW (see Table 1) during the W melting experiments [6] has been studied for this purpose.",
+   "page": 4
+  },
+  {
+   "term": "#84782",
+   "type": "Shot",
+   "quote": "The example given in Fig. 3 for the particular discharge #84782 is representative of the other cases listed in Table 1.",
+   "page": 6
+  },
+  {
+   "term": "outer target",
+   "type": "Component",
+   "quote": "The divertor configuration used in these experiments features a vertical inner target with a horizontal outer target (OT), see Fig. 2.",
+   "page": 4
+  },
+  {
+   "term": "post-elm particle pulse",
+   "type": "Phenomenon",
+   "quote": "One interesting feature of the ELMs in this series of discharges is that they are always followed by a short and intense particle pulse which is not associated with a significant power deposition, see Fig. 4.",
+   "page": 6
+  },
+  {
+   "term": "i-v characteristic",
+   "type": "Signal",
+   "quote": "As shown on Fig. 5, it appears that in these conditions, the I-V characteristic reconstruction from Probe 13 does saturate.",
+   "page": 7
   }
  ],
  "relations": [
   {
-   "subject": "tungsten",
-   "predicate": "CAN_LEAD_TO",
-   "object": "disruption",
-   "quote": "W impurity concentration in the plasma core above 10-5 can degrade fusion performance and may lead to potentially damaging disruptions",
-   "page": 4
+   "subject": "w sputtering",
+   "predicate": "CAUSED_BY",
+   "object": "ion target impact energy",
+   "quote": "This analysis gives an ion energy of several keV during ELMs, which makes D+ responsible for most of the W sputtering in unseeded H-mode discharges.",
+   "page": 3
   },
   {
-   "subject": "edge localized mode",
+   "subject": "tungsten",
    "predicate": "CAUSES",
-   "object": "sputtering",
-   "quote": "W atoms sputtered from divertor targets during ELMs are expected to be the dominant source",
-   "page": 4
+   "object": "disruption",
+   "quote": "W impurity concentration in the plasma core can dramatically degrade its performance and lead to potentially damaging disruptions.",
+   "page": 3
+  },
+  {
+   "subject": "langmuir probe",
+   "predicate": "MEASURES",
+   "object": "ion saturation current density",
+   "quote": "it was essential to confirm that ion saturation current densities (Jsat) measured by LP remain valid during ELMs",
+   "page": 5
+  },
+  {
+   "subject": "electron cyclotron emission",
+   "predicate": "MEASURES",
+   "object": "pedestal electron temperature",
+   "quote": "As shown in Fig. 6, before the ELM, Te ped measured by ECE is of the order of ~ 1 keV",
+   "page": 7
+  },
+  {
+   "subject": "target electron temperature",
+   "predicate": "ENABLES",
+   "object": "ion saturation current density",
+   "quote": "These LP measurements were possible because of the low electron temperature (Te) during ELMs which allowed saturation of the ion current.",
+   "page": 3
+  },
+  {
+   "subject": "free-streaming model",
+   "predicate": "CONSISTENT_WITH",
+   "object": "target electron temperature",
+   "quote": "However, low target Te during ELMs – of the order of the inter-ELM value – are actually consistent with the “Free-Streaming” model for the description of parallel ELM transport, see [12-14].",
+   "page": 7
+  },
+  {
+   "subject": "free-streaming model",
+   "predicate": "PREDICTS",
+   "object": "ion target impact energy",
+   "quote": "the “Free-Streaming” model [12-14] predicts a factor α = 4.23 between Ei,max and ,max ped eT , which is reasonably close to the experimental value.",
+   "page": 8
+  },
+  {
+   "subject": "ion target impact energy",
+   "predicate": "DEPENDS_ON",
+   "object": "pedestal electron temperature",
+   "quote": "it appears that Ei,max during ELMs is in the range 2 – 6 keV for D+ and has a simple linear dependence on",
+   "page": 9
+  },
+  {
+   "subject": "post-elm particle pulse",
+   "predicate": "FOLLOWS",
+   "object": "type i elm",
+   "quote": "One interesting feature of the ELMs in this series of discharges is that they are always followed by a short and intense particle pulse which is not associated with a significant power deposition, see Fig. 4.",
+   "page": 6
   },
   {
    "subject": "beryllium",
    "predicate": "CAUSES",
-   "object": "sputtering",
-   "quote": "confirms that W sputtered by Be2+ is the dominant sputtering process during this phase",
+   "object": "w sputtering",
+   "quote": "Since Ei ~ 0.1 keV in inter-ELM, YD/W is negligible and YBe/W ~ 0.01 (see Fig. 1) which confirms that W sputtered by Be2+ is the dominant sputtering process during this phase as already discussed in [4].",
    "page": 8
   },
   {
-   "subject": "edge localized mode",
-   "predicate": "INCREASES",
-   "object": "ion flux",
-   "quote": "the average OT perpendicular ion flux increases by a factor ~ 4 between the inter-ELM phase and the ELM phase",
+   "subject": "coherent averaging",
+   "predicate": "APPLIED_TO",
+   "object": "#84782",
+   "quote": "have been coherently averaged over the discharge #84782 to obtain the typical ELMy Ei signature shown in Fig. 7.",
    "page": 8
+  },
+  {
+   "subject": "i-v characteristic",
+   "predicate": "MEASURES",
+   "object": "target electron temperature",
+   "quote": "thanks to the surprisingly low Te of the order of 20 - 30 eV (inter-ELM conditions) found by the fit of the reconstructed I-V characteristic.",
+   "page": 10
+  },
+  {
+   "subject": "beryllium",
+   "predicate": "HAS_LIMITED_IMPACT_ON",
+   "object": "w sputtering",
+   "quote": "This study indicates that the choice of Be as plasma facing material for the main chamber have very limited impact on W sputtering in the divertor in JET-ILW.",
+   "page": 10
+  },
+  {
+   "subject": "post-elm particle pulse",
+   "predicate": "DOES_NOT_CAUSE",
+   "object": "w sputtering",
+   "quote": "As shown by Be II and W I spectroscopy, this low energetic peak which occurs ~ 8 ms after the ELM event is not responsible for any significant sputtering on the targets.",
+   "page": 6
   }
  ]
 }

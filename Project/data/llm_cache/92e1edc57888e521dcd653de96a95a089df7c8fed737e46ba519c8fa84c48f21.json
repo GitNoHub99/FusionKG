@@ -1,0 +1,317 @@
+{
+ "label": "extract_Review of the tungsten thermal conductivity in a fusion power reactor",
+ "request_sha256": "92e1edc57888e521dcd653de96a95a089df7c8fed737e46ba519c8fa84c48f21",
+ "response_id": "msg_011ChDa4s35fynE9zpWjM5h9",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "fallback_credit": null,
+  "inference_geo": "global",
+  "input_tokens": 28757,
+  "iterations": [
+   {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 28757,
+    "model": null,
+    "output_tokens": 3217,
+    "type": "message"
+   }
+  ],
+  "output_tokens": 3217,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "data": {
+  "entities": [
+   {
+    "term": "tungsten",
+    "type": "Material",
+    "quote": "Tungsten (W) is considered a main candidate plasma-facing material for nuclear fusion power reactors.",
+    "page": 1
+   },
+   {
+    "term": "thermal conductivity",
+    "type": "Quantity",
+    "quote": "In metals, such as tungsten, the thermal conductivity is typically dominated by the conduction of electrons.",
+    "page": 2
+   },
+   {
+    "term": "displacements per atom",
+    "type": "Quantity",
+    "quote": "A key scaling parameter is the displacements per atom (DPA).",
+    "page": 2
+   },
+   {
+    "term": "displacement damage",
+    "type": "Phenomenon",
+    "quote": "Displacement damage anneals at certain temperatures.",
+    "page": 3
+   },
+   {
+    "term": "transmutation",
+    "type": "Phenomenon",
+    "quote": "Transmutation in W induces mostly Re, but potentially with a different microscopic distribution than in W-Re alloys.",
+    "page": 6
+   },
+   {
+    "term": "defect annealing",
+    "type": "Phenomenon",
+    "quote": "Many studies find defect annealing above ~ 800 K (3.3 eV barrier) leading to a significant reduction of irradiation induced changes of thermal conductivity",
+    "page": 1
+   },
+   {
+    "term": "w-re precipitates",
+    "type": "Material",
+    "quote": "W-Re precipitates are seen to develop on the 10 nm scale with ~ 20% Re fraction, resulting in a conductivity of about 50 W/(mK) of the precipitates.",
+    "page": 9
+   },
+   {
+    "term": "w monoblock",
+    "type": "Component",
+    "quote": "The current standard design is the so-called W monoblock [18], which features a rectangular W cross-section with a through hole where a cooling pipe is fitted.",
+    "page": 3
+   },
+   {
+    "term": "flat-tile",
+    "type": "Component",
+    "quote": "The alternative design is called Flat-Tile. It features a rectangular cooling pipe cross-section with a W armour fitted on the plasma-facing surface.",
+    "page": 3
+   },
+   {
+    "term": "wiedemann-franz law",
+    "type": "Model",
+    "quote": "The Wiedemann-Franz law mathematically implements this connection of the thermal conductivity and the electrical resistance:",
+    "page": 2
+   },
+   {
+    "term": "bruggemann model",
+    "type": "Model",
+    "quote": "the addition of volume defects could be understood as the transformation to an effective-medium, which can be described for example by the Bruggemann model shown in equation (3).",
+    "page": 3
+   },
+   {
+    "term": "defect balance equation",
+    "type": "Model",
+    "quote": "A very basic approach for understanding the evolution of damage in a material is defect balance equation [11].",
+    "page": 2
+   },
+   {
+    "term": "object kinetic monte carlo",
+    "type": "Method",
+    "quote": "rate theory models (e.g. reaction–diffusion models equation systems) for example RIME [3] or Object Kinetic Monte Carlo (OKMC, e.g. [4,5,6,7]) can be used.",
+    "page": 2
+   },
+   {
+    "term": "ductile-to-brittle transition temperature",
+    "type": "Quantity",
+    "quote": "This so-called ductile-to-brittle transition temperature (DBTT) is an operational risk, since a material would be unable to release excessive stresses through deformation",
+    "page": 5
+   },
+   {
+    "term": "percolation",
+    "type": "Phenomenon",
+    "quote": "This formation of networks, also known as percolation, has a mathematical on-set limit of 28.5 vol% [15] for spherical inclusions",
+    "page": 2
+   },
+   {
+    "term": "void swelling",
+    "type": "Phenomenon",
+    "quote": "Ultimately, displacement damage induces swelling through the formation of voids.",
+    "page": 5
+   },
+   {
+    "term": "recrystallization",
+    "type": "Phenomenon",
+    "quote": "Recrystallization sets on at about 1200◦C for 1 h of annealing, which drastically reorganises the W microstructure and deletes most of the irradiation defects.",
+    "page": 5
+   },
+   {
+    "term": "positron annihilation spectroscopy",
+    "type": "Diagnostic",
+    "quote": "The defect concentration was derived from positron annihilation spectroscopy.",
+    "page": 6
+   },
+   {
+    "term": "atom probe tomography",
+    "type": "Diagnostic",
+    "quote": "Atom probe tomography of Re concentration after 0.96 DPA @538◦C fission.",
+    "page": 7
+   },
+   {
+    "term": "FISPACT-II",
+    "type": "Software",
+    "quote": "Models such as the binary-collision-approximation (BCA) implemented in SRIM, spectre-PKA, FISPACT-II, or molecular dynamics (MD) enable calculating these quantities with good precision.",
+    "page": 5
+   },
+   {
+    "term": "TENDL-2025",
+    "type": "Software",
+    "quote": "The latest TENDL-2025 cross-section data differ for most reactions by 10–70% from TENDL-2015.",
+    "page": 6
+   },
+   {
+    "term": "Ansys2024",
+    "type": "Software",
+    "quote": "with 150◦C coolant temperature using an Ansys2024 finite-element calculation.",
+    "page": 9
+   },
+   {
+    "term": "thermal stress",
+    "type": "Quantity",
+    "quote": "A reduced thermal conductivity increases the thermal gradient and consequently thermal stresses.",
+    "page": 1
+   },
+   {
+    "term": "deuterium retention",
+    "type": "Phenomenon",
+    "quote": "We can see up to about 2 at. % of D long-term retention in irradiated pure tungsten in the region up to 10 DPA [47]",
+    "page": 7
+   },
+   {
+    "term": "operational window",
+    "type": "Regime",
+    "quote": "The operational window of W is about 500◦C wide (600-1100◦C).",
+    "page": 10
+   },
+   {
+    "term": "ITER",
+    "type": "Device",
+    "quote": "The impact on component design is discussed for a 420 K coolant (ITER) and an > 800 K coolant for a W monoblock design.",
+    "page": 1
+   },
+   {
+    "term": "HiperFer",
+    "type": "Material",
+    "quote": "HiperFer can be operated up to 950 K [59].",
+    "page": 9
+   },
+   {
+    "term": "Eurofer",
+    "type": "Material",
+    "quote": "Eurofer is limited to 890 K in hot water [64] (due to its low Cr content) or 920 K in He due to its mechanical stability [65].",
+    "page": 9
+   }
+  ],
+  "relations": [
+   {
+    "subject": "thermal conductivity",
+    "predicate": "INCREASES",
+    "object": "thermal stress",
+    "quote": "A reduced thermal conductivity increases the thermal gradient and consequently thermal stresses.",
+    "page": 1
+   },
+   {
+    "subject": "defect annealing",
+    "predicate": "REDUCES",
+    "object": "thermal conductivity",
+    "quote": "Many studies find defect annealing above ~ 800 K (3.3 eV barrier) leading to a significant reduction of irradiation induced changes of thermal conductivity",
+    "page": 1
+   },
+   {
+    "subject": "displacement damage",
+    "predicate": "CAUSES",
+    "object": "void swelling",
+    "quote": "Ultimately, displacement damage induces swelling through the formation of voids.",
+    "page": 5
+   },
+   {
+    "subject": "transmutation",
+    "predicate": "PREVENTS",
+    "object": "void swelling",
+    "quote": "Apparently, defects such as the un­avoidable transmutation elements strongly suppress void formation and swelling in tungsten [6,40].",
+    "page": 5
+   },
+   {
+    "subject": "w-re precipitates",
+    "predicate": "REDUCES",
+    "object": "thermal conductivity",
+    "quote": "Above 800–900 K, a major frac­tion of the displacement damage anneals and the formation of W-Re precipitates becomes the major reduction factor for the thermal con­ductivity.",
+    "page": 9
+   },
+   {
+    "subject": "displacement damage",
+    "predicate": "REDUCES",
+    "object": "thermal conductivity",
+    "quote": "Below ~ 800 K, displacement damage dominates the reduction of the W thermal conductivity.",
+    "page": 9
+   },
+   {
+    "subject": "transmutation",
+    "predicate": "CHANGES",
+    "object": "thermal conductivity",
+    "quote": "Trans­mutation changes the thermal conductivity either through W-Re alloy formation, for which the thermal conductivity is known, or through precipitation of W-Re.",
+    "page": 6
+   },
+   {
+    "subject": "recrystallization",
+    "predicate": "REMOVES",
+    "object": "displacement damage",
+    "quote": "Recrystallization sets on at about 1200◦C for 1 h of annealing, which drastically reorganises the W microstructure and de­letes most of the irradiation defects.",
+    "page": 5
+   },
+   {
+    "subject": "wiedemann-franz law",
+    "predicate": "RELATES",
+    "object": "thermal conductivity",
+    "quote": "The Wiedemann-Franz law mathematically implements this connection of the thermal conductivity and the electrical resistance:",
+    "page": 2
+   },
+   {
+    "subject": "object kinetic monte carlo",
+    "predicate": "SIMULATES",
+    "object": "defect annealing",
+    "quote": "Annealing behaviour simulated by OKMC from [6].",
+    "page": 6
+   },
+   {
+    "subject": "positron annihilation spectroscopy",
+    "predicate": "MEASURES",
+    "object": "displacement damage",
+    "quote": "Fig. 7 shows a neutron irra­diation study using positron annihilation for the defect characterisation.",
+    "page": 5
+   },
+   {
+    "subject": "thermal conductivity",
+    "predicate": "LIMITS",
+    "object": "w monoblock",
+    "quote": "Through this stress, the W conductivity after > 10 DPA can limit the W-armour thickness and demand using ≥800 K coolant temperature in a fusion power reactor.",
+    "page": 1
+   },
+   {
+    "subject": "displacement damage",
+    "predicate": "INCREASES",
+    "object": "deuterium retention",
+    "quote": "an increase by about 2 orders of magnitude above the non-irradiated state due to the generation of additional defects energetically favourable for H and He isotopes.",
+    "page": 7
+   },
+   {
+    "subject": "Ansys2024",
+    "predicate": "SIMULATES",
+    "object": "w monoblock",
+    "quote": "with 150◦C coolant temperature using an Ansys2024 finite-element calculation.",
+    "page": 9
+   },
+   {
+    "subject": "atom probe tomography",
+    "predicate": "MEASURES",
+    "object": "w-re precipitates",
+    "quote": "Atom probe tomography of Re concentration after 0.96 DPA @538◦C fission.",
+    "page": 7
+   }
+  ]
+ }
+}

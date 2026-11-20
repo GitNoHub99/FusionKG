@@ -1,0 +1,23 @@
+{"paper":"Ferraro_2019_Two_temperature_MHD_thermal_quenches_manuscript.pdf",
+"entities":[
+{"term":"thermal quench","type":"Phase","quote":"stochastization of the magnetic field, a fast thermal quench, and localized parallel electric fields","page":1},
+{"term":"current quench","type":"Phase","quote":"as well as a fast current quench that produces dangerous runaway electrons","page":2},
+{"term":"runaway electrons","type":"Phenomenon","quote":"as well as a fast current quench that produces dangerous runaway electrons","page":2},
+{"term":"disruption mitigation","type":"Method","quote":"Disruption mitigation, the intentional cooling of the plasma to dissipate plasma current and thermal energy during a disruption","page":2},
+{"term":"M3D-C1","type":"Software","quote":"An integrated model for the ionization, radiation, and advection of impurities in the extended-magnetohydrodynamic code M3D-C1 is described.","page":1},
+{"term":"KPRAD","type":"Software","quote":"This implementation makes use of the KPRAD model","page":1},
+{"term":"NSTX","type":"Device","quote":"simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities","page":1},
+{"term":"argon","type":"Material","quote":"simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities","page":1},
+{"term":"current channel contraction","type":"Phenomenon","quote":"contraction of the current channel is found to lead to magnetohydrodynamic instabilities","page":1},
+{"term":"locked mode","type":"Phenomenon","quote":"as is expected to be the case when mitigating disruptions due to locked modes","page":2},
+{"term":"electron temperature","type":"Quantity","quote":"allows the independent evolution of electron and ion temperatures","page":1},
+{"term":"disruption","type":"Phenomenon","quote":"simulate the disruption of a model NSTX discharge","page":1}
+],
+"relations":[
+{"subject":"current channel contraction","predicate":"CAN_LEAD_TO","object":"thermal quench","quote":"contraction of the current channel is found to lead to magnetohydrodynamic instabilities that result in stochastization of the magnetic field, a fast thermal quench","page":1},
+{"subject":"argon","predicate":"TRIGGERS","object":"disruption","quote":"simulate the disruption of a model NSTX discharge caused by the introduction of argon impurities","page":1},
+{"subject":"current quench","predicate":"PRODUCES","object":"runaway electrons","quote":"as well as a fast current quench that produces dangerous runaway electrons","page":2},
+{"subject":"disruption mitigation","predicate":"MITIGATES","object":"disruption","quote":"Disruption mitigation, the intentional cooling of the plasma to dissipate plasma current and thermal energy during a disruption","page":2},
+{"subject":"locked mode","predicate":"CAUSES","object":"disruption","quote":"as is expected to be the case when mitigating disruptions due to locked modes","page":2},
+{"subject":"M3D-C1","predicate":"SIMULATES","object":"thermal quench","quote":"An integrated model for the ionization, radiation, and advection of impurities in the extended-magnetohydrodynamic code M3D-C1 is described.","page":1}
+]}

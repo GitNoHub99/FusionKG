@@ -1,17 +1,141 @@
-{"paper":"Trevisan_2026_DisruptionPy.pdf",
-"entities":[
-{"term":"disruption","type":"Phenomenon","quote":"unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as ‘disruptions’","page":1},
-{"term":"DisruptionPy","type":"Software","quote":"open-source physics-based scientific framework for disruption analysis of fusion plasmas, designed with the explicit purpose of streamlining database preparation of experimental fusion data","page":1},
-{"term":"MDSplus","type":"Software","quote":"extracting data from MDSplus (Stillerman et al., 1997, 2025), the leading open-source storage back-end for most fusion experiments","page":1},
-{"term":"MAST","type":"Device","quote":"interoperable with the open MAST (Jackson et al., 2024, 2025) dataset","page":1},
-{"term":"loss of confinement","type":"Phenomenon","quote":"unexpected and rapid loss of confinement of the plasma discharge","page":1},
-{"term":"TokSearch","type":"Software","quote":"TokSearch appears to be established only for DIII-D workflows.","page":2},
-{"term":"DIII-D","type":"Device","quote":"was developed to efficiently query, process, and analyze experimental data from DIII-D for ML applications","page":2},
-{"term":"feature extraction","type":"Method","quote":"create a shared and validated set of feature-extraction routines","page":1}
-],
-"relations":[
-{"subject":"DisruptionPy","predicate":"READS_DATA_FROM","object":"MDSplus","quote":"DisruptionPy natively supports efficiently extracting data from MDSplus","page":1},
-{"subject":"DisruptionPy","predicate":"READS_DATA_FROM","object":"MAST","quote":"enabling researchers to easily access and analyze historical MAST data without the need to participate in a collaboration agreement","page":1},
-{"subject":"disruption","predicate":"THREATENS","object":"experimental machines","quote":"Disruptions represent a significant danger to both modern experimental machines","page":1},
-{"subject":"disruption","predicate":"IS_A","object":"loss of confinement","quote":"unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as ‘disruptions’","page":1}
-]}
+{
+ "paper": "Trevisan_2026_DisruptionPy.pdf",
+ "entities": [
+  {
+   "term": "DisruptionPy",
+   "type": "Software",
+   "quote": "is an open-source physics-based scientific framework for disruption analysis of fusion plasmas",
+   "page": 1
+  },
+  {
+   "term": "disruption",
+   "type": "Event",
+   "quote": "Such exploration of a wide parameter space sometimes results in unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as ‘disruptions’.",
+   "page": 1
+  },
+  {
+   "term": "MDSplus",
+   "type": "Software",
+   "quote": "the leading open-source storage back-end for most fusion experiments",
+   "page": 1
+  },
+  {
+   "term": "Xarray",
+   "type": "Software",
+   "quote": "DisruptionPy also supports extracting data using Xarray, which is interoperable with the open MAST",
+   "page": 1
+  },
+  {
+   "term": "MAST",
+   "type": "Device",
+   "quote": "enabling researchers to easily access and analyze historical MAST data without the need to participate in a collaboration agreement.",
+   "page": 1
+  },
+  {
+   "term": "machine learning",
+   "type": "Method",
+   "quote": "artificial intelligence and machine learning (AI/ML) models are ideal candidates for heavy-duty numerical computation.",
+   "page": 2
+  },
+  {
+   "term": "feature extraction",
+   "type": "Method",
+   "quote": "to create a shared and validated set of feature-extraction routines",
+   "page": 1
+  },
+  {
+   "term": "plasma control system",
+   "type": "System",
+   "quote": "Therefore preventing disruptions, detecting them, and avoiding them are features of paramount importance for any plasma control system.",
+   "page": 2
+  },
+  {
+   "term": "TokSearch",
+   "type": "Software",
+   "quote": "The TokSearch library (Sammuli et al., 2018) was developed to efficiently query, process, and analyze experimental data from DIII-D for ML applications.",
+   "page": 2
+  },
+  {
+   "term": "DIII-D",
+   "type": "Device",
+   "quote": "TokSearch appears to be established only for DIII-D workflows.",
+   "page": 2
+  },
+  {
+   "term": "DEFUSE",
+   "type": "Software",
+   "quote": "DEFUSE (Pau et al., 2023), the Disruption and Event analysis framework for FUSion Experiments, implements an interface layer to access the data from different fusion experiments through MDSplus and HDF5.",
+   "page": 2
+  },
+  {
+   "term": "FAIR principles",
+   "type": "Method",
+   "quote": "evolve towards open data and FAIR (Findable, Accessible, Interoperable, Reusable) principles",
+   "page": 2
+  },
+  {
+   "term": "loss of confinement",
+   "type": "Phenomenon",
+   "quote": "sometimes results in unexpected and rapid loss of confinement of the plasma discharge",
+   "page": 1
+  }
+ ],
+ "relations": [
+  {
+   "subject": "DisruptionPy",
+   "predicate": "EXTRACTS_DATA_FROM",
+   "object": "MDSplus",
+   "quote": "DisruptionPy natively supports efficiently extracting data from MDSplus",
+   "page": 1
+  },
+  {
+   "subject": "DisruptionPy",
+   "predicate": "USES",
+   "object": "Xarray",
+   "quote": "DisruptionPy also supports extracting data using Xarray",
+   "page": 1
+  },
+  {
+   "subject": "Xarray",
+   "predicate": "INTEROPERABLE_WITH",
+   "object": "MAST",
+   "quote": "Xarray, which is interoperable with the open MAST (Jackson et al., 2024, 2025) dataset",
+   "page": 1
+  },
+  {
+   "subject": "TokSearch",
+   "predicate": "ANALYZES",
+   "object": "DIII-D",
+   "quote": "TokSearch library (Sammuli et al., 2018) was developed to efficiently query, process, and analyze experimental data from DIII-D for ML applications.",
+   "page": 2
+  },
+  {
+   "subject": "TokSearch",
+   "predicate": "EXTRACTS_DATA_FROM",
+   "object": "MDSplus",
+   "quote": "a dedicated API to transfer data from MDSplus and export it in Parquet format",
+   "page": 2
+  },
+  {
+   "subject": "DEFUSE",
+   "predicate": "EXTRACTS_DATA_FROM",
+   "object": "MDSplus",
+   "quote": "implements an interface layer to access the data from different fusion experiments through MDSplus and HDF5.",
+   "page": 2
+  },
+  {
+   "subject": "disruption",
+   "predicate": "INVOLVES",
+   "object": "loss of confinement",
+   "quote": "sometimes results in unexpected and rapid loss of confinement of the plasma discharge, events which are generically known as ‘disruptions’.",
+   "page": 1
+  },
+  {
+   "subject": "DisruptionPy",
+   "predicate": "ENABLES",
+   "object": "machine learning",
+   "quote": "designed with the explicit purpose of streamlining database preparation of experimental fusion data to allow efficient Artificial Intelligence and Machine Learning (AI/ML) workflows.",
+   "page": 1
+  }
+ ]
+}
