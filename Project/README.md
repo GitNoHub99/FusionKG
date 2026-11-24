@@ -49,11 +49,11 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 
 | Notebook | What it does | Writes |
 |---|---|---|
-| `01_papers_csv` | Lists the 33 PDFs in `Publications/` with title, authors and year | `data/papers.csv` |
+| `01_paper_catalog` | Lists the 33 PDFs in `Publications/` with title, authors and year | `data/papers.csv` |
 | `02_load_ontology` | Checks the FEDER v7 ontology file is unchanged, then loads it into Neo4j with n10s (3,453 classes) | Neo4j `:Class` nodes |
 | `03_extract_verify` | Saves each PDF's page text, extracts entities and relations with the Claude API (fixed prompt and schema; replies cached, so re-runs make no API calls), then keeps only findings whose quote really appears on the stated page | `data/pages/`, `prompts/`, `data/llm_cache/`, `data/extractions_raw/`, `data/extractions/` |
 | `04_papers_to_graph` | Matches paper terms to ontology classes (using the duplicate-merge table) and loads papers and findings into Neo4j | Neo4j `Paper`/`Finding` nodes, `data/term_matches.csv`, `data/match_review.csv` |
-| `05_shots` | Downloads 40 real MAST shots from FAIR-MAST, detects phases and events (ELM, thermal quench, current quench, disruption) and loads them into Neo4j | `data/shots/*.csv`, Neo4j `Shot` nodes |
+| `05_shots_to_graph` | Downloads 40 real MAST shots from FAIR-MAST, detects phases and events (ELM, thermal quench, current quench, disruption) and loads them into Neo4j | `data/shots/*.csv`, Neo4j `Shot` nodes |
 | `06_queries` | Runs the 8 graph queries from `queries.py` on real shots and checks their answers | nothing (read only) |
 | `07_assistant` | Asks the chat assistant example questions; it calls the queries and cites quote + page | nothing (read only) |
 | `08_evaluation` | Asks 11 test questions with known answers and scores the assistant | `data/eval_results.csv` |
