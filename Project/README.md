@@ -31,7 +31,8 @@ Shots and papers link through the same ontology concept. For example, a shot's T
    NEO4J_URI=bolt://localhost:7687
    NEO4J_USER=neo4j
    NEO4J_PASSWORD=YOUR_PASSWORD
-   ANTHROPIC_API_KEY=sk-ant-...   # optional: only needed to extract papers whose replies are not yet cached
+   # optional: only needed to extract papers whose replies are not yet cached (keep comments on their own line)
+   ANTHROPIC_API_KEY=sk-ant-...
    ```
 3. **Python packages** (tested on Python 3.13.7):
    ```bash

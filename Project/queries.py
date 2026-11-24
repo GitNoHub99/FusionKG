@@ -45,6 +45,7 @@ def resolver(refresh: bool = False) -> dict:
         c.altLabel AS alt, c.definition IS NOT NULL AS has_def, any(x IN coalesce(c.comment,[]) WHERE x CONTAINS 'Deprecated') AS deprecated""")}
     score = lambda u: ((0 if cls[u]["deprecated"] else 4) + (2 if cls[u]["has_def"] else 0)
                        + (1 if (cls[u]["label"] or cls[u]["pref"]) else 0) + (0.5 if "/feder/ontology/v4/" in u else 0))
+    rank_key = lambda u: (-score(u), u)   # best class first; the ONE ranking rule (resolver, resolve_term, notebook 04)
     parent = {u: u for u in cls}
     def find(u):
         while parent[u] != u:
@@ -61,7 +62,7 @@ def resolver(refresh: bool = False) -> dict:
     for u in cls: groups[find(u)].append(u)
     rep = {}
     for members in groups.values():
-        best = min(members, key=lambda u: (-score(u), u))
+        best = min(members, key=rank_key)
         for u in members: rep[u] = best
     as_list = lambda v: [] if v is None else (v if isinstance(v, list) else [v])
     index = defaultdict(set)   # normalised alias -> representative URIs
@@ -76,7 +77,7 @@ def resolver(refresh: bool = False) -> dict:
             index[norm(r["term"])].add(rep[r["suggested_uri"]])
     members = defaultdict(list)
     for u, rp in rep.items(): members[rp].append(u)
-    _resolver = dict(cls=cls, score=score, rep=rep, members=members, index=index, map_used=used, map_excluded=excluded)
+    _resolver = dict(cls=cls, score=score, rank_key=rank_key, rep=rep, members=members, index=index, map_used=used, map_excluded=excluded)
     return _resolver
 
 
@@ -84,7 +85,7 @@ def resolve_term(term: str) -> Optional[dict]:
     """Best ontology Class for a plain-English term, or None. Same answer for papers, shots and queries."""
     R = resolver()
     for key in (norm(term), norm(term).removesuffix("s")):   # one plural 's' only ("loss" must not become "lo")
-        cands = sorted(R["index"].get(key, ()), key=lambda u: (-R["score"](u), u))
+        cands = sorted(R["index"].get(key, ()), key=R["rank_key"])
         if cands:
             return {"uri": cands[0], "name": R["cls"][cands[0]]["name"], "n_candidates": len(cands),
                     "tie_for_top": len(cands) > 1 and R["score"](cands[0]) == R["score"](cands[1]),

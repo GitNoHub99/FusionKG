@@ -1,0 +1,280 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{FusionKG Assistant: A Conversational Interface\\to an Integrated Fusion Knowledge Graph}
+
+\author{\IEEEauthorblockN{Patrick Elles, Phong Le, Jonathan Tran}
+\IEEEauthorblockA{DSE 203: Data Integration and ETL\\
+University of California San Diego}}
+
+\maketitle
+
+\begin{abstract}
+Understanding one experiment (a \emph{shot}) on a fusion device requires three kinds of information that live in different places: sensor measurements, domain concepts, and findings in the scientific literature. We present FusionKG, a Neo4j knowledge graph that integrates 40 real MAST shots from the public FAIR-MAST archive, the FEDER fusion ontology, and 33 fusion research papers, and a tool-calling assistant that answers plain-English questions from it. The three sources are linked through shared ontology classes: shot events, shot signals and paper findings all point at the same class nodes, resolved by one shared term resolver. Paper findings are extracted with a large language model under a fixed output schema, and each one is kept only if its quote is found verbatim on the page it cites. The resulting graph has 5,735 nodes and 7,599 relationships. A local 7B-parameter model answers questions by calling eight graph queries, and code checks every quote and page it cites. On 11 test questions with answers known from the graph, the assistant answered all 11 correctly in the saved run. We report the integration task, the construction methodology, sample cross-source queries, engineering lessons, and the main limitations.
+\end{abstract}
+
+\begin{IEEEkeywords}
+data integration, knowledge graph, ontology, entity resolution, information extraction, large language models, nuclear fusion
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\subsection{Application problem}
+Every shot on a tokamak produces time series of plasma current, loop voltage, magnetic field and other diagnostics. To understand what happened in a shot, a researcher also needs domain knowledge (for example, what a \emph{thermal quench} is) and wants to know what the literature says about it. These three kinds of information sit in different systems and formats: signal archives, an ontology file, and PDF papers. Today a researcher joins them by hand and must know where each one lives and how to query it.
+
+\subsection{Desired outcome}
+A researcher asks a question in plain English, such as ``Which paper is most relevant to shot 28765?'', and gets one answer that draws on all three sources, with the exact quote and page for every literature claim. The intended users are physicists, researchers and reactor operators who ask precise questions. We targeted eight question types: shot summaries, event timelines, shot search, sensor context, signal retrieval, concept explanations, literature linked to a shot, and evidence for a claim.
+
+\subsection{Contributions}
+\begin{itemize}
+\item A global schema that joins shot observations and paper findings through shared ontology classes (Section~\ref{sec:task}).
+\item A construction pipeline with one ETL path per source, a shared term resolver, and a quote-on-page check for extracted findings (Section~\ref{sec:method}).
+\item Eight graph queries, wrapped as tools for an assistant whose citations are checked by code (Section~\ref{sec:queries}).
+\item An automatic evaluation on 11 questions with known answers (Section~\ref{sec:eval}).
+\end{itemize}
+
+\section{Data Sources}\label{sec:data}
+We integrate one structured, one semi-structured and one unstructured source (Table~\ref{tab:sources}).
+
+\textbf{MAST shots (structured).} UKAEA's FAIR-MAST archive~\cite{fairmast} publishes MAST data openly under CC BY-SA 4.0. We used its shot metadata table (Parquet) to select 40 shots from campaign M9, and read each shot's signals from Zarr arrays: plasma current $I_p$ (MA), loop voltage (V) and toroidal field (T). D-alpha light and a soft X-ray chord were also read for event detection but are not stored as signals.
+
+\textbf{FEDER ontology (semi-structured).} The FEDER fusion ontology~\cite{feder}, version 7, is an OWL file in RDF/XML with classes, labels, synonyms, definitions and subclass links. Loaded with the n10s plugin~\cite{n10s}, it gives 3,453 \texttt{Class} nodes; owlready2 counts 3,451 classes in the file.
+
+\textbf{Research papers (unstructured).} 33 fusion research papers in PDF. About a third are on disruptions and edge-localized modes (ELMs), for example~\cite{kleiner,aduloju,murari,spangher,trevisan}; the other 20 are mostly about fusion materials.
+
+\begin{table}[t]
+\caption{Data sources}\label{tab:sources}
+\centering
+\small
+\begin{tabular}{@{}p{1.6cm}p{1.5cm}p{4.2cm}@{}}
+\toprule
+Source & Kind & Used in FusionKG \\
+\midrule
+FAIR-MAST & Structured & 40 shots, 119 signals ($I_p$, loop voltage, toroidal field) \\
+FEDER v7 & Semi-struct. & 3,453 classes (n10s import) \\
+Papers & Unstructured & 33 PDFs, text kept page by page \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The Data Integration Task}\label{sec:task}
+
+\subsection{Heterogeneity}
+The three sources share no format, granularity or vocabulary:
+\begin{itemize}
+\item \emph{Format}: Zarr time series, OWL in RDF/XML, and PDF text.
+\item \emph{Granularity}: a signal has thousands of samples per second, while a paper states a claim in one sentence. We derive \emph{events} from signals and \emph{findings} from sentences so both reach the level of a concept.
+\item \emph{Vocabulary}: one paper writes ``TQ'', another ``thermal quench'', and the ontology has \texttt{ThermalQuench}. The ontology itself contains the same concept in several namespaces; \texttt{EdgeLocalizedMode}, for example, appears in four copies.
+\item \emph{Missing labels}: FAIR-MAST provides signals but no disruption or ELM labels.
+\item \emph{Trust}: a language model can produce a quote that is not in the paper.
+\end{itemize}
+
+\subsection{Global schema}
+The ontology serves as the mediated vocabulary~\cite{doan}: every shot event, shot signal and paper finding is mapped to an ontology class, and the sources meet at those class nodes. The global schema is
+\begin{center}
+\small
+\texttt{Shot}$\to$\texttt{Phase}$\to$\texttt{Event}$\to$\texttt{Class}\\
+\texttt{Shot}$\to$\texttt{Signal}$\to$\texttt{Class}\\
+\texttt{Paper}$\to$\texttt{Finding}$\to$\texttt{Class}
+\end{center}
+with the relationship types in Table~\ref{tab:schema}. Each shot is also an \texttt{INSTANCE\_OF} the ontology's \texttt{ExperimentalPulse} class. Including the ontology import, the graph holds 5,735 nodes and 7,599 relationships.
+
+\begin{table}[t]
+\caption{Relationships added by FusionKG (live counts)}\label{tab:schema}
+\centering
+\small
+\begin{tabular}{@{}lll r@{}}
+\toprule
+From & Relationship & To & Count \\
+\midrule
+Shot & \texttt{HAS\_PHASE} & Phase & 123 \\
+Phase & \texttt{HAS\_EVENT} & Event & 262 \\
+Shot & \texttt{HAS\_SIGNAL} & Signal & 119 \\
+Event, Shot & \texttt{INSTANCE\_OF} & Class & 302 \\
+Signal & \texttt{MEASURES} & Class & 119 \\
+Paper & \texttt{HAS\_FINDING} & Finding & 1,258 \\
+Finding & \texttt{ABOUT} & Class & 508 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Knowledge Graph Construction}\label{sec:method}
+The pipeline has one ETL path per source, followed by linking and loading into Neo4j. Each step is one notebook.
+
+\subsection{Ontology}
+The FEDER file is checked against a stored hash and imported with n10s. To handle duplicate classes, a merge table groups 371 duplicate classes, so the 3,451 classes reduce to 3,080 distinct concepts. Within each group, one representative is chosen by a fixed score: not deprecated (+4), has a definition (+2), has a label (+1), and is in the official FEDER v4 namespace (+0.5). All copies stay in the graph; the resolver always returns the representative.
+
+\subsection{Papers}
+Each PDF is split into page text with PyMuPDF~\cite{pymupdf}, so every quote keeps its page number. Each paper is sent once to the Claude API~\cite{claude} with a fixed prompt and a JSON output schema enforced by structured outputs. An \emph{entity} has a term, one of 19 types, a quote and a page; a \emph{relation} has a subject, a predicate (for example \texttt{CAUSES} or \texttt{PRECEDES}), an object, a quote and a page. The prompt requires quotes copied exactly from one page, excludes negated, hypothetical and reference-list claims, and states that two terms in one sentence do not make a relation.
+
+The model's output is then checked by plain code. Each quote and its page are normalized (Unicode NFKC, lowercase, letters and digits only), and an item is kept only if its quote has at least 20 characters and appears on the stated page. Of 1,266 extracted items, 1,258 passed (808 entities and 450 relations); the 8 failures were dropped, not repaired. Every request is saved and every reply cached by a hash of the request, so re-running the pipeline makes no API calls and rebuilds the same graph.
+
+For example, Kleiner et al.~\cite{kleiner} write on p.~9: ``Towards the end of the TQ an increase in plasma current is observed between 3 ms and 4 ms just before the start of the CQ.'' This is stored as the relation \emph{thermal quench} \texttt{PRECEDES} \emph{current quench}, linked to the class \texttt{ThermalQuench}.
+
+\subsection{Shots and derived events}
+Shots are chosen from the FAIR-MAST metadata table, and their Zarr arrays are read chunk by chunk and cached locally. Signals are thinned to about one point per 10 ms. Phases (ramp-up, flat-top, ramp-down or disruption) come from the plasma current. Because FAIR-MAST has no event labels, events are derived by the rules in Table~\ref{tab:rules}, and each event stores a note describing the rule that produced it. Shot 28744 has no loop voltage signal, so there are 119 signals rather than 120.
+
+\begin{table}[t]
+\caption{Event rules and results on 40 shots}\label{tab:rules}
+\centering
+\small
+\begin{tabular}{@{}p{1.6cm}p{4.3cm}r@{}}
+\toprule
+Event & Rule & Count \\
+\midrule
+Current quench & $I_p$ falls by $\geq$30\% of its peak within 5 ms, starting from $\geq$30\% of peak & 31 \\
+Disruption & Start of the thermal/current quench sequence & 31 \\
+Thermal quench & Inferred from the current quench; no usable soft X-ray drop in these shots & 31 \\
+ELM candidate & D-alpha spike above its 5 ms rolling median by 6 robust SDs and $1.3\times$, in the flat-top, $\geq$5 ms before any disruption & 169 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:detector} shows the rules on four shots. The two flagged shots collapse sharply, and MAST's operator comments agree (one reports a locked mode, the other a vertical displacement event). The two unflagged shots ramp down smoothly. This shows the rules behave sensibly; it does not measure their accuracy.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/detector_check.png}
+\caption{Plasma current for four MAST shots. Top: shots 28765 and 28768, flagged as disrupted. Bottom: shots 28744 and 28766, not flagged. Ticks mark ELM candidates. Data: UKAEA FAIR-MAST, CC BY-SA 4.0.}
+\label{fig:detector}
+\end{figure*}
+
+\subsection{Linking across sources}
+Linking is entity resolution against the ontology. Paper terms, event types and signal names all go through one shared resolver, so the same concept always lands on the same class node. The resolver normalizes case, CamelCase, hyphens and underscores; looks the term up in an index of class names, labels, preferred labels and alternative labels; allows one plural ``s''; and maps the hit to its group's representative.
+
+Of 689 distinct paper terms, 140 matched a class and 549 did not. As a result, 465 of the 1,258 findings link to at least one class; 43 relation findings link both their subject and object, giving 508 \texttt{ABOUT} edges.
+% TODO: export the Neo4j Browser screenshot of query 1 in Submissions.txt as
+% figures/neo4j_query1.png, then delete the % at the start of the next 7 lines.
+%Fig.~\ref{fig:neo4j} shows the result for one shot.
+%\begin{figure}[t]
+%\centering
+%\includegraphics[width=\columnwidth]{figures/neo4j_query1.png}
+%\caption{Shot 28765, its Disruption event, the ontology's \texttt{Disruption} class, and paper findings about it (Neo4j Browser).}
+%\label{fig:neo4j}
+%\end{figure} Fuzzy matches are never merged automatically, because near-identical names are often different concepts. Instead, 1,067 string-similarity suggestions are written to a review file, and only rows a person marks \emph{approve} are used; 8 are approved so far.
+
+\section{Sample Queries and the Assistant}\label{sec:queries}
+
+\subsection{Queries}
+We wrote eight Cypher queries, one per question type, each wrapped as a Python function that returns plain JSON (Table~\ref{tab:queries}). On the current graph, every query's median time over 10 runs on a laptop is under 3 ms.
+
+\begin{table}[t]
+\caption{The eight query tools}\label{tab:queries}
+\centering
+\small
+\begin{tabular}{@{}l p{4.0cm}@{}}
+\toprule
+Function & Answers \\
+\midrule
+\texttt{shot\_summary} & Conditions, outcome and key values of a shot \\
+\texttt{event\_timeline} & Events in order, with phase and concept \\
+\texttt{shots\_disrupted\_after\_elm} & Pattern search across all shots \\
+\texttt{sensor\_context} & Each signal's value at one time \\
+\texttt{get\_signal} & A thinned time series for a time range \\
+\texttt{explain\_concept} & Definition, parents, children, evidence \\
+\texttt{literature\_for\_shot} & Papers sharing concepts with a shot \\
+\texttt{evidence\_for\_concept} & Exact quote and page for a concept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two queries show the cross-source analysis. \texttt{shots\_disrupted\_after\_elm} walks from each shot through its phases to the disruption event and every earlier ELM candidate, and returns the gap between the last ELM and the disruption: 24 of the 31 disrupted shots had ELM candidates first. \texttt{literature\_for\_shot} collects every class a shot touches through its events and signals, follows those classes to paper findings, and ranks papers by shared concepts. For shot 28765, the top paper is Aduloju et al.~\cite{aduloju}, sharing \texttt{CurrentQuench}, \texttt{ThermalQuench} and \texttt{PlasmaCurrent}. Across all 40 shots, 17 of the 33 papers are reachable this way.
+
+\subsection{Assistant}
+The assistant runs locally with Ollama~\cite{ollama} and the Qwen2.5 7B model~\cite{qwen}. It receives the question and the eight tool descriptions, chooses tools and arguments, and writes the answer from the returned JSON. The model never reads the data directly and cannot change it, and only query results are sent to it. The prompt tells it never to answer from memory, to give a quote and page for every literature claim, and to say plainly when a shot or result does not exist.
+
+Code then checks the answer: every quoted string of 20 or more characters must appear in the tool results, and every cited page must be a page a tool returned. On failure, the model gets one retry with the exact problem; anything still unproven is marked UNVERIFIED. For example, asked for the paper most relevant to shot 28765, the assistant called \texttt{literature\_for\_shot}, named Aduloju et al. (2025), and quoted p.~1: ``Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.'' The quote passed the check.
+
+\section{Evaluation}\label{sec:eval}
+We asked 11 questions whose correct answers are computed from the graph beforehand, so grading is automatic. Table~\ref{tab:eval} summarizes the saved run. All 11 answers were correct; the model chose the expected tool for 9, and reached the right answer through a different tool for the other two. The median answer time was 8.5 s on a laptop. The trap question, about a shot that does not exist, was answered with ``not found'' rather than an invented value.
+
+Because the model is small, results vary between runs; earlier runs scored 9 or 10 of 11. The failures we saw were a toroidal field question answered with event counts, and a reworded quote, which the check caught and marked UNVERIFIED.
+
+\begin{table}[t]
+\caption{Evaluation on 11 questions (saved run)}\label{tab:eval}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Group & Asked & Correct & Tool OK \\
+\midrule
+Data lookups & 5 & 5 & 4 \\
+Shot search & 2 & 2 & 1 \\
+Literature with quotes & 3 & 3 & 3 \\
+Trap (nonexistent shot) & 1 & 1 & 1 \\
+\midrule
+Total & 11 & 11 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Engineering Lessons Learned}
+\begin{enumerate}
+\item \emph{Check model output with plain code.} 8 of 1,266 extracted items failed the quote-on-page check, and the assistant once reworded a quote. In both cases code, not the model, caught the problem.
+\item \emph{Use one resolver for every source.} The ontology holds one concept in up to four copies. If papers and shots each picked their own copy, links would miss without any error.
+\item \emph{Do not auto-merge fuzzy matches.} Near-identical names are often different concepts, so suggestions go to a person for review.
+\item \emph{Cache every model request.} Cached replies make the extraction free to re-run and the graph reproducible.
+\item \emph{Record how derived data was made.} With no event labels in the source, every event stores the rule that produced it, so answers can say how an event was detected.
+\item \emph{Grade automatically.} A small local model varies between runs, so the evaluation must be cheap to repeat.
+\end{enumerate}
+
+\section{Limitations and Future Work}
+
+\subsection{Limitations}
+\begin{itemize}
+\item Events come from our rules, not labels, and their accuracy is not measured. All 31 thermal quenches are inferred from the current quench.
+\item 549 of 689 paper terms have no ontology match, so 793 of 1,258 findings link to no class. Most come from the materials papers (e.g., void swelling) or are device and software names that the ontology does not cover.
+\item The scripted extraction makes one pass per paper and spreads findings over more specific terms: 15 findings are about \texttt{Disruption}, against 31 in an earlier hand-run extraction of 13 papers.
+\item Sensor locations are not stored, so the sensor-context question is only half answered.
+\item Our proposal planned to keep raw signals in file storage with pointers in the graph. At 40 shots, the thinned values are stored on the \texttt{Signal} nodes instead.
+\end{itemize}
+
+\subsection{Future work}
+\begin{itemize}
+\item Review the 1,067 match suggestions; approving common ones such as ``plasma disruption'' $\to$ \texttt{Disruption} links more findings to shots.
+\item Add a second, focused extraction pass on the concepts shots link to (disruptions, ELMs and plasma signals), keeping the same quote check.
+\item Compare flagged disruptions with MAST operator comments for all 40 shots, then scale to more shots with signals in files, batched loading, and event rules run in parallel.
+\item Extend the analysis: find shots with similar behavior, compare similar setups with different outcomes, and compare our tools with a text-to-Cypher baseline.
+\end{itemize}
+
+\section{Conclusion}
+FusionKG integrates real shot data, a fusion ontology and research papers in one Neo4j graph by mapping events, signals and findings to shared ontology classes. Every literature claim carries a quote checked against its page, and the assistant's citations are checked again before an answer is shown. The system answers the eight targeted question types and passed all 11 evaluation questions in the saved run. The main remaining work is linking more paper terms to the ontology and validating the event rules.
+
+\begin{thebibliography}{99}
+
+\bibitem{fairmast} UKAEA, ``FAIR-MAST: open MAST data,'' \url{https://ukaea.github.io/fair-mast/}. Data licensed CC BY-SA 4.0.
+
+\bibitem{feder} FEDER fusion ontology, file \texttt{FEDER\_v7.owl}; core namespace \url{https://w3id.org/feder/ontology/v4/core}.
+
+\bibitem{n10s} Neo4j Labs, ``Neosemantics (n10s): RDF and linked data in Neo4j,'' \url{https://neo4j.com/labs/neosemantics/}.
+
+\bibitem{doan} A. Doan, A. Halevy, and Z. Ives, \emph{Principles of Data Integration}. Morgan Kaufmann, 2012.
+
+\bibitem{pymupdf} PyMuPDF, \url{https://pymupdf.readthedocs.io/}.
+
+\bibitem{claude} Anthropic, ``Claude API documentation,'' \url{https://docs.anthropic.com/}.
+
+\bibitem{ollama} Ollama, \url{https://ollama.com/}.
+
+\bibitem{qwen} Qwen Team, ``Qwen2.5 technical report,'' arXiv:2412.15115, 2024.
+
+\bibitem{kleiner} Kleiner, Ferraro, et al., ``Extended-MHD simulations of disruption mitigation via massive gas injection in SPARC,'' 2025.
+
+\bibitem{aduloju} Aduloju, Smolentsev, and Humrickhouse, ``Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions,'' 2025.
+
+\bibitem{murari} Murari, Rossi, Craciunescu, Vega, and Gelfusa, ``A control oriented strategy of disruption prediction to avoid the configuration collapse of tokamak reactors,'' 2024.
+
+\bibitem{spangher} Spangher, Bonotto, Arnold, et al., ``DisruptionBench and complimentary new models: two advancements in machine learning driven disruption prediction,'' 2025.
+
+\bibitem{trevisan} Trevisan, Wei, Decker, Rea, and Granetz, ``DisruptionPy: an open-source physics-based scientific framework for disruption analysis of fusion plasmas,'' 2026.
+
+\end{thebibliography}
+
+\end{document}
