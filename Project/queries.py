@@ -1,51 +1,56 @@
-"""FusionKG: the 8 Cypher queries, each wrapped as a plain Python function.
-Every function returns JSON-friendly data (dicts/lists), so step 7 can hand them straight to an LLM as tools.
-Connection settings come from Project/.env."""
+"""FusionKG graph access: the shared ontology resolver and the 8 Cypher queries as plain Python functions.
+
+Every query function returns JSON-friendly dicts or lists, so the assistant can pass them to the LLM as tool results.
+Connection settings come from Project/.env.
+"""
+import csv
 import re
+from collections import defaultdict
 from pathlib import Path
 from typing import List, Optional
+
 from neo4j import GraphDatabase
 
-_env = dict(l.strip().split("=", 1) for l in (Path(__file__).parent / ".env").read_text().splitlines() if "=" in l)
+_ROOT = Path(__file__).parent
+_DATA = _ROOT / "data"
+_BAD_MAP_ROW = re.compile(r"obolibrary\.org/obo/IAO_")   # document-structure terms ("materials section"), not physics
+
+_env = dict(l.strip().split("=", 1) for l in (_ROOT / ".env").read_text().splitlines() if "=" in l)
 _driver = GraphDatabase.driver(_env["NEO4J_URI"], auth=(_env["NEO4J_USER"], _env["NEO4J_PASSWORD"]))
+_resolver = None
 
 
 def run(cypher: str, **params) -> List[dict]:
+    """Run one Cypher statement and return its rows as a list of dicts."""
     with _driver.session() as s:
         return s.run(cypher, **params).data()
 
 
-# ---- Shared ontology resolver: the ONE place that turns a term into a Class node -------------------
-# Used by notebook 04 (papers), notebook 05 (shots) and queries 6 + 8, so all three land on the same nodes.
-# 1. Group duplicate classes with the canonical map (data/ontology_canonical_map.csv).
-#    The map only GROUPS; it does not pick the winner.
-# 2. Pick each group's representative with our ranking: not deprecated (+4) > has definition (+2) > has label (+1)
-#    > official FEDER v4 namespace (+0.5); ties broken by URI so the choice is stable.
-# 3. Aliases = name/label/prefLabel/altLabel of every group member + the map's labels + approved rows of
-#    data/match_review.csv. Matching is exact after normalising (case, hyphens, CamelCase), plus a plural 's'.
-_DATA = Path(__file__).parent / "data"
-_BAD_MAP_ROW = re.compile(r"obolibrary\.org/obo/IAO_")   # document-structure terms ("materials section"), not physics
-_resolver = None
-
+# The resolver is the one place that turns a term into a Class node. Notebook 04 (papers), notebook 05 (shots)
+# and queries 6 and 8 all use it, so papers and shots land on the same nodes.
+# 1. The canonical map (data/ontology_canonical_map.csv) groups duplicate classes; it does not pick the winner.
+# 2. Our ranking picks each group's representative: not deprecated (+4) > has definition (+2) > has label (+1)
+#    > official FEDER v4 namespace (+0.5); ties are broken by URI so the choice is stable.
+# 3. Aliases are the name/label/prefLabel/altLabel of every member, the map's labels and the approved rows of
+#    data/match_review.csv. Matching is exact after normalising (case, hyphens, CamelCase), plus one plural 's'.
 
 def norm(s) -> str:
-    s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", str(s))   # CamelCase -> words
+    """Return the term lowercased, with CamelCase split into words and punctuation removed."""
+    s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", str(s))
     s = re.sub(r"[-_/]+", " ", s.lower())
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", "", s)).strip()
 
 
 def resolver(refresh: bool = False) -> dict:
-    """Build (once per process) the class groups, their representatives and the alias index."""
+    """Return the class groups, their representatives and the alias index (built once per process, or again on refresh)."""
     global _resolver
     if _resolver is not None and not refresh:
         return _resolver
-    import csv
-    from collections import defaultdict
     cls = {c["uri"]: c for c in run("""MATCH (c:Class) RETURN c.uri AS uri, c.name AS name, c.label AS label, c.prefLabel AS pref,
         c.altLabel AS alt, c.definition IS NOT NULL AS has_def, any(x IN coalesce(c.comment,[]) WHERE x CONTAINS 'Deprecated') AS deprecated""")}
     score = lambda u: ((0 if cls[u]["deprecated"] else 4) + (2 if cls[u]["has_def"] else 0)
                        + (1 if (cls[u]["label"] or cls[u]["pref"]) else 0) + (0.5 if "/feder/ontology/v4/" in u else 0))
-    rank_key = lambda u: (-score(u), u)   # best class first; the ONE ranking rule (resolver, resolve_term, notebook 04)
+    rank_key = lambda u: (-score(u), u)   # the single ranking rule, shared by resolve_term and notebook 04
     parent = {u: u for u in cls}
     def find(u):
         while parent[u] != u:
@@ -71,7 +76,7 @@ def resolver(refresh: bool = False) -> dict:
             index[norm(v)].add(rep[u])
     for r in used:
         for v in (r["label"], r["canonical_label"]): index[norm(v)].add(rep[r["iri"]])
-    review = _DATA / "match_review.csv"          # rows YOU approved (approve = yes) become aliases
+    review = _DATA / "match_review.csv"          # only rows a person marked approve = yes become aliases
     for r in (csv.DictReader(open(review)) if review.exists() else []):
         if r.get("approve", "").strip().lower() in ("yes", "y") and r["suggested_uri"] in rep:
             index[norm(r["term"])].add(rep[r["suggested_uri"]])
@@ -93,7 +98,6 @@ def resolve_term(term: str) -> Optional[dict]:
     return None
 
 
-# ---- 1. shot summary -------------------------------------------------------------------------
 Q1 = """
 MATCH (s:Shot {shot_id:$id})
 RETURN s{.shot_id,.device,.duration,.disrupted,.synthetic} AS shot,
@@ -111,7 +115,6 @@ def shot_summary(shot_id: int) -> dict:
     return {**r["shot"], "phases": sorted(r["phases"], key=lambda p: p["t_start"]), "event_counts": counts, "signals": r["signals"]}
 
 
-# ---- 2. event timeline -----------------------------------------------------------------------
 Q2 = """
 MATCH (s:Shot {shot_id:$id})-[:HAS_PHASE]->(p:Phase)-[:HAS_EVENT]->(e:Event)
 WHERE $event IS NULL OR e.type = $event
@@ -125,7 +128,6 @@ def event_timeline(shot_id: int, event: Optional[str] = None) -> List[dict]:
     return run(Q2, id=shot_id, event=event)
 
 
-# ---- 3. shots that disrupted after an ELM ----------------------------------------------------
 Q3 = """
 MATCH (s:Shot)-[:HAS_PHASE]->()-[:HAS_EVENT]->(d:Event {type:'Disruption'})
 MATCH (s)-[:HAS_PHASE]->()-[:HAS_EVENT]->(elm:Event {type:'ELM'})
@@ -142,7 +144,6 @@ def shots_disrupted_after_elm(min_elms: int = 1, max_gap_s: Optional[float] = No
     return run(Q3, min_elms=min_elms, max_gap=max_gap_s if max_gap_s is not None else 1e9)
 
 
-# ---- 4. sensor context -----------------------------------------------------------------------
 Q4 = """
 MATCH (s:Shot {shot_id:$id})
 RETURN [(s)-[:HAS_PHASE]->(p:Phase) WHERE p.t_start <= $t <= p.t_end | p.name] AS phase,
@@ -157,7 +158,6 @@ def sensor_context(shot_id: int, t: float, window_s: float = 0.05) -> dict:
     return {"shot_id": shot_id, "t": t, "phase": (r[0]["phase"] or [None])[0], "nearby_events": r[0]["nearby_events"], "readings": r[0]["readings"]}
 
 
-# ---- 5. signal retrieval ---------------------------------------------------------------------
 Q5 = """
 MATCH (s:Shot {shot_id:$id})-[:HAS_SIGNAL]->(g:Signal {name:$name})
 WITH g, CASE WHEN $t0 IS NULL THEN 0 ELSE toInteger(round(($t0 - g.t0)/g.dt)) END AS a0,
@@ -174,7 +174,6 @@ def get_signal(shot_id: int, signal: str, t_start: Optional[float] = None, t_end
     return r[0] if r else {"error": f"no signal {signal!r} for shot {shot_id}"}
 
 
-# ---- 6. concept explanation ------------------------------------------------------------------
 Q6 = """
 MATCH (c:Class {uri:$uri})
 RETURN c.name AS concept, c.uri AS uri, coalesce(c.label,[]) AS labels, coalesce(c.altLabel,[]) AS aliases,
@@ -189,7 +188,6 @@ def explain_concept(term: str) -> dict:
     return {**r[0], "merged_duplicates": m["merged_duplicates"]} if r else {"error": f"no ontology class for {term!r}"}
 
 
-# ---- 7. literature for a shot ----------------------------------------------------------------
 Q7 = """
 MATCH (s:Shot {shot_id:$id})
 WITH [(s)-[:HAS_PHASE]->()-[:HAS_EVENT]->()-[:INSTANCE_OF]->(c:Class) | c] + [(s)-[:HAS_SIGNAL]->()-[:MEASURES]->(c:Class) | c] AS cs
@@ -203,7 +201,6 @@ def literature_for_shot(shot_id: int, limit: int = 5) -> List[dict]:
     return run(Q7, id=shot_id, limit=limit)
 
 
-# ---- 8. evidence quote + page ----------------------------------------------------------------
 Q8 = """
 MATCH (c:Class {uri:$uri})<-[:ABOUT]-(f:Finding)<-[:HAS_FINDING]-(p:Paper)
 WHERE $paper IS NULL OR toLower(p.title) CONTAINS toLower($paper) OR toLower(p.file) CONTAINS toLower($paper)

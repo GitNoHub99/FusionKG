@@ -1,10 +1,14 @@
-"""FusionKG Assistant: a local LLM (Ollama) that answers by CALLING the 8 query functions and citing quote + page."""
-import json, re
+"""FusionKG Assistant: a local LLM (Ollama) that answers by calling the 8 query functions and citing quote + page."""
+import json
+import re
+
 import ollama
+
 import queries as q
 
-MODEL = "qwen2.5:7b"
+MODEL = "qwen2.5:7b"                         # small enough to run locally, and supports tool calling
 OPTS = {"temperature": 0, "num_ctx": 8192}   # real shots have up to ~25 events; a long timeline needs ~3k tokens
+MIN_QUOTE = 20   # same limit as notebook 03: quotes shorter than 20 letters/digits are too weak to be proof
 
 def _tool(name, desc, props, required):
     return {"type": "function", "function": {"name": name, "description": desc,
@@ -26,9 +30,10 @@ TOOLS = [
 ]
 FUNCS = {t["function"]["name"]: getattr(q, t["function"]["name"]) for t in TOOLS}
 # explain_concept also brings 2 paper quotes, so definition + proof arrive in ONE call (small models skip the second call)
-_explain = q.explain_concept
-FUNCS["explain_concept"] = lambda term: {**_explain(term), "paper_evidence": q.evidence_for_concept(term, 2)}
+FUNCS["explain_concept"] = lambda term: {**q.explain_concept(term), "paper_evidence": q.evidence_for_concept(term, 2)}
+
 def _lit(shot_id, limit=3):
+    """Top papers for a shot, each with one example quote, so the model can cite without a second call."""
     out = []
     for r in q.literature_for_shot(shot_id, limit):
         ev = q.evidence_for_concept(r["shared_concepts"][0], 1, paper=r["file"][:-4])
@@ -36,14 +41,14 @@ def _lit(shot_id, limit=3):
                     "example_evidence": ev[0] if ev else None})
     return out
 FUNCS["literature_for_shot"] = _lit
+
 def _timeline(shot_id, event=None):
     """Counts come from ALL events of the shot, so 'how many' never depends on the model counting a long list."""
     counts = {}
     for e in q.event_timeline(shot_id): counts[e["event"]] = counts.get(e["event"], 0) + 1
     return {"counts_by_type": counts, "events": q.event_timeline(shot_id, event)}
 FUNCS["event_timeline"] = _timeline
-_get_signal = q.get_signal
-FUNCS["get_signal"] = lambda **kw: _get_signal(**{**kw, "max_points": max(5, kw.get("max_points", 50))})
+FUNCS["get_signal"] = lambda **kw: q.get_signal(**{**kw, "max_points": max(5, kw.get("max_points", 50))})   # never fewer than 5 points
 
 SYSTEM = """You are FusionKG Assistant. You answer questions about fusion plasma shots and the research papers that discuss them.
 Rules:
@@ -59,11 +64,9 @@ Rules:
 
 def _norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 
-MIN_QUOTE = 20   # same limit as notebook 03: quotes shorter than 20 letters/digits are too weak to be proof
-
 def check(answer: str, seen: str) -> list:
-    """Every double-quoted string with >= MIN_QUOTE letters/digits must appear in the tool results (`seen`).
-    Returns the problems found (empty list = all quotes verified)."""
+    """Return the quotes, pages and numbers in `answer` that do not appear in the tool results `seen` (empty = verified).
+    Only double-quoted strings with at least MIN_QUOTE letters/digits count as quotes."""
     quotes = [x for x in re.findall(r"[\"“]([^\"”]+)[\"”]", answer) if len(_norm(x)) >= MIN_QUOTE]
     bad = [x for x in quotes if _norm(x) not in _norm(seen)]
     if "p.PAGE" in answer or "paper title" in answer: bad.append("placeholder citation left in answer")
@@ -91,8 +94,10 @@ assert check("The plasma current was 0.57 MA.", _seen2) == []                   
 assert check("It happened at approximately 0.5 seconds.", _seen2) == ["number 0.5 is not in any tool result"]
 
 def ask(question, model=MODEL, max_rounds=6, verbose=True):
+    """Answer a question by letting the model call the query tools; returns the answer text.
+    Quotes, pages and numbers that fail `check` get one retry and are then flagged as UNVERIFIED."""
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}]
-    seen = ""                                   # everything the tools returned (to check quotes against)
+    seen = ""                                   # everything the tools returned, to check the answer against
     for _ in range(max_rounds):
         r = ollama.chat(model=model, messages=msgs, tools=TOOLS, options=OPTS)
         m = r["message"]; msgs.append(m)
