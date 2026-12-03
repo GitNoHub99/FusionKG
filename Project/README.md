@@ -22,6 +22,8 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 
 ## Run it (about 20 minutes the first time)
 
+**Full step-by-step setup for macOS and Windows, with expected outputs and troubleshooting: [RUN_INSTRUCTIONS.md](RUN_INSTRUCTIONS.md).** Windows PowerShell users: use the Docker command there, because the one below is for macOS/Linux.
+
 1. **Neo4j with the n10s plugin** (Docker). Run from this folder, with a password of your choice:
    ```bash
    docker run -d --name fusionkg -p 7474:7474 -p 7687:7687 -v fusionkg_data:/data -v "$PWD/neo4j_import:/var/lib/neo4j/import" -e NEO4J_AUTH=neo4j/YOUR_PASSWORD -e 'NEO4J_PLUGINS=["apoc","n10s"]' neo4j:5
@@ -57,12 +59,13 @@ Shots and papers link through the same ontology concept. For example, a shot's T
 | `06_queries` | Runs the 8 graph queries from `queries.py` on real shots and checks their answers | nothing (read only) |
 | `07_assistant` | Asks the chat assistant example questions; it calls the queries and cites quote + page | nothing (read only) |
 | `08_evaluation` | Asks 11 test questions with known answers and scores the assistant | `data/eval_results.csv` |
+| `09_model_improvement` (optional) | A harder 27-question evaluation comparing prompt and tool variants; by default it reuses the saved results instead of re-running (which takes hours) | `data/model_improvement/` |
 
 ## What's where
 
 | Path | What it is |
 |---|---|
-| `notebooks/01`–`08` | The pipeline, one step per notebook |
+| `notebooks/01`–`08` | The pipeline, one step per notebook (`09` is the optional harder evaluation) |
 | `queries.py` | The 8 Cypher queries as Python functions (the assistant's tools) |
 | `assistant.py` | The chat assistant: picks tools, answers, checks quotes |
 | `data/extractions/` | Verified findings per paper |
