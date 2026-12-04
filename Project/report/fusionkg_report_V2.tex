@@ -1,0 +1,371 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{FusionKG Assistant: A Conversational Interface\\to an Integrated Fusion Knowledge Graph}
+
+\author{\IEEEauthorblockN{Patrick Elles, Phong Le, Jonathan Tran}
+\IEEEauthorblockA{DSE 203: Data Integration and ETL\\
+University of California San Diego}}
+
+\maketitle
+
+\begin{abstract}
+Understanding one experiment (a \emph{shot}) on a fusion device requires three kinds of information that live in different places: sensor measurements, domain concepts, and findings in the scientific literature. We present FusionKG, a Neo4j knowledge graph that integrates 40 real MAST shots from the public FAIR-MAST archive, the FEDER fusion ontology, and 33 fusion research papers, and a tool-calling assistant that answers plain-English questions from it. The three sources are linked through shared ontology classes: shot events, shot signals and paper findings all point at the same class nodes, resolved by one shared term resolver. Paper findings are extracted with a large language model under a fixed output schema, and each one is kept only if its quote is found verbatim on the page it cites. The resulting graph has 5,735 nodes and 7,599 relationships. A local 7B-parameter model answers questions by calling eight graph queries, and code checks every quote and page it cites. On 11 test questions with answers known from the graph, the assistant answered all 11 correctly in the saved run. A harder 27-question test showed that the baseline assistant (24 of 27) beat two prompt and tool ``improvements'' (21 and 20 of 27), and we analyze why. We report the integration task, the construction methodology, sample cross-source queries, a failure analysis, engineering lessons, and the main limitations.
+\end{abstract}
+
+\begin{IEEEkeywords}
+data integration, knowledge graph, ontology, entity resolution, information extraction, large language models, nuclear fusion
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\subsection{Application problem}
+Every shot on a tokamak produces time series of plasma current, loop voltage, magnetic field and other diagnostics. To understand what happened in a shot, a researcher also needs domain knowledge (for example, what a \emph{thermal quench} is) and wants to know what the literature says about it. These three kinds of information sit in different systems and formats: signal archives, an ontology file, and PDF papers. Today a researcher joins them by hand and must know where each one lives and how to query it.
+
+\subsection{Desired outcome}
+A researcher asks a question in plain English, such as ``Which paper is most relevant to shot 28765?'', and gets one answer that draws on all three sources, with the exact quote and page for every literature claim. The intended users are physicists, researchers and reactor operators who ask precise questions. We targeted eight question types: shot summaries, event timelines, shot search, sensor context, signal retrieval, concept explanations, literature linked to a shot, and evidence for a claim. The system also answers a ninth type we did not plan, comparing two shots. Two types are answered only in part: sensor context can say what a sensor measures but not where it is, and signal retrieval works when the user gives the time range but not for ``the signal around the disruption'' (Section~\ref{sec:failures}).
+
+\subsection{Contributions}
+\begin{itemize}
+\item A global schema that joins shot observations and paper findings through shared ontology classes (Section~\ref{sec:task}).
+\item A construction pipeline with one ETL path per source, a shared term resolver, and a quote-on-page check for extracted findings (Section~\ref{sec:method}).
+\item Eight graph queries, wrapped as tools for an assistant whose citations are checked by code (Section~\ref{sec:queries}).
+\item An automatic evaluation on 11 questions with known answers, and a harder 27-question test of prompt and tool changes (Section~\ref{sec:eval}).
+\item A failure analysis across extraction, linking, shot data and the assistant (Section~\ref{sec:failures}).
+\end{itemize}
+
+\section{Data Sources}\label{sec:data}
+We integrate one structured, one semi-structured and one unstructured source (Table~\ref{tab:sources}).
+
+\textbf{MAST shots (structured).} UKAEA's FAIR-MAST archive~\cite{fairmast} publishes MAST data openly under CC BY-SA 4.0. We used its shot metadata table (Parquet) to select 40 shots from campaign M9, and read each shot's signals from Zarr arrays: plasma current $I_p$ (MA), loop voltage (V) and toroidal field (T). D-alpha light and a soft X-ray chord were also read for event detection but are not stored as signals.
+
+\textbf{FEDER ontology (semi-structured).} The FEDER fusion ontology~\cite{feder}, version 7, is an OWL file in RDF/XML with classes, labels, synonyms, definitions and subclass links. Loaded with the n10s plugin~\cite{n10s}, it gives 3,453 \texttt{Class} nodes; owlready2 counts 3,451 classes in the file.
+
+\textbf{Research papers (unstructured).} 33 fusion research papers in PDF. About a third are on disruptions and edge-localized modes (ELMs), for example~\cite{kleiner,aduloju,murari,spangher,trevisan}; the other 20 are mostly about fusion materials.
+
+\begin{table}[t]
+\caption{Data sources}\label{tab:sources}
+\centering
+\small
+\begin{tabular}{@{}p{1.6cm}p{1.5cm}p{4.2cm}@{}}
+\toprule
+Source & Kind & Used in FusionKG \\
+\midrule
+FAIR-MAST & Structured & 40 shots, 119 signals ($I_p$, loop voltage, toroidal field) \\
+FEDER v7 & Semi-struct. & 3,453 classes (n10s import) \\
+Papers & Unstructured & 33 PDFs, text kept page by page \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The Data Integration Task}\label{sec:task}
+
+\subsection{Heterogeneity}
+The three sources share no format, granularity or vocabulary:
+\begin{itemize}
+\item \emph{Format}: Zarr time series, OWL in RDF/XML, and PDF text.
+\item \emph{Granularity}: a signal has thousands of samples per second, while a paper states a claim in one sentence. We derive \emph{events} from signals and \emph{findings} from sentences so both reach the level of a concept.
+\item \emph{Vocabulary}: one paper writes ``TQ'', another ``thermal quench'', and the ontology has \texttt{ThermalQuench}. The ontology itself contains the same concept in several namespaces; \texttt{EdgeLocalizedMode}, for example, appears in four copies.
+\item \emph{Missing labels}: FAIR-MAST provides signals but no disruption or ELM labels.
+\item \emph{Trust}: a language model can produce a quote that is not in the paper.
+\end{itemize}
+
+\subsection{Global schema}
+The ontology serves as the mediated vocabulary~\cite{doan}: every shot event, shot signal and paper finding is mapped to an ontology class, and the sources meet at those class nodes. The global schema is
+\begin{center}
+\small
+\texttt{Shot}$\to$\texttt{Phase}$\to$\texttt{Event}$\to$\texttt{Class}\\
+\texttt{Shot}$\to$\texttt{Signal}$\to$\texttt{Class}\\
+\texttt{Paper}$\to$\texttt{Finding}$\to$\texttt{Class}
+\end{center}
+with the relationship types in Table~\ref{tab:schema}. The integration is materialized rather than virtual: each source is extracted, transformed and loaded into one graph ahead of time, so queries never touch the original files. The shared term resolver (Section~\ref{sec:method}) is the source-to-ontology mapping: it states which ontology class each event type, signal name and paper term corresponds to. Each shot is also an \texttt{INSTANCE\_OF} the ontology's \texttt{ExperimentalPulse} class. Including the ontology import, the graph holds 5,735 nodes and 7,599 relationships.
+
+\begin{table}[t]
+\caption{Relationships added by FusionKG (live counts)}\label{tab:schema}
+\centering
+\small
+\begin{tabular}{@{}lll r@{}}
+\toprule
+From & Relationship & To & Count \\
+\midrule
+Shot & \texttt{HAS\_PHASE} & Phase & 123 \\
+Phase & \texttt{HAS\_EVENT} & Event & 262 \\
+Shot & \texttt{HAS\_SIGNAL} & Signal & 119 \\
+Event, Shot & \texttt{INSTANCE\_OF} & Class & 302 \\
+Signal & \texttt{MEASURES} & Class & 119 \\
+Paper & \texttt{HAS\_FINDING} & Finding & 1,258 \\
+Finding & \texttt{ABOUT} & Class & 508 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Knowledge Graph Construction}\label{sec:method}
+The pipeline has one ETL path per source, followed by linking and loading into Neo4j. Each step is one notebook.
+
+\subsection{Ontology}
+The FEDER file is checked against a stored hash and imported with n10s. To handle duplicate classes, a merge table groups 371 duplicate classes, so the 3,451 classes reduce to 3,080 distinct concepts. Within each group, one representative is chosen by a fixed score: not deprecated (+4), has a definition (+2), has a label (+1), and is in the official FEDER v4 namespace (+0.5). All copies stay in the graph; the resolver always returns the representative.
+
+\subsection{Papers}
+Each PDF is split into page text with PyMuPDF~\cite{pymupdf}, so every quote keeps its page number. Each paper is sent once to the Claude API~\cite{claude} (model \texttt{claude-opus-5-5}) with a fixed prompt and a JSON output schema enforced by structured outputs. An \emph{entity} has a term, one of 19 types, a quote and a page; a \emph{relation} has a subject, a predicate (for example \texttt{CAUSES} or \texttt{PRECEDES}), an object, a quote and a page. The prompt requires quotes copied exactly from one page, excludes negated, hypothetical and reference-list claims, and states that two terms in one sentence do not make a relation. Its good and bad examples are all synthetic, so no example text can leak into the output as if it came from a paper.
+
+The model's output is then checked by plain code. Each quote and its page are normalized (Unicode NFKC, lowercase, letters and digits only), and an item is kept only if its quote has at least 20 characters and appears on the stated page. Of 1,266 extracted items, 1,258 passed (808 entities and 450 relations); the 8 failures were dropped, not repaired. Every request is saved and every reply cached by a hash of the request, so re-running the pipeline makes no API calls and rebuilds the same graph.
+
+For example, Kleiner et al.~\cite{kleiner} write on p.~9: ``Towards the end of the TQ an increase in plasma current is observed between 3 ms and 4 ms just before the start of the CQ.'' This is stored as the relation \emph{thermal quench} \texttt{PRECEDES} \emph{current quench}, linked to the class \texttt{ThermalQuench}.
+
+\subsection{Shots and derived events}
+Shots are chosen from the FAIR-MAST metadata table, and their Zarr arrays are read chunk by chunk and cached locally. Zarr stores each signal as small compressed chunks, so only the signals we need are downloaded rather than the whole shot. Signals are thinned to about one point per 10 ms. Phases (ramp-up, flat-top, ramp-down or disruption) come from the plasma current. Because FAIR-MAST has no event labels, events are derived by the rules in Table~\ref{tab:rules}, and each event stores a note describing the rule that produced it. Shot 28744 has no loop voltage signal, so there are 119 signals rather than 120.
+
+\begin{table}[t]
+\caption{Event rules and results on 40 shots}\label{tab:rules}
+\centering
+\small
+\begin{tabular}{@{}p{1.6cm}p{4.3cm}r@{}}
+\toprule
+Event & Rule & Count \\
+\midrule
+Current quench & $I_p$ falls by $\geq$30\% of its peak within 5 ms, starting from $\geq$30\% of peak & 31 \\
+Disruption & Start of the thermal/current quench sequence & 31 \\
+Thermal quench & Inferred from the current quench; no usable soft X-ray drop in these shots & 31 \\
+ELM candidate & D-alpha spike above its 5 ms rolling median by 6 robust SDs and $1.3\times$, in the flat-top, $\geq$5 ms before any disruption & 169 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The current-quench threshold separates disruptions from normal endings: a controlled ramp-down loses only a few percent of the current in 5~ms, far below 30\%. Fig.~\ref{fig:detector} shows the rules on four shots. The two flagged shots collapse sharply, and MAST's operator comments agree (one reports a locked mode, the other a vertical displacement event). The two unflagged shots ramp down smoothly. This shows the rules behave sensibly; it does not measure their accuracy.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/detector_check.png}
+\caption{Plasma current for four MAST shots. Top: shots 28765 and 28768, flagged as disrupted. Bottom: shots 28744 and 28766, not flagged. Ticks mark ELM candidates. Data: UKAEA FAIR-MAST, CC BY-SA 4.0.}
+\label{fig:detector}
+\end{figure*}
+
+\subsection{Linking across sources}
+Linking is entity resolution against the ontology. Paper terms, event types and signal names all go through one shared resolver, so the same concept always lands on the same class node. The resolver normalizes case, CamelCase, hyphens and underscores; looks the term up in an index of class names, labels, preferred labels and alternative labels; allows one plural ``s''; and maps the hit to its group's representative.
+
+Of 689 distinct paper terms, 140 matched a class and 549 did not. As a result, 465 of the 1,258 findings link to at least one class; 43 relation findings link both their subject and object, giving 508 \texttt{ABOUT} edges.
+Fig.~\ref{fig:neo4j} shows the result for one shot: the shot's disruption event and findings from three papers meet at a single ontology node.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/neo4j_query1.png}
+\caption{Shot 28765, its Disruption phase and event, the ontology's \texttt{Disruption} class, and findings about it from three papers (Neo4j Browser).}
+\label{fig:neo4j}
+\end{figure}
+Fuzzy matches are never merged automatically, because near-identical names are often different concepts. Instead, 1,067 string-similarity suggestions are written to a review file, and only rows a person marks \emph{approve} are used; 8 are approved so far.
+
+\section{Sample Queries and the Assistant}\label{sec:queries}
+
+\subsection{Queries}
+We wrote eight Cypher queries, one per question type, each wrapped as a Python function that returns plain JSON (Table~\ref{tab:queries}). On the current graph, every query's median time over 10 runs on a laptop is under 3 ms.
+
+\begin{table}[t]
+\caption{The eight query tools}\label{tab:queries}
+\centering
+\small
+\begin{tabular}{@{}l p{4.0cm}@{}}
+\toprule
+Function & Answers \\
+\midrule
+\texttt{shot\_summary} & Conditions, outcome and key values of a shot \\
+\texttt{event\_timeline} & Events in order, with phase and concept \\
+\texttt{shots\_disrupted\_after\_elm} & Pattern search across all shots \\
+\texttt{sensor\_context} & Each signal's value at one time \\
+\texttt{get\_signal} & A thinned time series for a time range \\
+\texttt{explain\_concept} & Definition, parents, children, evidence \\
+\texttt{literature\_for\_shot} & Papers sharing concepts with a shot \\
+\texttt{evidence\_for\_concept} & Exact quote and page for a concept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two queries show the cross-source analysis. \texttt{shots\_disrupted\_after\_elm} walks from each shot through its phases to the disruption event and every earlier ELM candidate, and returns the gap between the last ELM and the disruption: 24 of the 31 disrupted shots had ELM candidates first. \texttt{literature\_for\_shot} collects every class a shot touches through its events and signals, follows those classes to paper findings, and ranks papers by shared concepts. For shot 28765, the top paper is Aduloju et al.~\cite{aduloju}, sharing \texttt{CurrentQuench}, \texttt{ThermalQuench} and \texttt{PlasmaCurrent}. Across all 40 shots, 17 of the 33 papers are reachable this way. Fig.~\ref{fig:cypher} shows this query, simplified; the full version also counts findings, sorts and limits.
+
+\begin{figure}[t]
+\centering
+\footnotesize
+\begin{verbatim}
+MATCH (s:Shot {shot_id:$id})
+WITH [(s)-[:HAS_PHASE]->()-[:HAS_EVENT]->()
+        -[:INSTANCE_OF]->(c:Class) | c]
+   + [(s)-[:HAS_SIGNAL]->()
+        -[:MEASURES]->(c:Class) | c] AS cs
+UNWIND cs AS c
+WITH DISTINCT c
+MATCH (c)<-[:ABOUT]-(f:Finding)
+      <-[:HAS_FINDING]-(p:Paper)
+RETURN p.title,
+       collect(DISTINCT c.name) AS shared
+\end{verbatim}
+\caption{The cross-source query behind \texttt{literature\_for\_shot} (simplified): from a shot to every ontology class it touches, then to the papers whose findings are about those classes.}
+\label{fig:cypher}
+\end{figure}
+
+\subsection{Assistant}
+The assistant runs locally with Ollama~\cite{ollama} and the Qwen2.5 7B model~\cite{qwen}. It receives the question and the eight tool descriptions, chooses tools and arguments, and writes the answer from the returned JSON. The model never reads the data directly and cannot change it, and only query results are sent to it. It also never writes Cypher: the queries are fixed and tested, and the model's only translation step is choosing a tool and its arguments. Every tool call is printed with the answer, so a wrong choice is visible rather than hidden inside generated code. The prompt tells it never to answer from memory, to give a quote and page for every literature claim, and to say plainly when a shot or result does not exist.
+
+Code then checks the answer: every quoted string of 20 or more characters must appear in the tool results, and every cited page must be a page a tool returned. On failure, the model gets one retry with the exact problem; anything still unproven is marked UNVERIFIED. For example, asked for the paper most relevant to shot 28765, the assistant called \texttt{literature\_for\_shot}, named Aduloju et al. (2025), and quoted p.~1: ``Current quench in the plasma produces quick changes in the magnetic field around the plasma and consequently causes eddy currents to be induced on the nearby electrically conductive in-vessel components.'' The quote passed the check.
+
+Notebook 07 demonstrates every question type with one example each: a shot summary, shot search, a sensor reading at one time, which sensors a shot recorded and what each measures, a signal over a given time range, a concept explanation, literature for a shot, evidence for a concept, an event timeline, and a comparison of the ELMs in two shots. It also includes a trap: asked to summarize shot 12345, which does not exist, the assistant answers that there is no such shot instead of inventing values.
+
+\section{Evaluation}\label{sec:eval}
+We asked 11 questions whose correct answers are computed from the graph beforehand, so grading is automatic. Table~\ref{tab:eval} summarizes the saved run. All 11 answers were correct; the model chose the expected tool for 9, and reached the right answer through a different tool for the other two. The median answer time was 9.3 s on a laptop. The trap question, about a shot that does not exist, was answered with ``not found'' rather than an invented value.
+
+Because the model is small, results vary between runs; earlier runs scored 9 or 10 of 11. The failures we saw were a toroidal field question answered with event counts, and a reworded quote, which the check caught and marked UNVERIFIED.
+
+\begin{table}[t]
+\caption{Evaluation on 11 questions (saved run)}\label{tab:eval}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Group & Asked & Correct & Tool OK \\
+\midrule
+Data lookups & 5 & 5 & 4 \\
+Shot search & 2 & 2 & 1 \\
+Literature with quotes & 3 & 3 & 3 \\
+Trap (nonexistent shot) & 1 & 1 & 1 \\
+\midrule
+Total & 11 & 11 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A harder test: model improvement}
+A perfect 11 of 11 cannot show whether a change helps, so notebook 09 builds a harder test of 27 questions: the original 11, plus rewordings in the style a physicist might type (``Give me Ip for shot 28765 at t = 0.25 s''), two-step questions whose second tool call needs a result from the first, filtered lists (``which shots had at least 6 ELMs before disrupting?''), and two more traps (a time after the shot ended, and a topic no paper covers). Expected answers are computed from the graph and every answer is graded by code. We then changed the assistant one step at a time (Table~\ref{tab:nb9}). V1 adds a tool-choice guide and three example answers to the prompt. V2 also changes what the tools return: quotes ranked by relevance, event times in the shot summary, and a plain note when a sensor has no sample. Each variant ran three times; at temperature 0 the runs were identical. Two scoring rules differ from notebook 08: tool choice counts as correct when either of two tools holds the answer, and a literature answer passes only if at least one quote mentions the concept asked about, not just any verified quote.
+
+\begin{table}[t]
+\caption{Notebook 09: 27 harder questions}\label{tab:nb9}
+\centering
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Variant & Correct of 27 & Tool OK \\
+\midrule
+V0 baseline & 24 (89\%) & 93\% \\
+V1 + prompt guide, examples & 21 (78\%) & 96\% \\
+V2 + richer tool results & 20 (74\%) & 96\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The baseline won. Its score is partly home advantage: it was developed alongside the original 11 questions and got all of them, but only 81\% of the 16 new ones; V1 fell to 8 of the original 11. It does well because the tools do the work: each question maps to one tool that returns the exact answer, so the model mostly selects and reports. The changes hurt for three reasons. The model copied the shape of the example answers and reported plasma current as 572.52~MA instead of 0.573~MA. The longer prompt made it drop details, such as the rule a disruption was detected with. And one of our hints pointed it to a tool with no \texttt{shot\_id} input, so the call failed and the answer was ``data not found''; that mistake was ours, not the model's. Tool choice actually improved (93\% to 96\%) while answers got worse, so choosing the right tool is not enough. One change did work on its own: with quotes ranked by relevance, the thermal quench answer quoted Murari et al.~\cite{murari}, ``The disruption proper start with a thermal quench'', instead of an off-topic quote about vertical displacement events; other changes outweighed it in the score. One grader bug was found: a correct ``not relevant'' answer to the off-topic trap was not recognized, so V0 is really 25 of 27. A planned V3 (V2 on a 14B model) was not run. We kept the baseline. The lesson is that without a harder test these changes would have looked like improvements.
+
+\section{Failure Analysis}\label{sec:failures}
+Table~\ref{tab:failures} lists the failures we observed across the pipeline, what caused each one, whether our checks caught it, and the fix we would make. Most come from notebooks 08 and 09; the last three assistant rows come from manual testing of the signal and sensor questions.
+
+\begin{table*}[t]
+\caption{Observed failures, causes, detection and fixes}\label{tab:failures}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{1.6cm}p{4.2cm}p{3.8cm}p{2.0cm}p{3.9cm}@{}}
+\toprule
+Area & Failure & Cause & Caught? & Fix \\
+\midrule
+Extraction & 8 of 1,266 extracted items quote text that is not on the cited page & The model paraphrases or merges sentences & Yes, quote-on-page check; dropped & None needed; keep the check \\
+Linking & 549 of 689 terms unmatched; 793 of 1,258 findings link to no class & Materials and device terms the ontology lacks; wording gaps (``plasma disruption'') & Reported, not hidden & Review the 1,067 suggestions; extend the ontology \\
+Linking & Same word, different meaning: ``current quench'' from a SPARC simulation, an MHD model, an engineering load case and measured MAST shots all link to one class & The resolver matches terms, not their sense in context & No; context survives only in the quote & Extract context (device, simulated or measured, mitigated) as finding properties; link to subclasses \\
+Shot data & Event accuracy unknown; all 31 thermal quenches inferred & No labels; no usable soft X-ray drop & Partly: checked by eye on 4 shots & Compare with operator comments on all 40 shots \\
+Shot data & A disruption gets only a few signal points & Signals thinned to 10~ms & No & Keep raw signals in files, fetched on demand \\
+Shot data & ``Where is this sensor?'' cannot be answered & No sensor locations in the source data used & Yes; stated as a limit & Add sensor metadata \\
+Assistant & Two-step questions fail in every variant (current at the thermal quench) & The 7B model does not chain two tool calls & Sometimes: V0's invented ``1200~MA'' passed; V1's invented quote was caught & One combined tool (\texttt{sensor\_at\_event}); a bigger model \\
+Assistant & Filtered lists: no variant listed all 7 shots with $\geq$6 ELMs & Model filters by reading instead of using \texttt{min\_elms} & Graded as wrong & Sharper tool description; bigger model \\
+Assistant & Prompt ``improvements'' lowered the score (Table~\ref{tab:nb9}) & Examples copied; longer prompt; a wrong tool hint & Yes, by the harder test & Keep the short baseline prompt \\
+Assistant & 2 of 11 answers used an unexpected tool; earlier runs answered a toroidal field question with event counts & Overlapping tools; small model & Graded & Tool descriptions; repeat runs \\
+Assistant & ``Last 60 ms of the shot'' produced negative times & The model cannot compute times relative to the shot end & No & Accept relative times in \texttt{get\_signal} \\
+Assistant & ``Signal around the disruption'' added a wrong disruption time and an invented citation & Same two-step chain & Yes, citation marked UNVERIFIED & As for two-step questions \\
+Checker & Whole numbers are not checked, so ``1200~MA'' passed & The number check only covers decimals & No & Check all numbers \\
+Checker & Numbers the user typed (``0.37'') are flagged as unverified & Only tool results count as known & False alarm & Also accept numbers from the question \\
+Checker & A paraphrased definition is not checked word for word & Only quotes, pages and decimals are checked & No & Rely on the visible tool call; check key terms \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Two patterns stand out. First, the graph and the queries were rarely the problem: when the right tool ran, the data was right. The weak point is the small model's reasoning, chaining two calls or filtering by a number, and the gaps in what our checks cover. Second, the most useful failures were found only because grading is automatic and the test was made harder on purpose.
+
+\section{Engineering Lessons Learned}
+\begin{enumerate}
+\item \emph{Check model output with plain code.} 8 of 1,266 extracted items failed the quote-on-page check, and the assistant once reworded a quote. In both cases code, not the model, caught the problem.
+\item \emph{Use one resolver for every source.} The ontology holds one concept in up to four copies. If papers and shots each picked their own copy, links would miss without any error.
+\item \emph{Do not auto-merge fuzzy matches.} Near-identical names are often different concepts, so suggestions go to a person for review.
+\item \emph{Cache every model request.} Cached replies make the extraction free to re-run and the graph reproducible.
+\item \emph{Record how derived data was made.} With no event labels in the source, every event stores the rule that produced it, so answers can say how an event was detected.
+\item \emph{Grade automatically.} A small local model varies between runs, so the evaluation must be cheap to repeat.
+\end{enumerate}
+
+\section{Limitations and Future Work}
+
+\subsection{Limitations}
+\begin{itemize}
+\item Events come from our rules, not labels, and their accuracy is not measured. All 31 thermal quenches are inferred from the current quench.
+\item 549 of 689 paper terms have no ontology match, so 793 of 1,258 findings link to no class. Most come from the materials papers (e.g., void swelling) or are device and software names that the ontology does not cover.
+\item The scripted extraction makes one pass per paper and spreads findings over more specific terms: 15 findings are about \texttt{Disruption}, against 31 in an earlier hand-run extraction of 13 papers.
+\item Sensor locations are not stored, so the sensor-context question is only half answered.
+\item Signal retrieval works for a given time range, but ``the signal around the disruption'' needs two tool calls in a row and usually fails.
+\item Our proposal planned to keep raw signals in file storage with pointers in the graph (virtual integration for signals). At 40 shots, the thinned values are materialized on the \texttt{Signal} nodes instead, at 10~ms resolution.
+\item Links are concept-level, not sense-level: the same term used in different contexts lands on one class.
+\item Everything was built and timed on 40 shots and one 7B model; nothing here shows behavior at scale.
+\end{itemize}
+
+\subsection{Future work}
+\begin{itemize}
+\item Review the 1,067 match suggestions; approving common ones such as ``plasma disruption'' $\to$ \texttt{Disruption} links more findings to shots.
+\item Add a second, focused extraction pass on the concepts shots link to (disruptions, ELMs and plasma signals), keeping the same quote check.
+\item Compare flagged disruptions with MAST operator comments for all 40 shots, then scale to more shots with signals in files, batched loading, and event rules run in parallel.
+\item Improve the assistant where it fails: a combined \texttt{sensor\_at\_event} tool so two-step questions become one call, run V3 on a larger model, and close the checker's gaps (whole numbers, numbers from the question).
+\item Keep raw signals in files and fetch them on demand, and add sensor metadata such as locations.
+\item Record context on each finding (device, simulated or measured, mitigated or not) and use it when linking.
+\end{itemize}
+
+\subsection{Longer wishlist}
+Beyond the fixes above, our proposal and the presentation feedback point to a longer list:
+\begin{itemize}
+\item Find shots with similar behavior, and compare similar setups that had different outcomes.
+\item Compare our fixed tools with a text-to-Cypher baseline that writes queries freely.
+\item Scale to whole MAST campaigns, with batched loading and event rules run in parallel, and time the queries at that size.
+\item Add more diagnostics (soft X-ray, temperature) so thermal quenches are detected rather than inferred.
+\item Measure event accuracy against labelled disruptions, for example from public disruption databases.
+\item Extend the ontology with the materials and device terms it lacks, and feed approved matches back automatically.
+\item Let the assistant remember earlier questions in a conversation, so follow-ups such as ``and the next shot?'' work.
+\end{itemize}
+
+\section{Conclusion}
+FusionKG integrates real shot data, a fusion ontology and research papers in one Neo4j graph by mapping events, signals and findings to shared ontology classes. Every literature claim carries a quote checked against its page, and the assistant's citations are checked again before an answer is shown. The system answers six of the eight targeted question types fully and two in part, plus a shot comparison we had not planned, and passed all 11 evaluation questions in the saved run. A harder 27-question test showed that our prompt and tool changes made the assistant worse, and the failure analysis locates the remaining weaknesses in the small model's multi-step reasoning and the gaps in our checks rather than in the graph. The main remaining work is linking more paper terms to the ontology, validating the event rules, and making two-step questions a single tool call.
+
+\begin{thebibliography}{99}
+
+\bibitem{fairmast} UKAEA, ``FAIR-MAST: open MAST data,'' \url{https://ukaea.github.io/fair-mast/}. Data licensed CC BY-SA 4.0.
+
+\bibitem{feder} FEDER fusion ontology, file \texttt{FEDER\_v7.owl}; core namespace \url{https://w3id.org/feder/ontology/v4/core}.
+
+\bibitem{n10s} Neo4j Labs, ``Neosemantics (n10s): RDF and linked data in Neo4j,'' \url{https://neo4j.com/labs/neosemantics/}.
+
+\bibitem{doan} A. Doan, A. Halevy, and Z. Ives, \emph{Principles of Data Integration}. Morgan Kaufmann, 2012.
+
+\bibitem{pymupdf} PyMuPDF, \url{https://pymupdf.readthedocs.io/}.
+
+\bibitem{claude} Anthropic, ``Claude API documentation,'' \url{https://docs.anthropic.com/}.
+
+\bibitem{ollama} Ollama, \url{https://ollama.com/}.
+
+\bibitem{qwen} Qwen Team, ``Qwen2.5 technical report,'' arXiv:2412.15115, 2024.
+
+\bibitem{kleiner} Kleiner, Ferraro, et al., ``Extended-MHD simulations of disruption mitigation via massive gas injection in SPARC,'' 2025.
+
+\bibitem{aduloju} Aduloju, Smolentsev, and Humrickhouse, ``Transient multiphysics modeling of the electromagnetic loads on the first wall during plasma disruptions,'' 2025.
+
+\bibitem{murari} Murari, Rossi, Craciunescu, Vega, and Gelfusa, ``A control oriented strategy of disruption prediction to avoid the configuration collapse of tokamak reactors,'' 2024.
+
+\bibitem{spangher} Spangher, Bonotto, Arnold, et al., ``DisruptionBench and complimentary new models: two advancements in machine learning driven disruption prediction,'' 2025.
+
+\bibitem{trevisan} Trevisan, Wei, Decker, Rea, and Granetz, ``DisruptionPy: an open-source physics-based scientific framework for disruption analysis of fusion plasmas,'' 2026.
+
+\end{thebibliography}
+
+\end{document}
