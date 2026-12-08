@@ -63,8 +63,8 @@ Git. *Skip if* you're using the submitted zip, or `git --version` works.
 # Step 2. Get the code
 
 ```bash
-git clone https://github.com/jotsd/FusionKG_Tran.git
-cd FusionKG_Tran/Project
+git clone https://github.com/GitNoHub99/FusionKG.git
+cd FusionKG/Project
 ```
 
 Windows only: some paper file names are very long. Run this once before cloning, or the checkout can fail:
